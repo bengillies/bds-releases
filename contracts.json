@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "bdsVersion": "0.10.0",
+  "bdsVersion": "0.10.1",
   "minimumChecker": "0.1.0",
   "capabilities": [
     "components",
@@ -331,6 +331,10 @@
         "actions-inverse-warning-large-disabled",
         "actions-busy",
         "actions-split-download",
+        "forms-input-group-step",
+        "forms-input-group-action",
+        "forms-input-group-toolbar",
+        "forms-input-group-send",
         "groups-actions-horizontal",
         "groups-selection-horizontal",
         "groups-actions-vertical",
@@ -403,6 +407,7 @@
     "bds-button-group": {
       "variants": [
         "actions-split-download",
+        "forms-input-group-toolbar",
         "groups-actions-horizontal",
         "groups-selection-horizontal",
         "groups-segments-horizontal",
@@ -860,6 +865,10 @@
         "forms-input-group-prefix",
         "forms-input-group-suffix",
         "forms-input-group-both",
+        "forms-input-group-step",
+        "forms-input-group-action",
+        "forms-input-group-toolbar",
+        "forms-input-group-send",
         "forms-datalist",
         "forms-output",
         "forms-error-summary",
@@ -1007,6 +1016,10 @@
         "forms-input-group-prefix",
         "forms-input-group-suffix",
         "forms-input-group-both",
+        "forms-input-group-step",
+        "forms-input-group-action",
+        "forms-input-group-toolbar",
+        "forms-input-group-send",
         "forms-input-group-disabled",
         "forms-input-group-invalid"
       ],
@@ -2242,6 +2255,7 @@
     },
     "bds-toolbar": {
       "variants": [
+        "forms-input-group-toolbar",
         "layouts-toolbar"
       ],
       "lifecycle": "experimental"
@@ -4079,6 +4093,48 @@
         "bds-input-group"
       ],
       "reference": "./reference/forms.html#forms-input-group-both",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-step": {
+      "classes": [
+        "bds-button",
+        "bds-field",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-step",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-action": {
+      "classes": [
+        "bds-button",
+        "bds-field",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-action",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-toolbar": {
+      "classes": [
+        "bds-button",
+        "bds-button-group",
+        "bds-field",
+        "bds-input-group",
+        "bds-toolbar"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-toolbar",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-send": {
+      "classes": [
+        "bds-button",
+        "bds-field",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-send",
       "requires": [],
       "group": "forms"
     },
@@ -6808,11 +6864,11 @@
       "--bds-scroll-offset"
     ]
   },
-  "migrations": "./upgrades/0.10.0.html",
+  "migrations": "./upgrades/0.10.1.html",
   "digests": {
-    "tokens.json": "62691713ec90892f41fcd8726e2b9801c4131a18dacbb05a9d9a04ae74d90c0f",
-    "components.json": "8492a65c956bf0dc47ba72c0aba381a7046ef3b8f6dbf01ea4479dbd1d576f82",
-    "bds.css": "befc6c0ae28d1bc65586af44decfaa044420f2338f949ef4ded17e5758f90958",
+    "tokens.json": "5b3ed749ab36f66e3944935ab24c4ab9207c23f5a468a283c72ac09563b58309",
+    "components.json": "9caee8c92f69f3a826188e8eca02522b21d0c44db3e204d68868c7b6a5fdb671",
+    "bds.css": "850677b45eb36554866f45d96e3bfe955d09ca1968b6d262d5242e3c1a2b71ff",
     "bds.js": "3a7ae53864aaecaefff0c6a4fe2e6bcc510d74f7c94320953c0449afaedc719d"
   }
 }

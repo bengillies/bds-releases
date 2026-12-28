@@ -1,13 +1,13 @@
 {
   "name": "BDS",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "license": "MIT",
   "entry": "./getting-started/",
   "contract": "./DESIGN.md",
   "guide": "./guide/",
   "upgrades": "./upgrades/",
   "upgradeInventory": "./upgrades.json",
-  "currentUpgrade": "./upgrades/0.10.0.html",
+  "currentUpgrade": "./upgrades/0.10.1.html",
   "upgradeHandbook": "./docs/UPGRADING.md",
   "quickstart": "./docs/AGENT-QUICKSTART.md",
   "extensions": "./docs/EXTENDING.md",
@@ -19,7 +19,7 @@
   "components": "./components.json",
   "contracts": "./contracts.json",
   "checker": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "guide": "./check/",
     "manifest": "./check/manifest.json",
     "schema": "./check/schema.json",
@@ -27,9 +27,9 @@
     "compatibility": "./check/compatibility.json",
     "skill": "./check/skills/bds-check/SKILL.md"
   },
-  "kitManifestSHA256": "4d54354c0531cc970d87df490986331aec25647cc69e1d00c469437431c681ec",
+  "kitManifestSHA256": "2362fe505d187e7eef9e9d90e8071c2a033861404a18fe7c2d7ce66acc009740",
   "tokens": "./tokens.json",
-  "kit": "./downloads/bds-0.10.0.zip",
+  "kit": "./downloads/bds-0.10.1.zip",
   "runtimeDependencies": [],
   "optionalEnhancements": [
     "app-shell",
@@ -40,8 +40,8 @@
   "assets": [
     {
       "path": "./assets/bds.css",
-      "bytes": 96100,
-      "sha256": "befc6c0ae28d1bc65586af44decfaa044420f2338f949ef4ded17e5758f90958"
+      "bytes": 97426,
+      "sha256": "850677b45eb36554866f45d96e3bfe955d09ca1968b6d262d5242e3c1a2b71ff"
     },
     {
       "path": "./assets/bds.js",
@@ -56,27 +56,27 @@
     {
       "path": "./tokens.json",
       "bytes": 21727,
-      "sha256": "62691713ec90892f41fcd8726e2b9801c4131a18dacbb05a9d9a04ae74d90c0f"
+      "sha256": "5b3ed749ab36f66e3944935ab24c4ab9207c23f5a468a283c72ac09563b58309"
     },
     {
       "path": "./components.json",
-      "bytes": 400685,
-      "sha256": "8492a65c956bf0dc47ba72c0aba381a7046ef3b8f6dbf01ea4479dbd1d576f82"
+      "bytes": 405454,
+      "sha256": "9caee8c92f69f3a826188e8eca02522b21d0c44db3e204d68868c7b6a5fdb671"
     },
     {
       "path": "./contracts.json",
-      "bytes": 178666,
-      "sha256": "39e22e7860ec9c84fec792685c75b6ad306dedd18c526b613b7541309108de67"
+      "bytes": 180220,
+      "sha256": "20e33e500200436bf4ca1ac2584bf390119792b913419c489040590ba4701e33"
     },
     {
       "path": "./check/index.html",
       "bytes": 8026,
-      "sha256": "69a2b78597953aa43c6d19a67718106e9c740b53beeb4201130d3ab383b774d7"
+      "sha256": "89596c696bafa1d1ad82f11e2adb538226ef5a063babde429a02563ff3d7f85f"
     },
     {
       "path": "./check/manifest.json",
       "bytes": 1001,
-      "sha256": "479c9e25c54ad862d770c393897c8c0cb0e173640c6ac49572c3772c52033557"
+      "sha256": "ce7adc48cd67875efdcd0acf777a21b55638c8589408a60e5013d4a5c170ed2f"
     },
     {
       "path": "./check/schema.json",
@@ -85,13 +85,13 @@
     },
     {
       "path": "./check/rules.json",
-      "bytes": 55630,
-      "sha256": "867512d27843f4bfee103327978c6641078e1a39d726b460f7eb23abad56f7f9"
+      "bytes": 55661,
+      "sha256": "6ea7e8ff2e44ef5c2d30acda82a37f7892f5d4e79bffd65bbdfe83c08ed32346"
     },
     {
       "path": "./check/compatibility.json",
       "bytes": 201,
-      "sha256": "6242d01a4ebf88918f576d72aba4294c5a81474a16af35ff3ea8122278476ede"
+      "sha256": "719043be68522f7d21eadb5329a8863ca7f810f62d8292f97d9a0350599398fc"
     },
     {
       "path": "./check/skills/bds-check/SKILL.md",
@@ -100,18 +100,18 @@
     },
     {
       "path": "./DESIGN.md",
-      "bytes": 71826,
-      "sha256": "1d5225ce40a59b5a381f08e0d85059614c0c0e0353a0e08e5ad215edb6a686df"
+      "bytes": 72549,
+      "sha256": "20393886dac546522da409d9640968ca7d840b2947d39d80e05b80cfe7bf3010"
     },
     {
       "path": "./guide/index.html",
-      "bytes": 61383,
-      "sha256": "e379b56e1628bcd4b3fd9b9a8adfb1918954d8d22673a6194611cf7bd30bcbc2"
+      "bytes": 62096,
+      "sha256": "74c39c417bf76eb0164d1522c28f6997f90fab4ce1ab3060d66841668f42125b"
     },
     {
       "path": "./docs/AGENT-QUICKSTART.md",
-      "bytes": 12493,
-      "sha256": "a3afd6ab181606e35bca357184eb24901edd7135d4709e3babc4a6b398b023ba"
+      "bytes": 13093,
+      "sha256": "9f80372565863d2122f2527468bbc5231e636822d85436c4223913be90c6245a"
     },
     {
       "path": "./docs/EXTENDING.md",
@@ -135,23 +135,23 @@
     },
     {
       "path": "./docs/EVALUATION.md",
-      "bytes": 70240,
-      "sha256": "ad9e779c6b5043bdd29afd4eae86505faa46bfc2d34c01d0508e05043e9ea394"
+      "bytes": 71383,
+      "sha256": "4cd0210952dcaf0f0b563d454eb7b0ea1c41bbd93aadecdf7f208e4a8f256229"
     },
     {
       "path": "./docs/UPGRADING.md",
-      "bytes": 43941,
-      "sha256": "781890c342936ac779e9f19a961a91065efb9dfd125d2db1877311a78c54ee95"
+      "bytes": 46795,
+      "sha256": "01fa50494648c0f93942de1a5a8d5c04b800fe30122bccafb996e2bb0ebb8e25"
     },
     {
       "path": "./upgrades.json",
-      "bytes": 49958,
-      "sha256": "f6d70e42e87dab8e49a154938cc41dd4426717622cd032598355e19a8c0dec00"
+      "bytes": 53118,
+      "sha256": "bedd5babe7bba1120546ce9c3beae741c0a22874f053ceeaa3d8ec0135f118da"
     },
     {
       "path": "./upgrades/index.html",
-      "bytes": 11253,
-      "sha256": "886744de07f7dd57689f129fe85d98f3eab38b608668d645583634a0fbfda145"
+      "bytes": 11686,
+      "sha256": "941adba86446cd9ffe17e94136419adaf4e5271b22c0d6c7bf043af529163150"
     },
     {
       "path": "./upgrades/0.1.0.html",
@@ -245,13 +245,18 @@
     },
     {
       "path": "./upgrades/0.10.0.html",
-      "bytes": 8063,
-      "sha256": "7dc80fc524b0c970af318ae3bfe59604277404412a8efd5d3ad7cb803576cb31"
+      "bytes": 8103,
+      "sha256": "8ccc78342754931d5a99bdc1fafab7a73600d602baeafc8f26628427d731d6e0"
     },
     {
-      "path": "./downloads/bds-0.10.0.zip",
-      "bytes": 2034030,
-      "sha256": "f49db21c880ef2a501933dd5ded1be6e807daae2d8a11159b1c9dd1e2bd8294c"
+      "path": "./upgrades/0.10.1.html",
+      "bytes": 7341,
+      "sha256": "6ebcbbe4667f6e7e62078ba8cc741a5403c7228b8e4e032f102dd25a9a878053"
+    },
+    {
+      "path": "./downloads/bds-0.10.1.zip",
+      "bytes": 2071481,
+      "sha256": "95c6ebd26ce368b07c7f7399a42bfb28dc11f477ece14f6cc7bbab3f11cc19e2"
     }
   ]
 }

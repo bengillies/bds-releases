@@ -1,4 +1,4 @@
-# BDS 0.10.0
+# BDS 0.10.1
 
 > Native-first personal design system. CSS-only visual core, optional tiny dependency-free JavaScript. Preserve large Georgia reading text, whitespace, square controls, warm paper, dark ink and electric blue.
 
@@ -17,6 +17,6 @@
 - [Extension guide](./docs/EXTENDING.md)
 - [Consumer upgrade guides](./upgrades/): one actionable migration page for every version
 - [Upgrade inventory](./upgrades.json): transition order, scope, steps, semantics and checks
-- [Versioned kit](./downloads/bds-0.10.0.zip)
+- [Versioned kit](./downloads/bds-0.10.1.zip)
 
 Relative URLs resolve from this hosted site root. Pin the kit version; validate hashes. No package installation or framework required for consuming apps.

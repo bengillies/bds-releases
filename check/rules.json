@@ -702,7 +702,7 @@
     "keyboard/landmark": {
       "check": "keyboard",
       "expected": "Focus indicators are reserved for interactive controls.",
-      "fix": "Avoid a global focus ring on reading targets."
+      "fix": "Keep keyboard scrolling without outlining reading targets or scroll regions."
     },
     "visual/regression": {
       "check": "visual",

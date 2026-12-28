@@ -1158,23 +1158,59 @@
     overflow-wrap: anywhere;
     text-align: center;
   }
-  .bds-input-group > * + * {
+  .bds-input-group > :not(textarea) + * {
     margin-inline-start: -1px;
   }
   .bds-input-group > :focus-visible {
     position: relative;
     z-index: var(--bds-layer-raised);
   }
-  .bds-input-group > input {
+  .bds-input-group > :is(input, textarea) {
     flex: 1;
     inline-size: 0;
   }
+  /* Actions share the field edge, not the spacing of a button cluster. */
+  .bds-input-group > .bds-button {
+    min-inline-size: min(100%, var(--bds-target-min));
+    max-inline-size: 30%;
+    padding-inline: min(4cqi, var(--bds-control-padding-inline));
+  }
+  .bds-input-group:has(> textarea + .bds-button) {
+    gap: var(--bds-space-3);
+  }
+  .bds-input-group > textarea + .bds-button {
+    align-self: center;
+  }
+  .bds-input-group > .bds-toolbar {
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    gap: var(--bds-space-2);
+  }
+  .bds-input-group > .bds-toolbar .bds-button-group > .bds-button {
+    min-inline-size: max(var(--bds-target-min), var(--bds-control-min));
+    padding-inline: var(--bds-space-2);
+  }
+  .bds-input-group > .bds-toolbar + textarea {
+    flex-basis: 100%;
+    margin-inline-start: 0;
+    margin-block-start: -1px;
+  }
   @container bds-input-group (width < 14rem) {
-    .bds-input-group > :is(span, input) {
+    .bds-input-group:has(> span) > :is(span, input) {
       flex: 0 0 100%;
       max-inline-size: 100%;
     }
-    .bds-input-group > * + * {
+    .bds-input-group:has(> span) > * + * {
+      margin-inline-start: 0;
+      margin-block-start: -1px;
+    }
+  }
+  @container bds-input-group (width < 11rem) {
+    .bds-input-group:has(> .bds-button) > * {
+      flex: 0 0 100%;
+      max-inline-size: 100%;
+    }
+    .bds-input-group:has(> .bds-button) > :not(textarea) + * {
       margin-inline-start: 0;
       margin-block-start: -1px;
     }
@@ -1550,9 +1586,6 @@
   .bds-pane-footer {
     border-block-start: 1px solid var(--bds-color-border);
     padding-block-end: calc(var(--bds-pane-inset) + var(--bds-safe-bottom));
-  }
-  .bds-scroll-region.bds-focusable:focus-visible {
-    outline-offset: calc(-1 * var(--bds-focus-width));
   }
   @media screen {
     html:has(body > .bds-workspace[data-enhanced]) {
@@ -2390,7 +2423,30 @@
   a:hover {
     color: var(--bds-color-link-hover);
   }
-  /* Focusability alone does not make a page/reading destination a control. */
+  /* Reading destinations and scroll containers may take focus without being controls.
+     Keep the UA's behaviour on unfamiliar elements, and never move focus in CSS. */
+  :where(
+    html,
+    body,
+    main,
+    article,
+    section,
+    nav,
+    aside,
+    header,
+    footer,
+    dialog,
+    iframe,
+    div,
+    ul,
+    ol,
+    pre,
+    .bds-focusable,
+    [role='region'],
+    [tabindex]
+  ):focus-visible {
+    outline: none;
+  }
   :where(
     a[href],
     area[href],
@@ -2399,38 +2455,40 @@
     textarea,
     select,
     summary,
-    iframe,
     audio[controls],
     video[controls],
     [contenteditable]:not([contenteditable='false']),
-    .bds-focusable[tabindex],
-    pre[tabindex='0'],
-    .bds-table-region[tabindex='0']
+    [tabindex]:is(
+      [role='button'],
+      [role='checkbox'],
+      [role='combobox'],
+      [role='grid'],
+      [role='gridcell'],
+      [role='link'],
+      [role='listbox'],
+      [role='menu'],
+      [role='menubar'],
+      [role='menuitem'],
+      [role='menuitemcheckbox'],
+      [role='menuitemradio'],
+      [role='option'],
+      [role='radio'],
+      [role='radiogroup'],
+      [role='scrollbar'],
+      [role='searchbox'],
+      [role='slider'],
+      [role='spinbutton'],
+      [role='switch'],
+      [role='tab'],
+      [role='tablist'],
+      [role='textbox'],
+      [role='tree'],
+      [role='treegrid'],
+      [role='treeitem']
+    )
   ):focus-visible {
     outline: var(--bds-focus-width) solid var(--bds-color-focus);
     outline-offset: var(--bds-focus-offset);
-  }
-  /* Suppress UA rings on structural/reading targets, not on interactive controls.
-     Keep focus itself intact for skip links, validation and assistive technology. */
-  :where(html, body, main, article, section, nav, aside, header, footer, dialog, [tabindex]):not(
-      :where(
-        a[href],
-        area[href],
-        button,
-        input,
-        textarea,
-        select,
-        summary,
-        iframe,
-        audio[controls],
-        video[controls],
-        [contenteditable]:not([contenteditable='false']),
-        .bds-focusable[tabindex],
-        pre[tabindex='0'],
-        .bds-table-region[tabindex='0']
-      )
-    ):focus-visible {
-    outline: none;
   }
   :where(p, li, dd, dt, blockquote, address, label, button, .bds-button, .bds-link) {
     overflow-wrap: anywhere;

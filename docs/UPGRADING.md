@@ -1,6 +1,6 @@
 # BDS consumer upgrade handbook
 
-Current release: 0.10.0. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
+Current release: 0.10.1. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
 
 ## Upgrade procedure
 1. Identify the exact BDS version your app currently loads, including copied source files and any local overrides. Do not infer it from the live documentation site.
@@ -727,4 +727,49 @@ After:
   <nav class="bds-tab-list" aria-label="Project details"><a href="#overview">Overview</a></nav>
   <section id="overview" data-tab-panel>Project overview</section>
 </div>
+```
+
+## 0.10.1 from 0.10.0
+
+A page or scroll area can receive focus without being outlined. No markup migration is needed for native controls or the standard sidebar and workspace recipes.
+
+Impact: Focus corrections and connected fields.
+
+Applies to: Applies to focusable reading targets, embedded documents, keyboard scroll regions and custom widgets. Native controls keep their focus rings. Apps without these containers or custom widgets need no application changes.
+
+### Migration steps
+
+- Pin the verified 0.10.1 kit and replace the stylesheet and any optional module together. The module is unchanged. No classes, IDs, attributes or tokens were renamed.
+- Keep skip targets, tabindex, accessible names and scrolling. Remove broad :focus-visible or [tabindex] outlines on structural wrappers. Audit controls that relied on .bds-focusable alone; prefer native HTML.
+- Optional: inside .bds-input-group, place .bds-button siblings beside an input, a button after a textarea or a .bds-toolbar above it. Remove manual seam offsets or fixed button heights. Unit spans keep their existing layout. Applications still implement actions.
+- If using BDS Check, install the separately verified 0.1.1 release. Update the checker pin, BDS version and kit-manifest.json digest together.
+
+### Names and semantics
+
+- The old scroll-region exception no longer applies. Frames, code, tables and pane scrollers are focus destinations, not controls. They receive no focus decoration.
+- Native links, buttons, inputs, summaries, editors and keyboard widgets retain visible focus. If a custom control cannot be native, use an accurate widget role, accessible name and full keyboard support. Do not add a button role to a scroller.
+
+### Checks before release
+
+- Follow a skip link into the work pane. Tab through the sidebar, close button and editor. Only actual controls should be outlined. With a short viewport use Page Down and confirm the focused pane scrolls without any visual focus change.
+- For joined fields, tab through each action and edit the value. Check equal heights, compact widths and toolbar wrapping. Use type="button" for non-submit actions.
+- Check standalone and embedded pages, narrow and wide widths, zoom, forced colours, RTL and no-script reading. Confirm keyboard access to code and wide tables and verify that print is unaffected.
+
+### Watch out for
+
+- Never blur targets, remove keyboard access or globally suppress outlines. BDS Check 0.1.0 could incorrectly demand an outline on a reading target.
+- To roll back, restore the matched 0.10.0 kit, app overrides and previous validation pins. No stored data changes are needed.
+
+### Before / after (migration illustration)
+
+Before:
+
+```html
+<div class="bds-focusable" tabindex="0" role="button">Open notes</div>
+```
+
+After:
+
+```html
+<button type="button" class="bds-button">Open notes</button>
 ```

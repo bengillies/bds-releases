@@ -23,6 +23,10 @@ The contract also has a browser-tested no-JS starter, an exact pattern-selection
 
 ## Choose the scrolling model first
 
+Keep named scroll areas keyboard-accessible. Never outline a page, pane, frame or container merely because it takes focus or scrolls. Use native controls for actions and keep their focus rings. A custom interactive widget needs semantics and keyboard behaviour, not just `.bds-focusable` or `tabindex`.
+
+Use `.bds-input-group` for connected field actions: flank an input with buttons, follow a textarea with one action or precede it with a `.bds-toolbar` containing named `.bds-button-group` actions. Keep labels outside the group; the app implements the actions. See the Forms examples in the kit.
+
 - For a reading page or form, let the document scroll. An occasional tool can use a native drawer with no BDS JS.
 - For one navigation tree beside a page, copy `examples/composition-workspace.html` (single-sidebar shell). Its rail replaces the expanded tree.
 - For rich, interactive web applications with complex workflows, read `specs/workspace.md` and copy `examples/composition-multi-pane.html`. The rail sits **beside** the contextual links. Use a header, one scroller and optional footer per pane. Navigation docks from 60rem. The full-height end tool reserves its width down to an 18rem main column, overlaps only as needed and stays non-modal from 30rem. Below 30rem it uses a full-screen modal. Do not recreate these decisions in app CSS. Keep the launcher outside the scroller, pair the buttons and pane IDs, and test focus return and draft retention on resize. Do not nest shells or duplicate mobile markup. BDS does not switch application data or send drafts.

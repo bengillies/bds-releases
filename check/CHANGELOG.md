@@ -1,5 +1,11 @@
 # BDS Check release notes
 
+## 0.1.1 — interactive focus
+
+Use this patch with BDS 0.10.1. The keyboard probe no longer demands a ring or shadow on a reading or scrolling destination. It reports a perimeter outline there as `keyboard/landmark`, even with `.bds-focusable`. Native controls, editors and focusable ARIA widgets still need a visible indicator (`keyboard/focus`); obscured focus is checked independently. Earlier BDS 0.10.0 markup can now surface scroll outlines: upgrade the assets rather than suppressing the finding.
+
+Verify the new index and archive before installation. Update the checker pin to 0.1.1 and, when upgrading BDS, its separate kit version and manifest digest. No CLI options, dependencies, configuration keys or runtime APIs changed. Verify both a focused pane and a button inside it. To roll back, restore the verified 0.1.0 installation and matching 0.10.0 application pins if neither is withdrawn.
+
 ## 0.1.0 — first independent release
 
 Managed browser checks now wait across rendering frames. Optionally specify a visible selector (`--ready`), an absent or hidden selector (`--wait-hidden`), or both with `--url`. Configured targets accept `ready.selector`, `ready.hidden` and exact `ready.byRoute` overrides. Existing Playwright callers still choose when to inspect. Motion checks use CSS declarations in the selected states, not sampled JavaScript playback. No runtime or project changes are required.

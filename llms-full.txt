@@ -1,6 +1,6 @@
 # BDS — design and implementation contract
 
-Status: working 0.10.0 prototype. The four demos, system page, visible composition guide and complete component reference are the proving ground. Review their appearance with Ben before declaring visual decisions final. `docs/AUDIT.md` tracks consistency findings and the deliberately deferred backlog. See `docs/MIGRATION.md` for the native-class migration and generic feature boundary.
+Status: working 0.10.1 prototype. The four demos, system page, visible composition guide and complete component reference are the proving ground. Review their appearance with Ben before declaring visual decisions final. `docs/AUDIT.md` tracks consistency findings and the deliberately deferred backlog. See `docs/MIGRATION.md` for the native-class migration and generic feature boundary.
 
 ## Intent and visual direction
 
@@ -275,8 +275,16 @@ Decide which action each icon performs. Do not navigate as a side effect of reve
 
 ```html
 <!-- Inside nav.bds-rail. Use named icons in a narrow rail. -->
-<button type="button" class="bds-icon-button" aria-label="Projects" title="Projects"
-  hidden aria-controls="project-links">P</button>
+<button
+  type="button"
+  class="bds-icon-button"
+  aria-label="Projects"
+  title="Projects"
+  hidden
+  aria-controls="project-links"
+>
+  P
+</button>
 <a class="bds-icon-button" href="./review.html" aria-label="Review" title="Review">R</a>
 
 <!-- Inside the start sidebar’s nav.bds-scroll-region. -->
@@ -370,7 +378,7 @@ The base experience uses immediate details open/close. Optional size interpolati
 - Use visible labels, field hints, native constraints, and input-specific autocomplete. Whitespace-only names are invalid too.
 - Do not convey status with colour alone. Tags include meaningful text.
 - Keep focus visible on paper and inverse backgrounds. Test forced colours.
-- Focus rings belong to interactive elements, not every `[tabindex]` target. Native links with destinations, buttons, form controls, summaries, media controls, iframes and editable content receive the shared `:focus-visible` ring. Keyboard-scrollable `pre[tabindex=0]` and `.bds-table-region[tabindex=0]` retain a ring because scrolling is an interaction. A custom keyboard widget/scroll region can explicitly opt in with `.bds-focusable[tabindex]`; the app must supply its semantics, name and keyboard behaviour. A class never implements the widget. Structural landmarks, error summaries and reading destinations do not gain a page-wide ring from `tabindex=-1` (or from making an inert layout block tab-focusable). Preserve focus delivery for skip links, validation and assistive technology; do not remove tabindex or blur a destination merely to hide its outline. Do not autofocus an entire page on mount. Keep body/canvas reading type unchanged.
+- Focus rings belong to interactive elements only. Buttons, links with destinations, form controls, summaries, native media controls, editors and focusable ARIA widgets receive the shared `:focus-visible` ring. A `tabindex`, `.bds-focusable` or scrolling behaviour alone does not make an element interactive. Keep named page destinations, iframes, code blocks, tables and workspace scroll regions free of perimeter outlines. Preserve focus delivery and keyboard scrolling without adding any visual focus cue to these destinations. Prefer native controls; a custom widget needs the correct role, accessible name and keyboard behaviour. Do not blur a destination, remove its tabindex, or autofocus an entire page to work around styling.
 - Dialogs have visible names and close/cancel actions. Browser opening is native; mutation occurs only on explicit submission. Restore focus after rerendering removes an invoker.
 - Search and filter result counts use polite announcements. Important task outcomes have status regions.
 - Charts have data text. Spatial controls have equivalent form options.
@@ -389,6 +397,14 @@ Implemented variants and their exact markup are in `./reference/` and `component
 `.bds-button` defaults to primary dark ink/light text. `data-variant=secondary/quiet/accent/success/warning/danger` adds outline, quiet, blue, confirmation, caution or destructive emphasis. `data-size=small/default/large` changes padding/type while preserving the target floor. Each tone/size has enabled/disabled reference examples on both canvas and inverse panels. The inverse foreground and disabled rules are shared; do not apply a separate app colour filter. Disabled controls do not gain an enabled hover colour. Labels explain the action; success/danger colour alone does not communicate the consequence.
 
 Busy submission uses native `disabled`, `aria-busy=true`, retained text such as “Saving draft…” and optional decorative `.bds-spinner`. The application owns the pending state and eventual success/error. Do not ship a permanently spinning pretend interaction. A `.bds-button-group` is a labelled group of independent actions; native segments and enhanced exclusive groups are different recipes. Joined input prefixes/suffixes use `.bds-input-group`; its single-stroke boundaries and focused child stacking are shared, not local border offsets. Below 14rem of group width the pieces stack in DOM order to leave the input usable. Prefix/suffix text does not replace a complete input label.
+
+For actions on **one field**, put the label and hint outside `.bds-input-group` inside `.bds-field`. Choose one arrangement (direct children, in reading order):
+
+- Short `.bds-button` before and/or after an input: equal-height joined edges for adjustments or lookup.
+- Textarea then `.bds-button`: a centred action such as Send separated by `--bds-space-3`. The gap remains when stacked.
+- `.bds-toolbar` then textarea: join related commands in a named `.bds-button-group` (`role="group"`) inside the toolbar. It fits its contents at the start edge of the textarea. Give every letter or icon button an `aria-label` and a matching `title`.
+
+Side actions stack below 11rem of group width. Keep buttons separate from labels, use explicit types and meaningful names, and let the application handle adjustments, editing and submission. Don't hard-code heights or negative margins. Whole-form actions belong outside the group.
 
 ### Native-first application patterns
 
@@ -490,6 +506,10 @@ The hosted `./getting-started/` page has direct downloads. The CSS is self-conta
 The contract also has a browser-tested no-JS starter, an exact pattern-selection table and enhancement hooks. Floating actions and generic drawers compose with existing controls/layouts. Native opening/closing needs no BDS script; the feature inside can need substantial application JavaScript and a backend. BDS has no AI component, assistant-specific API or service. Common's Ask AI illustration belongs to the demo app only. Read the consumption section before copying a complex shell. `tokens.json.version` is the inventory format, while `release` identifies BDS. Review `docs/AUDIT.md`, `docs/EVALUATION.md` and the included `specs/` for known limits and acceptance evidence. Never treat mutable hosted asset paths as a version pin.
 
 ## Choose the scrolling model first
+
+Keep named scroll areas keyboard-accessible. Never outline a page, pane, frame or container merely because it takes focus or scrolls. Use native controls for actions and keep their focus rings. A custom interactive widget needs semantics and keyboard behaviour, not just `.bds-focusable` or `tabindex`.
+
+Use `.bds-input-group` for connected field actions: flank an input with buttons, follow a textarea with one action or precede it with a `.bds-toolbar` containing named `.bds-button-group` actions. Keep labels outside the group; the app implements the actions. See the Forms examples in the kit.
 
 - For a reading page or form, let the document scroll. An occasional tool can use a native drawer with no BDS JS.
 - For one navigation tree beside a page, copy `examples/composition-workspace.html` (single-sidebar shell). Its rail replaces the expanded tree.
@@ -639,7 +659,7 @@ The 0.4 follow-up adds a visible composition guide and complete reading/form/wor
 
 # BDS consumer upgrade handbook
 
-Current release: 0.10.0. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
+Current release: 0.10.1. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
 
 ## Upgrade procedure
 1. Identify the exact BDS version your app currently loads, including copied source files and any local overrides. Do not infer it from the live documentation site.
@@ -1366,4 +1386,49 @@ After:
   <nav class="bds-tab-list" aria-label="Project details"><a href="#overview">Overview</a></nav>
   <section id="overview" data-tab-panel>Project overview</section>
 </div>
+```
+
+## 0.10.1 from 0.10.0
+
+A page or scroll area can receive focus without being outlined. No markup migration is needed for native controls or the standard sidebar and workspace recipes.
+
+Impact: Focus corrections and connected fields.
+
+Applies to: Applies to focusable reading targets, embedded documents, keyboard scroll regions and custom widgets. Native controls keep their focus rings. Apps without these containers or custom widgets need no application changes.
+
+### Migration steps
+
+- Pin the verified 0.10.1 kit and replace the stylesheet and any optional module together. The module is unchanged. No classes, IDs, attributes or tokens were renamed.
+- Keep skip targets, tabindex, accessible names and scrolling. Remove broad :focus-visible or [tabindex] outlines on structural wrappers. Audit controls that relied on .bds-focusable alone; prefer native HTML.
+- Optional: inside .bds-input-group, place .bds-button siblings beside an input, a button after a textarea or a .bds-toolbar above it. Remove manual seam offsets or fixed button heights. Unit spans keep their existing layout. Applications still implement actions.
+- If using BDS Check, install the separately verified 0.1.1 release. Update the checker pin, BDS version and kit-manifest.json digest together.
+
+### Names and semantics
+
+- The old scroll-region exception no longer applies. Frames, code, tables and pane scrollers are focus destinations, not controls. They receive no focus decoration.
+- Native links, buttons, inputs, summaries, editors and keyboard widgets retain visible focus. If a custom control cannot be native, use an accurate widget role, accessible name and full keyboard support. Do not add a button role to a scroller.
+
+### Checks before release
+
+- Follow a skip link into the work pane. Tab through the sidebar, close button and editor. Only actual controls should be outlined. With a short viewport use Page Down and confirm the focused pane scrolls without any visual focus change.
+- For joined fields, tab through each action and edit the value. Check equal heights, compact widths and toolbar wrapping. Use type="button" for non-submit actions.
+- Check standalone and embedded pages, narrow and wide widths, zoom, forced colours, RTL and no-script reading. Confirm keyboard access to code and wide tables and verify that print is unaffected.
+
+### Watch out for
+
+- Never blur targets, remove keyboard access or globally suppress outlines. BDS Check 0.1.0 could incorrectly demand an outline on a reading target.
+- To roll back, restore the matched 0.10.0 kit, app overrides and previous validation pins. No stored data changes are needed.
+
+### Before / after (migration illustration)
+
+Before:
+
+```html
+<div class="bds-focusable" tabindex="0" role="button">Open notes</div>
+```
+
+After:
+
+```html
+<button type="button" class="bds-button">Open notes</button>
 ```

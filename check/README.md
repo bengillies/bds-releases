@@ -33,8 +33,8 @@ Download the versioned kit through Get BDS. Verify its SHA-256 against trusted r
       "bds": {
         "kit": "vendor/bds",
         "sha256": "REPLACE_WITH_TRUSTED_MANIFEST_SHA256",
-        "version": "0.10.0",
-        "checker": "0.1.0"
+        "version": "0.10.1",
+        "checker": "0.1.1"
       },
       "checks": ["html", "links", "components", "composition", "tokens", "assets"],
       "targets": {
@@ -96,13 +96,13 @@ The public release channel is [bengillies/bds-releases](https://github.com/bengi
 For first use, start in a new empty directory with a trusted GitHub CLI, **before** running any downloaded code. Stop on any error. Check the latest checker advisories for withdrawals even if installing an older pin.
 
 ```sh
-gh release download bds-check-v0.1.0 -R github.com/bengillies/bds-releases -p index.json -p bds-check-0.1.0.tgz
-gh release verify-asset bds-check-v0.1.0 index.json -R github.com/bengillies/bds-releases
-gh release verify-asset bds-check-v0.1.0 bds-check-0.1.0.tgz -R github.com/bengillies/bds-releases
+gh release download bds-check-v0.1.1 -R github.com/bengillies/bds-releases -p index.json -p bds-check-0.1.1.tgz
+gh release verify-asset bds-check-v0.1.1 index.json -R github.com/bengillies/bds-releases
+gh release verify-asset bds-check-v0.1.1 bds-check-0.1.1.tgz -R github.com/bengillies/bds-releases
 ```
 
-Check the version, supported kit digest, advisory snapshot and archive SHA-256 against the verified index. Extract the verified archive into an empty tool directory. For a BDS kit use its own tag, e.g. `gh release verify-asset bds-v0.10.0 bds-0.10.0.zip -R github.com/bengillies/bds-releases`. Do not use GitHub’s generated source archives.
+Check the version, supported kit digest, advisory snapshot and archive SHA-256 against the verified index. Extract the verified archive into an empty tool directory. For a BDS kit use its own tag, e.g. `gh release verify-asset bds-v0.10.1 bds-0.10.1.zip -R github.com/bengillies/bds-releases`. Do not use GitHub’s generated source archives.
 
-For updates, use a previously trusted checker. `bds-check update --github 0.1.0 --index index.json --check` explicitly contacts GitHub to verify the local index and its archive identity. It does not fetch the archive or determine the newest version. Replace `--check` with `--install /dedicated/tool --version 0.1.0` for an authorised install, or `--install /dedicated/tool --rollback` with the newest trusted index for safe recovery. Use the returned entry. Project pins do not change automatically.
+For updates, use a previously trusted checker. `bds-check update --github 0.1.1 --index index.json --check` explicitly contacts GitHub to verify the local index and its archive identity. It does not fetch the archive or determine the newest version. Replace `--check` with `--install /dedicated/tool --version 0.1.1` for an authorised install, or `--install /dedicated/tool --rollback` with the newest trusted index for safe recovery. Use the returned entry. Project pins do not change automatically.
 
-Offline, replace `--github 0.1.0` with `--pins /trusted/pins.json`. This is an independently authenticated JSON object mapping exact versions to the corresponding verified `indexSHA256` values from online checks. Include current, previous and newest advisory versions as needed. Never trust pins supplied by the download itself. A snapshot cannot prove current safety.
+Offline, replace `--github 0.1.1` with `--pins /trusted/pins.json`. This is an independently authenticated JSON object mapping exact versions to the corresponding verified `indexSHA256` values from online checks. Include current, previous and newest advisory versions as needed. Never trust pins supplied by the download itself. A snapshot cannot prove current safety.

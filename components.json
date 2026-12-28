@@ -1,5 +1,5 @@
 {
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "Canonical rendered variants. html is the exact component markup; code points to a complete runnable HTML document.",
   "components": [
     {
@@ -2679,6 +2679,58 @@
       "preview": "./reference/previews/forms-input-group-both.html",
       "code": "./reference/code/forms-input-group-both.txt",
       "kitExample": "examples/forms-input-group-both.html"
+    },
+    {
+      "id": "forms-input-group-step",
+      "title": "Connected buttons / adjust a value",
+      "use": "Place short actions on both sides of a labelled input. The application handles each step, limits and validation; the value stays editable.",
+      "html": "<div class=\"bds-field\">\n  <label for=\"tempo\">Tempo (beats per minute)</label>\n  <div class=\"bds-input-group\">\n    <button type=\"button\" class=\"bds-button\" aria-label=\"−5 beats per minute\">−5</button\n    ><input type=\"number\" id=\"tempo\" value=\"120\" min=\"40\" max=\"240\" /><button\n      type=\"button\"\n      class=\"bds-button\"\n      aria-label=\"+5 beats per minute\"\n    >\n      +5\n    </button>\n  </div>\n</div>",
+      "requires": [],
+      "height": 320,
+      "group": "forms",
+      "url": "./reference/forms.html#forms-input-group-step",
+      "preview": "./reference/previews/forms-input-group-step.html",
+      "code": "./reference/code/forms-input-group-step.txt",
+      "kitExample": "examples/forms-input-group-step.html"
+    },
+    {
+      "id": "forms-input-group-action",
+      "title": "Connected button / single action",
+      "use": "Join an action that only affects this field. The application supplies the lookup. Use a separate action row for form-wide tasks.",
+      "html": "<div class=\"bds-field\">\n  <label for=\"postcode\">Postcode</label>\n  <div class=\"bds-input-group\">\n    <input id=\"postcode\" autocomplete=\"postal-code\" /><button type=\"button\" class=\"bds-button\">\n      Find\n    </button>\n  </div>\n</div>",
+      "requires": [],
+      "height": 320,
+      "group": "forms",
+      "url": "./reference/forms.html#forms-input-group-action",
+      "preview": "./reference/previews/forms-input-group-action.html",
+      "code": "./reference/code/forms-input-group-action.txt",
+      "kitExample": "examples/forms-input-group-action.html"
+    },
+    {
+      "id": "forms-input-group-toolbar",
+      "title": "Connected toolbar / editor",
+      "use": "Join related commands in a named button group. Give each symbol an accessible name and keep ordinary tab stops. The app implements formatting.",
+      "html": "<div class=\"bds-field\">\n  <label for=\"notes\">Notes</label>\n  <div class=\"bds-input-group\">\n    <div class=\"bds-toolbar\">\n      <div class=\"bds-button-group\" role=\"group\" aria-label=\"Text formatting\">\n        <button\n          type=\"button\"\n          class=\"bds-button\"\n          data-variant=\"secondary\"\n          aria-label=\"Bold\"\n          title=\"Bold\"\n        >\n          <b aria-hidden=\"true\">B</b>\n        </button>\n        <button\n          type=\"button\"\n          class=\"bds-button\"\n          data-variant=\"secondary\"\n          aria-label=\"Italic\"\n          title=\"Italic\"\n        >\n          <i aria-hidden=\"true\">I</i>\n        </button>\n        <button\n          type=\"button\"\n          class=\"bds-button\"\n          data-variant=\"secondary\"\n          aria-label=\"Insert link\"\n          title=\"Insert link\"\n        >\n          <svg\n            aria-hidden=\"true\"\n            width=\"1.25em\"\n            height=\"1.25em\"\n            viewBox=\"0 0 24 24\"\n            fill=\"none\"\n            stroke=\"currentColor\"\n            stroke-width=\"2\"\n            stroke-linecap=\"round\"\n          >\n            <path d=\"M10 14l4-4M8 11l-3 3a4 4 0 0 0 5.7 5.7l3-3M16 13l3-3a4 4 0 0 0-5.7-5.7l-3 3\" />\n          </svg>\n        </button>\n      </div>\n    </div>\n    <textarea id=\"notes\" rows=\"4\"></textarea>\n  </div>\n</div>",
+      "requires": [],
+      "height": 460,
+      "group": "forms",
+      "url": "./reference/forms.html#forms-input-group-toolbar",
+      "preview": "./reference/previews/forms-input-group-toolbar.html",
+      "code": "./reference/code/forms-input-group-toolbar.txt",
+      "kitExample": "examples/forms-input-group-toolbar.html"
+    },
+    {
+      "id": "forms-input-group-send",
+      "title": "Centred button / message",
+      "use": "Leave a gap beside the message and keep the action centred as the textarea resizes. Connect it to application logic or use a submit button inside a real form.",
+      "html": "<div class=\"bds-field\">\n  <label for=\"message\">Message</label>\n  <div class=\"bds-input-group\">\n    <textarea id=\"message\" rows=\"3\"></textarea\n    ><button type=\"button\" class=\"bds-button\">Send</button>\n  </div>\n</div>",
+      "requires": [],
+      "height": 320,
+      "group": "forms",
+      "url": "./reference/forms.html#forms-input-group-send",
+      "preview": "./reference/previews/forms-input-group-send.html",
+      "code": "./reference/code/forms-input-group-send.txt",
+      "kitExample": "examples/forms-input-group-send.html"
     },
     {
       "id": "forms-datalist",

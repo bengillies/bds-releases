@@ -33,7 +33,7 @@ The shared visual library remains CSS-only. An optional, dependency-free `bds.js
 - Button groups distinguish independent actions from mutually exclusive selections. Selection groups use pressed state and arrow-key navigation with the optional module; native radio groups remain available without it.
 - Relay has four bordered BDS workspace lanes. Cards can move between lanes and reorder within a lane using desktop native dragging and pointer/touch drag handles. Visible move/reorder controls provide the keyboard/touch alternative. Counts and points update after every change. Cancellation leaves state unchanged.
 - One `.bds-close` control recipe is used on dialogs, popovers, drawers and sidebars. Link roles distinguish prose, muted/utility, navigation, and button-like navigation consistently.
-- Focus styling targets interactive controls/links, editors and keyboard-scrollable code/table regions, not arbitrary tabindex landmarks/reading destinations. `.bds-focusable[tabindex]` is an explicit custom-widget/scroll-region opt-in, not behaviour or semantics. Verify keyboard focus, native dialog return, skip targets and forced colours without a page-wide ring; never blur the page as a workaround.
+- Only native interactions, editors and focusable ARIA widgets get a focus outline. Page surfaces, iframes and scrolling destinations (including code, tables and named workspace regions) retain keyboard focus without outlines. Neither `.bds-focusable` nor `tabindex` supplies interactive semantics. Verify the focused container AND its nested controls.
 
 ## Distribution and extension contract
 

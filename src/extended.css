@@ -873,23 +873,59 @@
     overflow-wrap: anywhere;
     text-align: center;
   }
-  .bds-input-group > * + * {
+  .bds-input-group > :not(textarea) + * {
     margin-inline-start: -1px;
   }
   .bds-input-group > :focus-visible {
     position: relative;
     z-index: var(--bds-layer-raised);
   }
-  .bds-input-group > input {
+  .bds-input-group > :is(input, textarea) {
     flex: 1;
     inline-size: 0;
   }
+  /* Actions share the field edge, not the spacing of a button cluster. */
+  .bds-input-group > .bds-button {
+    min-inline-size: min(100%, var(--bds-target-min));
+    max-inline-size: 30%;
+    padding-inline: min(4cqi, var(--bds-control-padding-inline));
+  }
+  .bds-input-group:has(> textarea + .bds-button) {
+    gap: var(--bds-space-3);
+  }
+  .bds-input-group > textarea + .bds-button {
+    align-self: center;
+  }
+  .bds-input-group > .bds-toolbar {
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    gap: var(--bds-space-2);
+  }
+  .bds-input-group > .bds-toolbar .bds-button-group > .bds-button {
+    min-inline-size: max(var(--bds-target-min), var(--bds-control-min));
+    padding-inline: var(--bds-space-2);
+  }
+  .bds-input-group > .bds-toolbar + textarea {
+    flex-basis: 100%;
+    margin-inline-start: 0;
+    margin-block-start: -1px;
+  }
   @container bds-input-group (width < 14rem) {
-    .bds-input-group > :is(span, input) {
+    .bds-input-group:has(> span) > :is(span, input) {
       flex: 0 0 100%;
       max-inline-size: 100%;
     }
-    .bds-input-group > * + * {
+    .bds-input-group:has(> span) > * + * {
+      margin-inline-start: 0;
+      margin-block-start: -1px;
+    }
+  }
+  @container bds-input-group (width < 11rem) {
+    .bds-input-group:has(> .bds-button) > * {
+      flex: 0 0 100%;
+      max-inline-size: 100%;
+    }
+    .bds-input-group:has(> .bds-button) > :not(textarea) + * {
       margin-inline-start: 0;
       margin-block-start: -1px;
     }
@@ -1265,9 +1301,6 @@
   .bds-pane-footer {
     border-block-start: 1px solid var(--bds-color-border);
     padding-block-end: calc(var(--bds-pane-inset) + var(--bds-safe-bottom));
-  }
-  .bds-scroll-region.bds-focusable:focus-visible {
-    outline-offset: calc(-1 * var(--bds-focus-width));
   }
   @media screen {
     html:has(body > .bds-workspace[data-enhanced]) {

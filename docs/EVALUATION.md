@@ -1,6 +1,12 @@
 # BDS evaluation
 
-This file distinguishes automated evidence from subjective visual approval. The visual design is experimental until Ben reviews the apps and reference. Current review build: 0.10.0, 28 December 2026. Historical checkpoints below retain their original counts; the latest verification section is authoritative for the current build.
+This file distinguishes automated evidence from subjective visual approval. The visual design is experimental until Ben reviews the apps and reference. Current review build: 0.10.1, 28 December 2026. Historical checkpoints below retain their original counts; the latest verification section is authoritative for the current build.
+
+## 0.10.1 — Focus destinations and controls
+
+28 December 2026 — In the embedded rail/sidebar example on 0.10.0, keyboard navigation focused the non-overflowing work region with a solid outline in Chromium, Firefox and WebKit. On 0.10.1 all six targeted browser cases passed: the pane and embedding frame had no outline, Page Down scrolled the shortened pane, the toggle retained its ring, and controls, editors and custom widgets remained distinguishable from reading and scrolling targets. A standalone skip-link check in Chromium kept focus on the work region. This is not a visual sign-off or external application certification.
+
+After removing the local focus markers, nine targeted cases passed in Chromium, Firefox and WebKit. Checks include the pane header pseudo-element, background images and shadows on focus destinations, Page Down, and interactive control rings. Four connected-field examples were measured at 320px and 960px including RTL and doubled root text: shared edges, matching single-line heights, centred message action with a gap, wrapping toolbar and editable values. No application handlers were added or tested.
 
 ## 0.10.0 — BDS Check 0.1.0
 

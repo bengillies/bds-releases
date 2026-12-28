@@ -1,6 +1,6 @@
 # BDS — design and implementation contract
 
-Status: working 0.10.0 prototype. The four demos, system page, visible composition guide and complete component reference are the proving ground. Review their appearance with Ben before declaring visual decisions final. `docs/AUDIT.md` tracks consistency findings and the deliberately deferred backlog. See `docs/MIGRATION.md` for the native-class migration and generic feature boundary.
+Status: working 0.10.1 prototype. The four demos, system page, visible composition guide and complete component reference are the proving ground. Review their appearance with Ben before declaring visual decisions final. `docs/AUDIT.md` tracks consistency findings and the deliberately deferred backlog. See `docs/MIGRATION.md` for the native-class migration and generic feature boundary.
 
 ## Intent and visual direction
 
@@ -275,8 +275,16 @@ Decide which action each icon performs. Do not navigate as a side effect of reve
 
 ```html
 <!-- Inside nav.bds-rail. Use named icons in a narrow rail. -->
-<button type="button" class="bds-icon-button" aria-label="Projects" title="Projects"
-  hidden aria-controls="project-links">P</button>
+<button
+  type="button"
+  class="bds-icon-button"
+  aria-label="Projects"
+  title="Projects"
+  hidden
+  aria-controls="project-links"
+>
+  P
+</button>
 <a class="bds-icon-button" href="./review.html" aria-label="Review" title="Review">R</a>
 
 <!-- Inside the start sidebar’s nav.bds-scroll-region. -->
@@ -370,7 +378,7 @@ The base experience uses immediate details open/close. Optional size interpolati
 - Use visible labels, field hints, native constraints, and input-specific autocomplete. Whitespace-only names are invalid too.
 - Do not convey status with colour alone. Tags include meaningful text.
 - Keep focus visible on paper and inverse backgrounds. Test forced colours.
-- Focus rings belong to interactive elements, not every `[tabindex]` target. Native links with destinations, buttons, form controls, summaries, media controls, iframes and editable content receive the shared `:focus-visible` ring. Keyboard-scrollable `pre[tabindex=0]` and `.bds-table-region[tabindex=0]` retain a ring because scrolling is an interaction. A custom keyboard widget/scroll region can explicitly opt in with `.bds-focusable[tabindex]`; the app must supply its semantics, name and keyboard behaviour. A class never implements the widget. Structural landmarks, error summaries and reading destinations do not gain a page-wide ring from `tabindex=-1` (or from making an inert layout block tab-focusable). Preserve focus delivery for skip links, validation and assistive technology; do not remove tabindex or blur a destination merely to hide its outline. Do not autofocus an entire page on mount. Keep body/canvas reading type unchanged.
+- Focus rings belong to interactive elements only. Buttons, links with destinations, form controls, summaries, native media controls, editors and focusable ARIA widgets receive the shared `:focus-visible` ring. A `tabindex`, `.bds-focusable` or scrolling behaviour alone does not make an element interactive. Keep named page destinations, iframes, code blocks, tables and workspace scroll regions free of perimeter outlines. Preserve focus delivery and keyboard scrolling without adding any visual focus cue to these destinations. Prefer native controls; a custom widget needs the correct role, accessible name and keyboard behaviour. Do not blur a destination, remove its tabindex, or autofocus an entire page to work around styling.
 - Dialogs have visible names and close/cancel actions. Browser opening is native; mutation occurs only on explicit submission. Restore focus after rerendering removes an invoker.
 - Search and filter result counts use polite announcements. Important task outcomes have status regions.
 - Charts have data text. Spatial controls have equivalent form options.
@@ -389,6 +397,14 @@ Implemented variants and their exact markup are in `./reference/` and `component
 `.bds-button` defaults to primary dark ink/light text. `data-variant=secondary/quiet/accent/success/warning/danger` adds outline, quiet, blue, confirmation, caution or destructive emphasis. `data-size=small/default/large` changes padding/type while preserving the target floor. Each tone/size has enabled/disabled reference examples on both canvas and inverse panels. The inverse foreground and disabled rules are shared; do not apply a separate app colour filter. Disabled controls do not gain an enabled hover colour. Labels explain the action; success/danger colour alone does not communicate the consequence.
 
 Busy submission uses native `disabled`, `aria-busy=true`, retained text such as “Saving draft…” and optional decorative `.bds-spinner`. The application owns the pending state and eventual success/error. Do not ship a permanently spinning pretend interaction. A `.bds-button-group` is a labelled group of independent actions; native segments and enhanced exclusive groups are different recipes. Joined input prefixes/suffixes use `.bds-input-group`; its single-stroke boundaries and focused child stacking are shared, not local border offsets. Below 14rem of group width the pieces stack in DOM order to leave the input usable. Prefix/suffix text does not replace a complete input label.
+
+For actions on **one field**, put the label and hint outside `.bds-input-group` inside `.bds-field`. Choose one arrangement (direct children, in reading order):
+
+- Short `.bds-button` before and/or after an input: equal-height joined edges for adjustments or lookup.
+- Textarea then `.bds-button`: a centred action such as Send separated by `--bds-space-3`. The gap remains when stacked.
+- `.bds-toolbar` then textarea: join related commands in a named `.bds-button-group` (`role="group"`) inside the toolbar. It fits its contents at the start edge of the textarea. Give every letter or icon button an `aria-label` and a matching `title`.
+
+Side actions stack below 11rem of group width. Keep buttons separate from labels, use explicit types and meaningful names, and let the application handle adjustments, editing and submission. Don't hard-code heights or negative margins. Whole-form actions belong outside the group.
 
 ### Native-first application patterns
 

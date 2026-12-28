@@ -2,6 +2,12 @@
 
 For consumer-facing, per-version actions and verification, use the hosted `../upgrades/` section or the kit's `UPGRADING.md` and offline `upgrades/index.html`. This file retains the repository migration history; generated guides distinguish historical/superseded patterns from current recommendations.
 
+## 0.10.1: interactive focus only
+
+No markup migration for native controls or standard panes. The 0.10.1 policy supersedes the earlier scroll-region exception: neither scrolling nor `.bds-focusable[tabindex]` alone grants a focus ring. Keep skip targets and named keyboard scroll regions focusable. Prefer a real button or link for actions; audit custom widgets for the right role and complete keyboard handling. Retest with BDS Check 0.1.1.
+
+Optional: `.bds-input-group` now joins adjacent buttons to a field and accepts a toolbar before a textarea. Remove local layout overrides and verify narrow widths if you already used these combinations. Unit prefixes and suffixes need no changes.
+
 ## 0.10.0: versioned contracts
 
 Tab examples now put the accessible name on `nav.bds-tab-list`. The controller preserves its `aria-label` or `aria-labelledby` when promoting it to a tablist. A wrapper label remains a fallback; move that name to the navigation to support the unenhanced page as well.

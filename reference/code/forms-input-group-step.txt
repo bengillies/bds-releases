@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Connected buttons / adjust a value — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="tempo">Tempo (beats per minute)</label>
+  <div class="bds-input-group">
+    <button type="button" class="bds-button" aria-label="−5 beats per minute">−5</button
+    ><input type="number" id="tempo" value="120" min="40" max="240" /><button
+      type="button"
+      class="bds-button"
+      aria-label="+5 beats per minute"
+    >
+      +5
+    </button>
+  </div>
+</div></div></main></div></body></html>

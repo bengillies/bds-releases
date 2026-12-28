@@ -356,8 +356,23 @@
                       <input type="checkbox" />
                       <span>Include time to think</span>
                     </label>
+                    <div class="bds-field">
+                      <label for="sample-tempo">Tempo (beats per minute)</label>
+                      <div class="bds-input-group">
+                        <button type="button" class="bds-button" aria-label="−5 beats per minute">
+                          −5
+                        </button>
+                        <input id="sample-tempo" type="number" min="40" max="240" value="120" />
+                        <button type="button" class="bds-button" aria-label="+5 beats per minute">
+                          +5
+                        </button>
+                      </div>
+                      <p class="bds-field-message">
+                        Layout example. The app supplies the step actions.
+                      </p>
+                    </div>
                     <a class="bds-link bds-utility" href="../reference/forms.html">
-                      All form controls and states
+                      All form controls, connected actions and editor toolbars
                     </a>
                   </div>
                 </section>

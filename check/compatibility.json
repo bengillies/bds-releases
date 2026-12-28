@@ -1,8 +1,8 @@
 {
-  "bds": "0.10.0",
+  "bds": "0.10.1",
   "minimumBds": "0.10.0",
   "contractSchema": 1,
-  "checker": "0.1.0",
-  "kitManifestSHA256": "4d54354c0531cc970d87df490986331aec25647cc69e1d00c469437431c681ec",
+  "checker": "0.1.1",
+  "kitManifestSHA256": "2362fe505d187e7eef9e9d90e8071c2a033861404a18fe7c2d7ce66acc009740",
   "node": ">=24"
 }
