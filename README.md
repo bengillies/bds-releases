@@ -1,5 +1,9 @@
 # BDS releases
 
+Open the **Website** link in this repository’s About section for the design system, downloads, BDS Check and upgrade guides. Agents can start at `llms.txt` relative to the site root.
+
+GitHub Pages serves the generated site from `gh-pages`. Development and build history stay private.
+
 [Releases](https://github.com/bengillies/bds-releases/releases) is the distribution channel for the Ben Gillies Design System (BDS) and BDS Check. This repository contains no development history. Only published immutable releases count. Do not use GitHub's automatically generated source archives.
 
 | Product | Tag | Attached files |
