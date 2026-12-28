@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Using BDS — composition guide</title>
+    <link rel="stylesheet" href="../src/bds.css" />
+    <link rel="stylesheet" href="../catalog/catalog.css" />
+  </head>
+  <body>
+    <a class="bds-skip bds-button" href="#main">Skip to content</a>
+    <header class="bds-site-header">
+    <a class="bds-brand" href="../" aria-label="BDS home">bds<span class="bds-accent">/</span></a>
+    <nav aria-label="BDS site"><ul class="bds-nav"><li><a href="../">Home</a></li><li><a href="../catalog/">System</a></li><li><a href="../guide/" aria-current="page">Using BDS</a></li><li><a href="../reference/">Reference</a></li><li><a href="../demos/">Demos</a></li><li><a href="../upgrades/">Upgrades</a></li><li><a href="../check/">Check</a></li><li><a href="../getting-started/">Get BDS</a></li></ul></nav>
+  </header>
+    <div class="bds-page">
+      <div class="bds-stack" data-space="section">
+        <main id="main">
+          <div class="bds-stack catalog-sections" data-space="section">
+            <header class="catalog-heading bds-masthead">
+              <div class="bds-stack" data-space="sm">
+                <p class="bds-label">Using BDS</p>
+                <h1>How to compose a page.</h1>
+                <p class="bds-copy">
+                  Start with the person’s task. Choose a structure, give each space one owner, then
+                  add only the components the task needs.
+                </p>
+              </div>
+            </header>
+            <details class="bds-page-contents">
+              <summary>On this page</summary>
+              <nav aria-label="On this page">
+                <ul class="bds-side-nav">
+                  <li><a href="#choose-a-page">Choose a page</a></li>
+                  <li><a href="#navigation">Navigation and location</a></li>
+                  <li><a href="#pane-layout">Icon rails and workspace sidebars</a></li>
+                  <li><a href="#space-ownership">Who owns the space?</a></li>
+                  <li><a href="#grids">Choosing a grid</a></li>
+                  <li><a href="#type-and-measure">Type and measure</a></li>
+                  <li><a href="#choose-a-surface">Choose a surface</a></li>
+                  <li><a href="#forms-and-actions">Forms and actions</a></li>
+                  <li><a href="#layers-and-behaviour">Layers and motion</a></li>
+                  <li><a href="#native-and-enhanced">Native HTML or enhancement?</a></li>
+                  <li><a href="#page-document">Document recipe</a></li>
+                  <li><a href="#page-form">Form recipe</a></li>
+                  <li><a href="#page-workspace">Single-sidebar recipe</a></li>
+                  <li><a href="#page-multi-pane">Multi-pane workspace recipe</a></li>
+                </ul>
+              </nav>
+            </details>
+            <section class="bds-rule catalog-guide-section" id="choose-a-page">
+              <header class="catalog-section-heading">
+                <h2>Choose a page, not a pile of components.</h2>
+                <p class="bds-copy-small">
+                  The complete recipes below are working examples, not sketches. Use their document
+                  structure; replace their sample content and links.
+                </p>
+              </header>
+              <ol class="catalog-rule-list bds-copy-small">
+                <li>
+                  <strong>Reading:</strong>
+                  use an article, prose measure and contents links. A short document rarely needs a
+                  fixed application sidebar.
+                </li>
+                <li>
+                  <strong>A coherent input task:</strong>
+                  use a bounded form region with visible labels, grouped fields and one clear
+                  outcome. Do not stretch a form across a dashboard grid.
+                </li>
+                <li>
+                  <strong>A single-sidebar application:</strong>
+                  use
+                  <code>.bds-app-shell</code>
+                  for a navigation tree beside a scrolling page. A collapsed rail replaces the tree.
+                  Choose a drawer for an occasional overlay.
+                </li>
+                <li>
+                  <strong>A multi-pane workspace:</strong>
+                  use
+                  <code>.bds-workspace</code>
+                  for rich, interactive web applications with complex workflows. An optional icon
+                  rail sits beside contextual links, with a separate tool on demand. Each pane
+                  scrolls independently. Never nest this layout in the single-sidebar shell.
+                </li>
+                <li>
+                  Choose the closest recipe first. Add cards, feedback, tabs or a drawer only when
+                  they solve a real task. Check narrow and enlarged-text layouts before adding
+                  bespoke spacing.
+                </li>
+              </ol>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="navigation">
+              <header class="catalog-section-heading">
+                <h2>Give navigation one home.</h2>
+                <p class="bds-copy-small">
+                  Choose a navigation pattern for the task, then keep its destinations, names, order
+                  and current states predictable. Consistency does not mean horizontal navigation
+                  everywhere.
+                </p>
+              </header>
+              <dl class="catalog-use-list">
+                <div>
+                  <dt>Small site</dt>
+                  <dd>
+                    For a few shallow, traditional document pages, use a normal in-flow header with
+                    horizontal links. Keep links visible and wrapping on mobile. The header scrolls
+                    away; it is not a floating app bar.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Mixed site</dt>
+                  <dd>
+                    If some top-level pages are shallow and others have deeper section routes, keep
+                    the same in-flow horizontal site menu on every page. Add a full-height local
+                    sidebar only inside the sections that need one. Do not duplicate global links or
+                    render empty sidebars on shallow pages. Copy the linked Mixed site examples.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Rich / deep</dt>
+                  <dd>
+                    For self-contained complex apps or uniformly deep libraries, use one primary
+                    sidebar with grouped destinations and subpages. On narrow screens open that same
+                    sidebar from its labelled icon. Do not add a competing horizontal primary menu
+                    above it.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Groups</dt>
+                  <dd>
+                    Use native details.bds-nav-group disclosures for expandable sections.
+                    Independent by default; a shared name makes sibling groups an accordion. Open
+                    the current page's ancestors on direct loads. Summaries toggle; links navigate.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Subpages</dt>
+                  <dd>
+                    A real parent link followed by a nested navigation list expresses page
+                    hierarchy. A group can contain an Overview link instead. Never combine a
+                    navigation link with a disclosure summary.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Supporting</dt>
+                  <dd>
+                    In-page contents jump to sections after the introduction. Breadcrumbs can
+                    explain deep ancestry. Neither is another primary navigation system, and neither
+                    is mandatory chrome on every page.
+                  </dd>
+                </div>
+              </dl>
+              <div class="bds-prose">
+                <p>
+                  These documentation pages, including Reference, retain the same visible in-flow
+                  site menu. Reference adds a secondary sidebar containing only reference
+                  categories. Common’s dashboard uses Finance and Studio groups with a return link
+                  in the
+                  <a href="../reference/app-shell.html#app-shell-footer">sidebar footer</a>
+                  . Its separate workspace uses an area rail and contextual sidebar. Different
+                  navigation scopes can coexist; duplicating the same global destinations is the
+                  problem, not combining orientations.
+                </p>
+                <p>
+                  Enhanced shell sidebars fill the viewport from top to bottom by default, for
+                  primary or secondary navigation. Put any site header inside
+                  <code>.bds-app-main</code>
+                  , beside the sidebar, not above the shell. The header and content expand together
+                  when navigation hides. On mobile the same sidebar becomes a full-height modal;
+                  without enhancement navigation remains readable in flow. Do not add a
+                  header-height offset or a shorter section-sidebar override.
+                </p>
+                <p>
+                  Use
+                  <code>aria-current="page"</code>
+                  on an exact page link and
+                  <code>aria-current="location"</code>
+                  for a same-document destination; omit inactive attributes. Mark a current group
+                  visually without pretending its summary is the current page. Native groups work
+                  without JS; optional shell behaviour preserves the same DOM through
+                  rail/mobile/maximise states.
+                </p>
+                <p>
+                  Use your own product routes. Test direct subpage loads, expanding groups, browser
+                  history, keyboard, narrow/enlarged text and no-script content. Do not copy the
+                  rejected universal sticky bar or hidden right-hand menu. Keep content tools such
+                  as playback, selection and filters in flow by default. Only pin them when their
+                  continuous availability outweighs lost reading space; check enlarged text, short
+                  viewports and scroll-following clearance. The compact sidebar invoker remains
+                  reachable while scrolling.
+                </p>
+              </div>
+              <div class="bds-cluster bds-utility">
+                <a class="bds-link" href="../reference/previews/navigation-mixed-site-home.html">
+                  Mixed site: follow the linked ordinary and sidebar pages
+                </a>
+                <a class="bds-link" href="../reference/navigation.html">
+                  Document navigation examples
+                </a>
+                <a class="bds-link" href="../reference/app-shell.html">
+                  Grouped sidebar and subpage examples
+                </a>
+                <a class="bds-link" href="../specs/navigation.md">Full navigation contract</a>
+              </div>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="space-ownership">
+              <header class="catalog-section-heading">
+                <h2>Who owns the space?</h2>
+                <p class="bds-copy-small">
+                  Most layout problems come from paying for the same space twice. Components should
+                  fit together without compensating negative margins or per-child adjustments.
+                </p>
+              </header>
+              <div class="bds-prose">
+                <ul>
+                  <li>
+                    <code>.bds-page</code>
+                    owns the outside gutters. Use it once per main page region, not inside every
+                    card.
+                  </li>
+                  <li>
+                    <code>.bds-stack</code>
+                    owns vertical gaps. Use
+                    <code>data-space="section"</code>
+                    between major sections, default between related groups, and
+                    <code>sm</code>
+                    inside a tightly related heading or field group.
+                  </li>
+                  <li>
+                    <code>.bds-grid</code>
+                    owns gaps between peers. Default is intrinsic;
+                    <code>pairs</code>
+                    caps at two columns. Use columns for genuinely unequal main/aside content.
+                  </li>
+                  <li>
+                    <code>.bds-panel</code>
+                    owns its inside padding and border. Cards, banners and disclosure bodies already
+                    own their insets: do not wrap them in another panel by default.
+                  </li>
+                  <li>
+                    <code>.bds-prose</code>
+                    owns reading rhythm. Use it around related paragraphs, lists and figures, not
+                    around an operational toolbar.
+                  </li>
+                </ul>
+              </div>
+              <pre
+                role="group"
+                tabindex="0"
+                aria-label="Space ownership example"
+              ><code>&lt;main class="bds-page"&gt;
+  &lt;div class="bds-stack" data-space="section"&gt;
+    &lt;header class="bds-masthead"&gt;&lt;h1&gt;Project overview&lt;/h1&gt;&lt;/header&gt;
+    &lt;section class="bds-stack" aria-labelledby="projects-title"&gt;
+      &lt;h2 id="projects-title"&gt;Projects&lt;/h2&gt;
+      &lt;div class="bds-grid" data-layout="cards"&gt;
+        &lt;article class="bds-panel"&gt;…&lt;/article&gt;
+        &lt;article class="bds-panel"&gt;…&lt;/article&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/div&gt;
+&lt;/main&gt;</code></pre>
+              <p class="bds-copy-small">
+                Avoid a panel inside a panel merely to get padding, a stack plus margins on every
+                child, fixed-height text boxes, or smaller text to force desktop columns onto a
+                phone. Let intrinsic grids reflow. Use
+                <code>.bds-form-region</code>
+                for the shared form measure.
+              </p>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="grids">
+              <header class="catalog-section-heading">
+                <h2>Choosing a grid.</h2>
+                <p class="bds-copy-small">
+                  Choose a relationship, not a column count. Each direct child is one item. The
+                  width that matters is the space inside the layout, after any sidebar, gutters and
+                  panel padding. No script or twelve-column arithmetic is needed.
+                </p>
+              </header>
+              <div class="bds-prose">
+                <h3>How many peers fit?</h3>
+                <p>
+                  Start with
+                  <code>.bds-grid</code>
+                  for repeated items. The default minimum is 18rem. Use
+                  <code>data-layout="metrics"</code>
+                  for short facts (12rem) and
+                  <code>data-layout="cards"</code>
+                  for richer records (20rem). Tracks share leftover space equally. Below the
+                  minimum, a single item fits the available width.
+                </p>
+                <p>
+                  Two cards need 40rem plus one gap. Three need 60rem plus two gaps. Empty columns
+                  collapse, but an odd final item in a multi-row grid keeps its column width. To
+                  tune a particular collection, set
+                  <code>--bds-grid-min</code>
+                  on that grid in your app layer. The grid uses
+                  <code>--bds-layout-gap</code>
+                  between items.
+                </p>
+              </div>
+              <div class="bds-prose">
+                <h3>When does the relationship matter?</h3>
+                <ul>
+                  <li>
+                    Comparing peers in rows of two? Use
+                    <code>.bds-grid</code>
+                    with
+                    <code>data-layout="pairs"</code>
+                    to stack below 48rem.
+                  </li>
+                  <li>
+                    A main task and supporting context? Use
+                    <code>.bds-columns</code>
+                    for a 2:1 split from 55rem. Choose
+                    <code>data-ratio="equal"</code>
+                    for two equal regions instead. Either way, put the first reading task first in
+                    HTML.
+                  </li>
+                  <li>
+                    Reading with section links? Use
+                    <code>.bds-document</code>
+                    with
+                    <code>data-layout="reader"</code>
+                    to move contents beside the text from 60rem. The default document includes a
+                    library and gains its third column at 80rem.
+                  </li>
+                  <li>
+                    Actions or navigation? Use
+                    <code>.bds-cluster</code>
+                    for wrapping items of different widths. Use
+                    <code>.bds-stack</code>
+                    for an always-vertical sequence.
+                  </li>
+                </ul>
+              </div>
+              <div class="bds-cluster bds-utility">
+                <a class="bds-link" href="../reference/previews/layouts-grid-cards.html">
+                  Card grid example
+                </a>
+                <a class="bds-link" href="../reference/previews/layouts-grid-pairs.html">
+                  Paired comparison
+                </a>
+                <a class="bds-link" href="../reference/previews/layouts-columns-main-aside.html">
+                  Main and aside
+                </a>
+              </div>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="type-and-measure">
+              <header class="catalog-section-heading">
+                <h2>Choose type by its job.</h2>
+                <p class="bds-copy-small">
+                  A change of size should communicate a change of role, not compensate for a cramped
+                  layout.
+                </p>
+              </header>
+              <dl class="catalog-use-list">
+                <div>
+                  <dt>Introduce</dt>
+                  <dd>
+                    Use a
+                    <a href="../reference/type.html#type-display">display title</a>
+                    for a short opening statement, as in Elsewhere. Keep ordinary headings at their
+                    native level and size.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Read</dt>
+                  <dd>
+                    Body,
+                    <code>.bds-copy</code>
+                    and
+                    <code>.bds-prose</code>
+                    : 1.5rem Georgia, 24px nominal. Prose is limited to a comfortable 64ch measure.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Explain</dt>
+                  <dd>
+                    <code>.bds-copy-small</code>
+                    : 1.25rem Georgia, 20px nominal. Card descriptions, shorter guidance and
+                    supporting explanations.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Support</dt>
+                  <dd>
+                    <code>.bds-utility</code>
+                    : 1.125rem Georgia, 18px nominal. Download/permalink links and short supporting
+                    instructions. Use a
+                    <code>.bds-cluster.bds-utility</code>
+                    for a wrapping action row, not a large prose paragraph or a smaller mono
+                    metadata label.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Show source</dt>
+                  <dd>
+                    Block code: 1.125rem mono with 1.5 leading. Inline code follows its sentence;
+                    <code>pre &gt; code</code>
+                    inherits the block size without scaling twice.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Operate</dt>
+                  <dd>
+                    Controls, navigation and
+                    <code>.bds-ui</code>
+                    : 1rem sans-serif. Concise operational facts, not every sentence in an
+                    application. Field hints are 1rem Georgia.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Annotate</dt>
+                  <dd>
+                    <code>.bds-meta</code>
+                    and
+                    <code>.bds-label</code>
+                    : 0.875rem mono. Secondary dates, identifiers and short eyebrow labels. Not
+                    primary navigation or instructions.
+                  </dd>
+                </div>
+              </dl>
+              <p class="bds-copy-small">
+                Heading levels express document structure. Do not skip a level to obtain a smaller
+                appearance. Change the layout before reducing type; the browser root remains 100%
+                and user text settings must reflow.
+              </p>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="choose-a-surface">
+              <header class="catalog-section-heading">
+                <h2>Choose a boundary with a purpose.</h2>
+                <p class="bds-copy-small">
+                  Start without a box. Add a boundary when it clarifies grouping or an important
+                  state.
+                </p>
+              </header>
+              <p class="bds-copy-small">
+                Give each transition one boundary. If a disclosure, table or card already ends in a
+                border, let the next section use whitespace: put
+                <code>.bds-section[data-boundary="space"]</code>
+                inside a parent
+                <code>.bds-stack[data-space="section"]</code>
+                . The parent owns the gap; the section adds neither another rule nor another inset.
+                Use a
+                <a href="../reference/layouts.html#layouts-rule">section rule</a>
+                only when its edge communicates a distinct grouping change. The complete page
+                recipes below use this composition after their source disclosures.
+              </p>
+              <p class="bds-copy-small">
+                For comparing columns, use a
+                <a href="../reference/data.html#data-table">table</a>
+                . For acting on individual records in a narrow pane, use
+                <a href="../reference/data.html#data-summary-actions">summary rows with actions</a>
+                . Common uses these for invoice payments so the controls stay with the client and
+                amount.
+              </p>
+              <div class="bds-table-region" role="region" aria-label="Surface choices" tabindex="0">
+                <table class="bds-table">
+                  <caption>When to use each surface</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Pattern</th>
+                      <th scope="col">Use when</th>
+                      <th scope="col">Avoid when</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Prose / no box</th>
+                      <td>Sustained reading with one hierarchy.</td>
+                      <td>Unrelated records need independent boundaries.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Panel / inset</th>
+                      <td>A related group or quiet supporting explanation needs an inset.</td>
+                      <td>A card or disclosure already owns a boundary.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Card</th>
+                      <td>One record has a title, description and optional actions/media.</td>
+                      <td>Each sentence would become a card.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Collection / table</th>
+                      <td>Repeated records need scanning or exact column comparison.</td>
+                      <td>Items have no shared fields or meaningful order.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Banner / tag</th>
+                      <td>An outcome needs explanation / a record needs a concise state.</td>
+                      <td>Colour or a tag would replace the actual explanation.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Lane</th>
+                      <td>A workflow stage must contain and visually group work cards.</td>
+                      <td>A decorative column has no workflow meaning.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Inverse</th>
+                      <td>A deliberate contrasting region needs emphasis.</td>
+                      <td>It is being used as a substitute for hierarchy everywhere.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="forms-and-actions">
+              <header class="catalog-section-heading">
+                <h2>Make the next action unambiguous.</h2>
+                <p class="bds-copy-small">
+                  Use visible labels, native controls and hints connected by
+                  <code>aria-describedby</code>
+                  . Group related choices with fieldsets and legends.
+                </p>
+              </header>
+              <div class="bds-prose">
+                <p>
+                  Buttons perform actions; links have destinations, even when styled as buttons.
+                  Start with one primary action and a secondary alternative. Success and danger
+                  variants reinforce meaningful labels, never replace them.
+                </p>
+                <p>
+                  Use a field group for label, control and hint. Use a stack between groups. Let
+                  text wrap instead of fixing control heights. The application owns validation
+                  results, saving, loading, permissions and recovery; a layout example must not
+                  pretend to save.
+                </p>
+                <p>
+                  Use horizontal or vertical tabs for genuinely related views. Page tabs stay links;
+                  enhanced in-page tabs need the optional module. A button group is a set of
+                  actions, not an exclusive selection group.
+                </p>
+              </div>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="layers-and-behaviour">
+              <header class="catalog-section-heading">
+                <h2>Separate position, layer and behaviour.</h2>
+                <p class="bds-copy-small">
+                  A z-index name does not make an element fixed, modal, animated or accessible.
+                </p>
+              </header>
+              <div class="bds-prose">
+                <p>
+                  Use
+                  <code>data-layer</code>
+                  for named stacking roles. Use
+                  <code>.bds-layer-group</code>
+                  only for deliberate local isolation. Native dialogs and popovers use the browser’s
+                  top layer, not the numeric scale.
+                </p>
+                <p>
+                  Keep global fixed tools outside transformed or isolated content ancestors.
+                  Floating actions use safe-area offsets and reserved bottom clearance. The generic
+                  drawer can be a modal dialog or a non-modal popover. Choose based on whether
+                  background interaction must remain available; neither supplies the feature placed
+                  inside it.
+                </p>
+                <p>
+                  Motion should explain a state change: sidebar expansion, a drawer arriving from
+                  its edge, a disclosure opening or a control changing state. Shared 60, 80 and
+                  100ms timings keep it quick. Reduced motion removes these effects without delaying
+                  access to the content.
+                </p>
+              </div>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="native-and-enhanced">
+              <header class="catalog-section-heading">
+                <h2>HTML first. JavaScript only for behaviour.</h2>
+                <p class="bds-copy-small">
+                  BDS is ordinary semantic HTML with CSS classes. There are no unregistered custom
+                  tags, registered Custom Elements or Shadow DOM.
+                </p>
+              </header>
+              <div class="bds-prose">
+                <p>
+                  Use real
+                  <code>main</code>
+                  ,
+                  <code>article</code>
+                  ,
+                  <code>nav</code>
+                  ,
+                  <code>aside</code>
+                  ,
+                  <code>form</code>
+                  and headings when they convey meaning. Use a
+                  <code>div</code>
+                  for a layout-only wrapper. Classes such as
+                  <code>.bds-stack</code>
+                  do not create semantics or behaviour.
+                </p>
+                <p>
+                  Native links, forms, details, popovers, and command-invoked dialogs need no BDS
+                  script in the supported modern browsers. A floating button can open a generic
+                  drawer this way; that does not make an app feature such as Ask AI script-free. BDS
+                  supplies no AI component or service. Compose stacks, fields, actions and a drawer;
+                  the application owns requests, state and any backend.
+                </p>
+                <p>
+                  Only load
+                  <code>bds.js</code>
+                  for single-sidebar shells, multi-pane workspaces, in-page tabs or exclusive button
+                  groups. Without it, those examples retain navigation and content in normal flow.
+                  Read each reference example’s declared requirements. Native invoker support is not
+                  polyfilled for older browsers.
+                </p>
+              </div>
+            </section>
+            <section class="bds-rule catalog-guide-section" id="pane-layout">
+              <header class="catalog-section-heading">
+                <h2>Icon rails and workspace sidebars.</h2>
+                <p class="bds-copy-small">
+                  Use the
+                  <a href="#page-multi-pane">multi-pane recipe</a>
+                  for a dedicated tool route. Keep a report that just needs page navigation in the
+                  <a href="#page-workspace">single-sidebar shell</a>
+                  .
+                </p>
+              </header>
+              <ul class="catalog-rule-list bds-copy-small"><li><a href="../reference/workspace.html#workspace-rail">Icon rail</a> — A few named destinations, always visible.</li><li><a href="../reference/workspace.html#workspace-start-pane">Navigation sidebar</a> — One scrollable list beside the work.</li><li><a href="../reference/workspace.html#workspace-rail-sidebar">Icon rail and navigation sidebar</a> — Projects and Resources change the list; the Review link opens a page directly.</li><li><a href="../reference/workspace.html#workspace-end-pane">Tool sidebar</a> — Open a draft or inspector on demand.</li><li><a href="../reference/workspace.html#workspace-rail-tool">Icon rail and tool sidebar</a> — Keep area shortcuts but omit the list.</li><li><a href="../reference/workspace.html#workspace-sidebars">Both sidebars</a> — Browse files and take notes without an area rail.</li><li><a href="../reference/composition.html#composition-multi-pane">Icon rail and both sidebars</a> — Combine area links, a file list and an optional tool.</li></ul>
+              <div class="bds-stack" data-space="sm">
+                <h3>Does the icon reveal choices or go somewhere?</h3>
+                <p class="bds-copy-small">
+                  Use a named
+                  <strong>button</strong>
+                  to show a list. In the mixed example, Projects and Resources change only the
+                  sidebar. On a phone the drawer stays open; on a wide screen a hidden sidebar
+                  reopens. Put the category’s landing page first in the list. Selecting a category
+                  again keeps the list open.
+                </p>
+                <p class="bds-copy-small">
+                  Use an ordinary
+                  <strong>link</strong>
+                  for a direct destination like Review (the tick at the foot of the rail). A link
+                  navigates and dismisses compact navigation. It never opens another list. Do not
+                  combine these jobs in one control.
+                </p>
+                <p class="bds-copy-small">
+                  Give the button
+                  <code>type="button" hidden aria-controls="project-links"</code>
+                  . Give the matching group of links
+                  <code>id="project-links"</code>
+                  in the start scroller. Leave groups visible in the HTML. The optional module
+                  exposes the buttons and manages the selected list. Without it, people can still
+                  use every link.
+                </p>
+              </div>
+              <p class="bds-copy-small">
+                The icon rail (
+                <code>.bds-rail</code>
+                ) stays visible on its own. With a navigation sidebar (
+                <code>.bds-pane[data-side="start"]</code>
+                ), both move behind the navigation button below 60rem. In a narrow preview, choose
+                Toggle files to see them together. The tool sidebar (
+                <code>.bds-pane[data-side="end"]</code>
+                ) opens separately with Notes.
+              </p>
+              <ol class="catalog-rule-list bds-copy-small">
+                <li>
+                  Place the optional rail and start pane before the main pane, then the optional end
+                  pane. Name every icon. The pressed button identifies the list being browsed;
+                  <code>aria-current</code>
+                  identifies the actual destination. These can differ.
+                </li>
+                <li>
+                  Keep each header short. Put wrapping tools and content in one
+                  <code>.bds-scroll-region</code>
+                  per pane. A footer can hold a draft field. The pane owns insets; do not add
+                  another page gutter.
+                </li>
+                <li>
+                  Match a toggle to each pane ID and include a named Close button. Put a floating
+                  launcher after the main scroller, not inside it.
+                </li>
+                <li>
+                  Navigation docks from 60rem. The end tool starts closed and fills the height. At
+                  30rem and above, it reserves space down to an 18rem main column (
+                  <code>--bds-pane-main-min</code>
+                  ), then overlaps just the shortfall. The exposed page stays interactive. Below
+                  30rem the same tool fills the screen as a modal. Without the module everything
+                  reads in source order.
+                </li>
+              </ol>
+            </section>
+            <section class="bds-section catalog-guide-section" data-boundary="space" id="page-document"><header class="catalog-section-heading"><h2>Document page recipe.</h2><p class="bds-copy-small">Use for sustained reading and section navigation. Avoid panels around every paragraph.</p></header><dl class="catalog-use-list"><div><dt>Use when</dt><dd>A handbook, article or reference document with a clear reading order.</dd></div><div><dt>Avoid when</dt><dd>A persistent multi-tool application with stateful navigation.</dd></div><div><dt>Requires</dt><dd>CSS and native HTML only. No BDS JavaScript.</dd></div></dl><div class="bds-cluster"><a class="bds-button" href="../reference/previews/composition-document.html">Open full-page example</a><a class="bds-link bds-utility" href="../reference/code/composition-document.txt" download="composition-document.html">Download runnable HTML</a></div><details class="bds-disclosure"><summary>View complete page markup</summary><div class="bds-disclosure-body"><pre tabindex="0"><code>&lt;a class=&quot;bds-skip bds-button&quot; href=&quot;#document-main&quot;&gt;Skip to document&lt;/a&gt;
+&lt;div class=&quot;bds-page&quot;&gt;
+  &lt;div class=&quot;bds-stack&quot; data-space=&quot;section&quot;&gt;
+    &lt;header class=&quot;bds-masthead&quot;&gt;
+      &lt;a class=&quot;bds-brand&quot; href=&quot;#document-main&quot;&gt;Field guide&lt;span class=&quot;bds-accent&quot;&gt;/&lt;/span&gt;&lt;/a&gt;
+    &lt;/header&gt;
+    &lt;div class=&quot;bds-document&quot; data-layout=&quot;reader&quot;&gt;
+      &lt;nav class=&quot;bds-contents&quot; aria-label=&quot;On this page&quot;&gt;
+        &lt;div class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+          &lt;p class=&quot;bds-label&quot;&gt;On this page&lt;/p&gt;
+          &lt;ul class=&quot;bds-side-nav&quot;&gt;
+            &lt;li&gt;&lt;a href=&quot;#principle&quot;&gt;The principle&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href=&quot;#checklist&quot;&gt;Before you finish&lt;/a&gt;&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+      &lt;/nav&gt;
+      &lt;main id=&quot;document-main&quot;&gt;
+        &lt;article&gt;
+          &lt;div class=&quot;bds-stack&quot; data-space=&quot;lg&quot;&gt;
+            &lt;header&gt;
+              &lt;div class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+                &lt;p class=&quot;bds-label&quot;&gt;Reading page&lt;/p&gt;
+                &lt;h1&gt;Leave room for the idea.&lt;/h1&gt;
+                &lt;p class=&quot;bds-copy&quot;&gt;
+                  Start with a useful structure, then let the words do the work.
+                &lt;/p&gt;
+              &lt;/div&gt;
+            &lt;/header&gt;
+            &lt;div class=&quot;bds-prose&quot;&gt;
+              &lt;h2 id=&quot;principle&quot;&gt;The principle&lt;/h2&gt;
+              &lt;p&gt;
+                Use a real article, a comfortable reading measure and meaningful headings. The page
+                owns the outside space; the prose owns the reading rhythm.
+              &lt;/p&gt;
+              &lt;aside class=&quot;bds-inset&quot;&gt;
+                &lt;p&gt;Not every paragraph needs its own bordered box.&lt;/p&gt;
+              &lt;/aside&gt;
+              &lt;h2 id=&quot;checklist&quot;&gt;Before you finish&lt;/h2&gt;
+              &lt;ul&gt;
+                &lt;li&gt;Check the reading order.&lt;/li&gt;
+                &lt;li&gt;Keep links meaningful.&lt;/li&gt;
+                &lt;li&gt;Try a narrow window and larger text.&lt;/li&gt;
+              &lt;/ul&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+      &lt;/main&gt;
+    &lt;/div&gt;
+    &lt;footer class=&quot;bds-footer&quot;&gt;A native HTML reading page. No script required.&lt;/footer&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div></details></section><section class="bds-section catalog-guide-section" data-boundary="space" id="page-form"><header class="catalog-section-heading"><h2>Form page recipe.</h2><p class="bds-copy-small">Use for one coherent input task. The browser owns controls/reset; the application must connect Save.</p></header><dl class="catalog-use-list"><div><dt>Use when</dt><dd>Settings, a brief or a focused data-entry task.</dd></div><div><dt>Avoid when</dt><dd>A full-width dashboard grid, or disconnected fields without a shared task.</dd></div><div><dt>Requires</dt><dd>CSS and native HTML only. No BDS JavaScript.</dd></div></dl><div class="bds-cluster"><a class="bds-button" href="../reference/previews/composition-form.html">Open full-page example</a><a class="bds-link bds-utility" href="../reference/code/composition-form.txt" download="composition-form.html">Download runnable HTML</a></div><details class="bds-disclosure"><summary>View complete page markup</summary><div class="bds-disclosure-body"><pre tabindex="0"><code>&lt;a class=&quot;bds-skip bds-button&quot; href=&quot;#settings-main&quot;&gt;Skip to settings&lt;/a&gt;
+&lt;div class=&quot;bds-page&quot;&gt;
+  &lt;main id=&quot;settings-main&quot;&gt;
+    &lt;div class=&quot;bds-stack&quot; data-space=&quot;section&quot;&gt;
+      &lt;header class=&quot;bds-masthead&quot;&gt;
+        &lt;div class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+          &lt;p class=&quot;bds-label&quot;&gt;Form page&lt;/p&gt;
+          &lt;h1&gt;Project preferences.&lt;/h1&gt;
+          &lt;p class=&quot;bds-copy&quot;&gt;One task, visible labels and a comfortable form measure.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/header&gt;
+      &lt;section class=&quot;bds-form-region&quot; aria-labelledby=&quot;settings-title&quot;&gt;
+        &lt;div class=&quot;bds-panel&quot;&gt;
+          &lt;form&gt;
+            &lt;div class=&quot;bds-stack&quot;&gt;
+              &lt;h2 id=&quot;settings-title&quot;&gt;Project details&lt;/h2&gt;
+              &lt;div class=&quot;bds-field&quot;&gt;
+                &lt;label for=&quot;project-name&quot;&gt;Project name (required)&lt;/label
+                &gt;&lt;input
+                  id=&quot;project-name&quot;
+                  name=&quot;project&quot;
+                  value=&quot;A thoughtful project&quot;
+                  required
+                  aria-describedby=&quot;project-name-hint&quot;
+                /&gt;
+                &lt;p class=&quot;bds-field-message&quot; id=&quot;project-name-hint&quot;&gt;
+                  Use a name the team recognizes.
+                &lt;/p&gt;
+              &lt;/div&gt;
+              &lt;fieldset&gt;
+                &lt;legend&gt;Project visibility&lt;/legend&gt;
+                &lt;label class=&quot;bds-choice&quot;
+                  &gt;&lt;input type=&quot;radio&quot; name=&quot;visibility&quot; value=&quot;team&quot; checked /&gt;&lt;span
+                    &gt;Team only&lt;small&gt;Available to your project team.&lt;/small&gt;&lt;/span
+                  &gt;&lt;/label
+                &gt;&lt;label class=&quot;bds-choice&quot;
+                  &gt;&lt;input type=&quot;radio&quot; name=&quot;visibility&quot; value=&quot;workspace&quot; /&gt;&lt;span
+                    &gt;Workspace&lt;small&gt;Available to everyone in this workspace.&lt;/small&gt;&lt;/span
+                  &gt;&lt;/label
+                &gt;
+              &lt;/fieldset&gt;
+              &lt;label class=&quot;bds-switch&quot;
+                &gt;&lt;input type=&quot;checkbox&quot; name=&quot;updates&quot; role=&quot;switch&quot; checked /&gt;&lt;span
+                  class=&quot;bds-switch-track&quot;
+                  aria-hidden=&quot;true&quot;
+                &gt;&lt;/span
+                &gt;&lt;span&gt;Receive project updates&lt;/span&gt;&lt;/label
+              &gt;
+              &lt;p class=&quot;bds-copy-small&quot; id=&quot;save-help&quot;&gt;
+                This is a layout recipe, not a connected settings service. Reset works natively;
+                connect your application’s save operation before enabling Save.
+              &lt;/p&gt;
+              &lt;div class=&quot;bds-cluster&quot;&gt;
+                &lt;button
+                  class=&quot;bds-button&quot;
+                  data-variant=&quot;success&quot;
+                  type=&quot;submit&quot;
+                  disabled
+                  aria-describedby=&quot;save-help&quot;
+                &gt;
+                  Save changes&lt;/button
+                &gt;&lt;button class=&quot;bds-button&quot; data-variant=&quot;secondary&quot; type=&quot;reset&quot;&gt;
+                  Reset values
+                &lt;/button&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+      &lt;/section&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+&lt;/div&gt;</code></pre></div></details></section><section class="bds-section catalog-guide-section" data-boundary="space" id="page-workspace"><header class="catalog-section-heading"><h2>Single-sidebar application recipe.</h2><p class="bds-copy-small">Use one persistent navigation tree beside a scrolling page. A collapsed sidebar rail is another state of that same tree, not a separate area switcher.</p></header><dl class="catalog-use-list"><div><dt>Use when</dt><dd>Several durable destinations, repeated records and operational controls.</dd></div><div><dt>Avoid when</dt><dd>Adding a fixed sidebar to a short standalone article just for decoration.</dd></div><div><dt>Requires</dt><dd>CSS plus the optional bds.js controller for layout and focus. Your application owns data and routes.</dd></div></dl><div class="bds-cluster"><a class="bds-button" href="../reference/previews/composition-workspace.html">Open full-page example</a><a class="bds-link bds-utility" href="../reference/code/composition-workspace.txt" download="composition-workspace.html">Download runnable HTML</a></div><details class="bds-disclosure"><summary>View complete page markup</summary><div class="bds-disclosure-body"><pre tabindex="0"><code>&lt;a class=&quot;bds-skip bds-button&quot; href=&quot;#workspace-main&quot;&gt;Skip to workspace&lt;/a&gt;
+&lt;div class=&quot;bds-app-shell&quot; data-bds-shell data-sidebar-controls=&quot;basic&quot;&gt;
+  &lt;aside class=&quot;bds-app-sidebar&quot; aria-label=&quot;Project workspace&quot;&gt;
+    &lt;div class=&quot;bds-sidebar-heading&quot;&gt;
+      &lt;a class=&quot;bds-brand&quot; href=&quot;#workspace-main&quot; aria-label=&quot;BDS home&quot;
+        &gt;&lt;span class=&quot;bds-nav-icon&quot; aria-hidden=&quot;true&quot;&gt;b/&lt;/span
+        &gt;&lt;span class=&quot;bds-nav-label&quot;&gt;bds&lt;/span&gt;&lt;/a
+      &gt;
+      &lt;div class=&quot;bds-sidebar-tools&quot;&gt;
+        &lt;button
+          class=&quot;bds-close&quot;
+          type=&quot;button&quot;
+          data-bds-shell-close
+          aria-label=&quot;Close sidebar&quot;
+        &gt;&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;nav aria-label=&quot;Project workspace&quot;&gt;
+      &lt;p class=&quot;bds-label bds-nav-heading&quot;&gt;Project workspace&lt;/p&gt;
+      &lt;ul class=&quot;bds-side-nav&quot;&gt;
+        &lt;li&gt;
+          &lt;a href=&quot;#workspace-main&quot; aria-label=&quot;Overview&quot; title=&quot;Overview&quot;
+            &gt;&lt;span class=&quot;bds-nav-icon&quot; aria-hidden=&quot;true&quot;&gt;Ov&lt;/span
+            &gt;&lt;span class=&quot;bds-nav-label&quot;&gt;Overview&lt;/span&gt;&lt;/a
+          &gt;
+        &lt;/li&gt;
+        &lt;li&gt;
+          &lt;a href=&quot;#activity&quot; aria-label=&quot;Recent work&quot; title=&quot;Recent work&quot;
+            &gt;&lt;span class=&quot;bds-nav-icon&quot; aria-hidden=&quot;true&quot;&gt;Re&lt;/span
+            &gt;&lt;span class=&quot;bds-nav-label&quot;&gt;Recent work&lt;/span&gt;&lt;/a
+          &gt;
+        &lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/aside&gt;
+  &lt;div class=&quot;bds-app-main&quot;&gt;
+    &lt;div class=&quot;bds-app-bar&quot; role=&quot;region&quot; aria-label=&quot;Application controls&quot;&gt;
+      &lt;div class=&quot;bds-app-bar-start&quot;&gt;
+        &lt;button
+          class=&quot;bds-icon-button&quot;
+          type=&quot;button&quot;
+          data-bds-shell-open
+          aria-label=&quot;Show sidebar&quot;
+          title=&quot;Show sidebar&quot;
+        &gt;&lt;/button
+        &gt;&lt;span class=&quot;bds-app-context&quot; title=&quot;Project workspace&quot;&gt;Project workspace&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;bds-page&quot;&gt;
+      &lt;main id=&quot;workspace-main&quot;&gt;
+        &lt;div class=&quot;bds-stack&quot; data-space=&quot;section&quot;&gt;
+          &lt;header class=&quot;bds-masthead&quot;&gt;
+            &lt;div class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+              &lt;p class=&quot;bds-label&quot;&gt;Workspace page&lt;/p&gt;
+              &lt;h1&gt;The work, in view.&lt;/h1&gt;
+              &lt;p class=&quot;bds-copy&quot;&gt;
+                Keep orientation, filters and records separate from explanatory copy.
+              &lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/header&gt;
+          &lt;section aria-labelledby=&quot;overview-title&quot;&gt;
+            &lt;div class=&quot;bds-stack&quot;&gt;
+              &lt;h2 id=&quot;overview-title&quot;&gt;Overview&lt;/h2&gt;
+              &lt;div class=&quot;bds-grid&quot; data-layout=&quot;metrics&quot;&gt;
+                &lt;div class=&quot;bds-panel&quot;&gt;
+                  &lt;div class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+                    &lt;p class=&quot;bds-label&quot;&gt;Active projects&lt;/p&gt;
+                    &lt;p class=&quot;bds-metric-value&quot;&gt;4&lt;/p&gt;
+                    &lt;p class=&quot;bds-meta&quot;&gt;Fixture snapshot&lt;/p&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;bds-panel&quot;&gt;
+                  &lt;div class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+                    &lt;p class=&quot;bds-label&quot;&gt;Ready for review&lt;/p&gt;
+                    &lt;p class=&quot;bds-metric-value&quot;&gt;2&lt;/p&gt;
+                    &lt;p class=&quot;bds-meta&quot;&gt;Fixture snapshot&lt;/p&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
+          &lt;section id=&quot;activity&quot;&gt;
+            &lt;div class=&quot;bds-stack&quot;&gt;
+              &lt;h2&gt;Recent work&lt;/h2&gt;
+              &lt;ul class=&quot;bds-collection&quot;&gt;
+                &lt;li class=&quot;bds-collection-row&quot;&gt;
+                  &lt;div&gt;
+                    &lt;h3&gt;Field guide&lt;/h3&gt;
+                    &lt;p class=&quot;bds-copy-small&quot;&gt;A considered starting point for the next project.&lt;/p&gt;
+                  &lt;/div&gt;
+                  &lt;span class=&quot;bds-tag&quot; data-tone=&quot;info&quot;&gt;In progress&lt;/span&gt;
+                &lt;/li&gt;
+                &lt;li class=&quot;bds-collection-row&quot;&gt;
+                  &lt;div&gt;
+                    &lt;h3&gt;Reading room&lt;/h3&gt;
+                    &lt;p class=&quot;bds-copy-small&quot;&gt;The brief is ready for a second look.&lt;/p&gt;
+                  &lt;/div&gt;
+                  &lt;span class=&quot;bds-tag&quot; data-tone=&quot;success&quot;&gt;Ready&lt;/span&gt;
+                &lt;/li&gt;
+              &lt;/ul&gt;
+              &lt;p class=&quot;bds-copy-small&quot;&gt;
+                Fixture records demonstrate composition, not live data. Your application owns
+                filtering and mutations.
+              &lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
+        &lt;/div&gt;
+      &lt;/main&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div></details></section><section class="bds-section catalog-guide-section" data-boundary="space" id="page-multi-pane"><header class="catalog-section-heading"><h2>Multi-pane workspace recipe.</h2><p class="bds-copy-small">Use this layout for rich, interactive web applications with complex workflows. Open Notes and resize: it reserves space beside the work, overlaps only as needed, then fills the screen below 30rem.</p></header><dl class="catalog-use-list"><div><dt>Use when</dt><dd>People switch views, drill into records and use contextual tools without losing their place.</dd></div><div><dt>Avoid when</dt><dd>A scrolling page with one navigation tree: use the single-sidebar application. For an occasional overlay use a native drawer.</dd></div><div><dt>Requires</dt><dd>CSS plus the optional bds.js controller for layout and focus. Your application owns data and routes.</dd></div></dl><div class="bds-cluster"><a class="bds-button" href="../reference/previews/composition-multi-pane.html">Open full-page example</a><a class="bds-link bds-utility" href="../reference/code/composition-multi-pane.txt" download="composition-multi-pane.html">Download runnable HTML</a></div><details class="bds-disclosure"><summary>View complete page markup</summary><div class="bds-disclosure-body"><pre tabindex="0"><code>&lt;a class=&quot;bds-skip bds-button&quot; href=&quot;#work&quot;&gt;Skip to projects&lt;/a&gt;
+&lt;div class=&quot;bds-workspace&quot; data-bds-workspace&gt;
+  &lt;nav class=&quot;bds-rail&quot; aria-label=&quot;Areas&quot;&gt;
+    &lt;button
+      class=&quot;bds-icon-button&quot;
+      type=&quot;button&quot;
+      hidden
+      aria-controls=&quot;project-links&quot;
+      title=&quot;Projects&quot;
+      aria-label=&quot;Projects&quot;
+    &gt;
+      &lt;svg
+        width=&quot;22&quot;
+        height=&quot;22&quot;
+        viewBox=&quot;0 0 24 24&quot;
+        fill=&quot;none&quot;
+        stroke=&quot;currentColor&quot;
+        stroke-width=&quot;2&quot;
+        aria-hidden=&quot;true&quot;
+      &gt;
+        &lt;path d=&quot;M2 5h8l2 3h10v12H2zM2 11h20&quot; /&gt;
+      &lt;/svg&gt;
+    &lt;/button&gt;
+    &lt;button
+      class=&quot;bds-icon-button&quot;
+      type=&quot;button&quot;
+      hidden
+      aria-controls=&quot;resource-links&quot;
+      title=&quot;Resources&quot;
+      aria-label=&quot;Resources&quot;
+    &gt;
+      &lt;svg
+        width=&quot;22&quot;
+        height=&quot;22&quot;
+        viewBox=&quot;0 0 24 24&quot;
+        fill=&quot;none&quot;
+        stroke=&quot;currentColor&quot;
+        stroke-width=&quot;2&quot;
+        aria-hidden=&quot;true&quot;
+      &gt;
+        &lt;path d=&quot;M4 4h5v16H4zM9 4h5v16H9zM16 5l4 14&quot; /&gt;
+      &lt;/svg&gt;
+    &lt;/button&gt;
+    &lt;a class=&quot;bds-icon-button&quot; href=&quot;./workspace-review.html&quot; title=&quot;Review&quot; aria-label=&quot;Review&quot;&gt;
+      &lt;svg
+        width=&quot;22&quot;
+        height=&quot;22&quot;
+        viewBox=&quot;0 0 24 24&quot;
+        fill=&quot;none&quot;
+        stroke=&quot;currentColor&quot;
+        stroke-width=&quot;2&quot;
+        aria-hidden=&quot;true&quot;
+      &gt;
+        &lt;path d=&quot;M3 12l6 6L21 5&quot; /&gt;
+      &lt;/svg&gt;
+    &lt;/a&gt;
+  &lt;/nav&gt;
+  &lt;aside class=&quot;bds-pane&quot; data-side=&quot;start&quot; id=&quot;files&quot; aria-label=&quot;Files&quot;&gt;
+    &lt;header class=&quot;bds-pane-header&quot;&gt;
+      &lt;h2&gt;Files&lt;/h2&gt;
+      &lt;button type=&quot;button&quot; class=&quot;bds-close&quot; data-bds-pane-close aria-label=&quot;Close files&quot;&gt;&lt;/button&gt;
+    &lt;/header&gt;
+    &lt;nav class=&quot;bds-scroll-region bds-stack&quot; aria-label=&quot;Project files&quot;&gt;
+      &lt;div id=&quot;project-links&quot; class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+        &lt;p class=&quot;bds-label&quot;&gt;Projects&lt;/p&gt;
+        &lt;ul class=&quot;bds-side-nav&quot;&gt;
+          &lt;li&gt;&lt;a href=&quot;#work&quot; aria-current=&quot;location&quot;&gt;All projects&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#brief&quot;&gt;Field guide&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#sketch&quot;&gt;Cover sketch&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+      &lt;div id=&quot;resource-links&quot; class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+        &lt;p class=&quot;bds-label&quot;&gt;Resources&lt;/p&gt;
+        &lt;ul class=&quot;bds-side-nav&quot;&gt;
+          &lt;li&gt;&lt;a href=&quot;#resources&quot;&gt;All resources&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#artwork&quot;&gt;Artwork&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#credits&quot;&gt;Credits&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+    &lt;/nav&gt;
+  &lt;/aside&gt;
+  &lt;main class=&quot;bds-pane&quot;&gt;
+    &lt;header class=&quot;bds-pane-header&quot;&gt;
+      &lt;button
+        type=&quot;button&quot;
+        class=&quot;bds-icon-button bds-pane-toggle&quot;
+        data-bds-pane-toggle=&quot;files&quot;
+        aria-label=&quot;Toggle files&quot;
+      &gt;&lt;/button&gt;
+      &lt;h1&gt;Projects&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;div
+      id=&quot;work&quot;
+      class=&quot;bds-scroll-region bds-focusable&quot;
+      tabindex=&quot;0&quot;
+      role=&quot;region&quot;
+      aria-label=&quot;Project content&quot;
+    &gt;
+      &lt;div class=&quot;bds-stack&quot;&gt;
+        &lt;section id=&quot;brief&quot; class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+          &lt;h2&gt;Field guide&lt;/h2&gt;
+          &lt;p class=&quot;bds-copy&quot;&gt;A pocket guide to the paths around the harbour.&lt;/p&gt;
+        &lt;/section&gt;
+        &lt;section id=&quot;sketch&quot; class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+          &lt;h2&gt;Cover sketch&lt;/h2&gt;
+          &lt;p class=&quot;bds-copy&quot;&gt;Use the blue ink drawing of the lighthouse.&lt;/p&gt;
+        &lt;/section&gt;
+        &lt;section id=&quot;review&quot; class=&quot;bds-panel bds-stack&quot; data-space=&quot;sm&quot;&gt;
+          &lt;h2&gt;Review&lt;/h2&gt;
+          &lt;p class=&quot;bds-copy-small&quot;&gt;Two files ready for review.&lt;/p&gt;
+        &lt;/section&gt;
+        &lt;section id=&quot;resources&quot; class=&quot;bds-stack&quot;&gt;
+          &lt;h2&gt;Resources&lt;/h2&gt;
+          &lt;section id=&quot;artwork&quot; class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+            &lt;h3&gt;Artwork&lt;/h3&gt;
+            &lt;p class=&quot;bds-copy-small&quot;&gt;
+              The lighthouse drawing is available in blue ink and black line editions.
+            &lt;/p&gt;
+          &lt;/section&gt;
+          &lt;section id=&quot;credits&quot; class=&quot;bds-stack&quot; data-space=&quot;sm&quot;&gt;
+            &lt;h3&gt;Credits&lt;/h3&gt;
+            &lt;p class=&quot;bds-copy-small&quot;&gt;Maps and illustrations by the harbour studio.&lt;/p&gt;
+          &lt;/section&gt;
+        &lt;/section&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;button
+      type=&quot;button&quot;
+      class=&quot;bds-button bds-pane-launcher&quot;
+      data-size=&quot;small&quot;
+      data-bds-pane-toggle=&quot;notes&quot;
+    &gt;
+      Notes
+    &lt;/button&gt;
+  &lt;/main&gt;
+  &lt;aside class=&quot;bds-pane&quot; data-side=&quot;end&quot; id=&quot;notes&quot; aria-label=&quot;Notes&quot;&gt;
+    &lt;header class=&quot;bds-pane-header&quot;&gt;
+      &lt;h2&gt;Notes&lt;/h2&gt;
+      &lt;button type=&quot;button&quot; class=&quot;bds-close&quot; data-bds-pane-close aria-label=&quot;Close notes&quot;&gt;&lt;/button&gt;
+    &lt;/header&gt;
+    &lt;div
+      class=&quot;bds-scroll-region bds-focusable&quot;
+      role=&quot;region&quot;
+      aria-label=&quot;Review notes&quot;
+      tabindex=&quot;0&quot;
+    &gt;
+      &lt;p class=&quot;bds-copy-small&quot;&gt;Check the cover against the brief before sign-off.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;footer class=&quot;bds-pane-footer bds-field&quot;&gt;
+      &lt;label for=&quot;note&quot;&gt;Draft note&lt;/label&gt;
+      &lt;textarea id=&quot;note&quot; rows=&quot;3&quot; placeholder=&quot;Not saved&quot;&gt;&lt;/textarea&gt;
+    &lt;/footer&gt;
+  &lt;/aside&gt;
+&lt;/div&gt;</code></pre></div></details></section>
+            <section class="bds-rule catalog-guide-section">
+              <header class="catalog-section-heading">
+                <h2>Before handing it over.</h2>
+                <p class="bds-copy-small">
+                  Try real content, a 320px viewport, enlarged root text, keyboard navigation and
+                  no-script reading. Open overlays after scrolling, then test Close and Escape.
+                  Check empty, error, disabled and loading states that actually apply.
+                </p>
+              </header>
+              <div class="bds-cluster">
+                <a class="bds-link bds-utility" href="../DESIGN.md">Full design contract</a>
+                <a class="bds-link bds-utility" href="../docs/EXTENDING.md">Extend the system</a>
+                <a class="bds-link bds-utility" href="../getting-started/">Download the kit</a>
+                <a class="bds-link bds-utility" href="../check/">Check your application</a>
+              </div>
+            </section>
+          </div>
+        </main>
+        <footer class="bds-footer">
+          BDS / Shared relationships, not screenshot approximations.
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

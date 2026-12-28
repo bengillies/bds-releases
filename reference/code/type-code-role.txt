@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Code and surrounding explanation — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-stack">
+  <p class="bds-copy-small">A <code>.bds-stack</code> owns the gap between related items.</p>
+  <pre
+    role="group"
+    tabindex="0"
+    aria-label="Example source"
+  ><code>&lt;div class="bds-stack"&gt;…&lt;/div&gt;</code></pre>
+  <p class="bds-utility">
+    Block source and supporting actions use the same nominal size, with different typefaces for
+    their roles.
+  </p>
+</div></div></main></div></body></html>

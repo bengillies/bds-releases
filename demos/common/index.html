@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Common, an independent studio dashboard built with BDS." />
+    <title>Common — Studio overview</title>
+    <link rel="stylesheet" href="../../assets/bds.css" />
+    <link rel="stylesheet" href="../demo.css" />
+    <script type="module" src="./app.js"></script>
+  <script type="module" src="../../assets/bds.js"></script></head>
+  <body>
+    <a class="bds-skip bds-button" href="#main">Skip to content</a>
+    <div class="bds-app-shell" data-bds-shell data-sidebar-controls="basic">
+    <aside class="bds-app-sidebar" aria-label="Common studio">
+      <div class="bds-sidebar-heading"><h2 class="bds-sidebar-title">Common</h2><div class="bds-sidebar-tools"><button class="bds-close" type="button" data-bds-shell-close aria-label="Close sidebar"></button></div></div>
+      <nav aria-label="Common studio"><ul class="bds-side-nav"><li><details class="bds-nav-group" open><summary aria-label="Finance" title="Finance"><span class="bds-nav-icon" aria-hidden="true">Fi</span><span class="bds-nav-label">Finance</span></summary><ul class="bds-side-nav"><li><a href="#main" aria-label="Overview" title="Overview" aria-current="location"><span class="bds-nav-icon" aria-hidden="true">Ov</span><span class="bds-nav-label">Overview</span></a></li><li><a href="#invoices" aria-label="Invoices" title="Invoices"><span class="bds-nav-icon" aria-hidden="true">In</span><span class="bds-nav-label">Invoices</span></a></li></ul></details></li><li><details class="bds-nav-group"><summary aria-label="Studio" title="Studio"><span class="bds-nav-icon" aria-hidden="true">St</span><span class="bds-nav-label">Studio</span></summary><ul class="bds-side-nav"><li><a href="#projects" aria-label="Projects" title="Projects"><span class="bds-nav-icon" aria-hidden="true">Pr</span><span class="bds-nav-label">Projects</span></a></li><li><a href="#activity" aria-label="Activity" title="Activity"><span class="bds-nav-icon" aria-hidden="true">Ac</span><span class="bds-nav-label">Activity</span></a></li></ul></details></li></ul></nav>
+      <div class="bds-sidebar-footer"><a class="bds-link bds-utility" href="../../demos/">Back to demos</a></div>
+    </aside>
+    <div class="bds-app-main"><div class="bds-app-bar" role="region" aria-label="Application controls"><div class="bds-app-bar-start"><button class="bds-icon-button" type="button" data-bds-shell-open aria-label="Show sidebar" title="Show sidebar"></button><span class="bds-app-context" title="Common">Common</span></div></div><div class="bds-page">
+      <div class="bds-stack" data-space="section">
+        <header class="bds-masthead">
+          <div class="bds-cluster" data-align="between">
+            <a class="bds-brand" href="./">
+              common
+              <span class="bds-accent">.</span>
+            </a>
+            <p class="bds-label">Independent studio / London</p>
+            <span class="bds-avatar" role="img" aria-label="Alex Morgan">AM</span>
+          </div>
+        </header>
+        <main id="main">
+          <div class="bds-stack" data-space="section">
+            <div class="demo-heading">
+              <div class="bds-stack" data-space="sm">
+                <p class="bds-label">Independent studio / London</p>
+                <h1>A little perspective.</h1>
+                <p class="bds-lead">The work, the numbers, and the space between.</p>
+                <p class="bds-utility">Single-sidebar dashboard</p>
+              </div>
+              <div class="bds-field">
+                <label for="period">Reporting period</label>
+                <select id="period">
+                  <option value="quarter">Quarter report</option>
+                  <option value="month">Month report</option>
+                  <option value="year">Year report</option>
+                </select>
+              </div>
+            </div>
+            <div class="bds-grid" data-layout="metrics" role="group" aria-label="Studio metrics">
+              <div data-space="sm" class="bds-stack bds-metric">
+                <p class="bds-label">Revenue</p>
+                <p class="bds-metric-value" id="revenue">£84,250</p>
+                <p class="demo-stat-detail bds-accent" id="comparison">+18.4% vs last quarter</p>
+              </div>
+              <div data-space="sm" class="bds-stack bds-metric">
+                <p class="bds-label">Outstanding</p>
+                <p class="bds-metric-value" id="outstanding">£26,650</p>
+                <p class="demo-stat-detail bds-muted" id="outstanding-note">
+                  3 open invoices / all periods
+                </p>
+              </div>
+              <div data-space="sm" class="bds-stack bds-metric">
+                <p class="bds-label">Utilisation</p>
+                <p class="bds-metric-value" id="utilisation">76%</p>
+                <p class="demo-stat-detail bds-muted">A sustainable pace.</p>
+              </div>
+              <div data-space="sm" class="bds-stack bds-metric">
+                <p class="bds-label">Projects delivered</p>
+                <p class="bds-metric-value" id="project-count">08</p>
+                <p class="demo-stat-detail bds-muted" id="project-period">
+                  This quarter / across 5 clients
+                </p>
+              </div>
+            </div>
+            <div class="bds-columns">
+              <div class="bds-panel">
+                <div class="bds-stack">
+                  <div class="bds-cluster" data-align="between">
+                    <h2>Steady growth.</h2>
+                    <span class="bds-label">Revenue / GBP</span>
+                  </div>
+                  <div class="demo-chart-summary">
+                    <p class="bds-copy-small bds-muted" id="chart-summary">
+                      Six intervals, one clear picture.
+                    </p>
+                    <p class="bds-meta" id="chart-scale">Scale 0–£25k</p>
+                  </div>
+                  <div class="demo-plot">
+                    <div
+                      class="demo-chart"
+                      id="revenue-chart"
+                      role="img"
+                      aria-label="Revenue chart"
+                    >
+                      <div class="demo-bar-group"><span class="bds-label">W01–02</span><span class="bds-meta">9.8</span><div class="demo-bar" style="--bar:39.2%"></div></div><div class="demo-bar-group"><span class="bds-label">W03–04</span><span class="bds-meta">11.6</span><div class="demo-bar" style="--bar:46.400000000000006%"></div></div><div class="demo-bar-group"><span class="bds-label">W05–06</span><span class="bds-meta">12.3</span><div class="demo-bar" style="--bar:49.2%"></div></div><div class="demo-bar-group"><span class="bds-label">W07–08</span><span class="bds-meta">14.8</span><div class="demo-bar" style="--bar:59.199999999999996%"></div></div><div class="demo-bar-group"><span class="bds-label">W09–10</span><span class="bds-meta">15.8</span><div class="demo-bar" style="--bar:63.2%"></div></div><div class="demo-bar-group"><span class="bds-label">W11–13</span><span class="bds-meta">19.9</span><div class="demo-bar" style="--bar:79.80000000000001%"></div></div>
+                    </div>
+                  </div>
+                  <details class="bds-disclosure">
+                    <summary>View chart data</summary>
+                    <div class="bds-disclosure-body">
+                      <ul id="chart-data">
+                        <li>W01–02: £9,800</li><li>W03–04: £11,600</li><li>W05–06: £12,300</li><li>W07–08: £14,800</li><li>W09–10: £15,800</li><li>W11–13: £19,950</li>
+                      </ul>
+                    </div>
+                  </details>
+                </div>
+              </div>
+              <div class="bds-panel" data-tone="inverse">
+                <div class="bds-stack" data-space="lg">
+                  <p class="bds-label">Capacity / next 4 weeks</p>
+                  <h2>
+                    Room for
+                    <br />
+                    good work.
+                  </h2>
+                  <p class="bds-copy-small bds-muted">
+                    Protected time for thoughtful design. We keep a little room for the unexpected.
+                  </p>
+                  <div>
+                    <p class="bds-metric-value" id="capacity-hours">38h</p>
+                    <p class="bds-utility">available this week</p>
+                  </div>
+                  <meter
+                    id="capacity-meter"
+                    min="0"
+                    max="100"
+                    value="76"
+                    aria-label="Booked capacity"
+                  >
+                    76%
+                  </meter>
+                  <p class="bds-utility" id="capacity-label">76% booked · 24% breathing room</p>
+                </div>
+              </div>
+            </div>
+            <section id="invoices">
+              <div class="bds-stack">
+                <div class="bds-cluster" data-align="between">
+                  <div class="bds-stack" data-space="xs">
+                    <p class="bds-label">The business side</p>
+                    <h2>Invoices.</h2>
+                  </div>
+                  <button
+                    class="bds-button"
+                    commandfor="invoice-dialog"
+                    command="show-modal"
+                    type="button"
+                  >
+                    + New invoice
+                  </button>
+                </div>
+                <div class="bds-toolbar">
+                  <div class="bds-field">
+                    <label for="invoice-search">Find an invoice</label>
+                    <input
+                      type="search"
+                      id="invoice-search"
+                      placeholder="Client, project, or invoice number"
+                    />
+                  </div>
+                  <div class="bds-field">
+                    <label for="invoice-status">Status</label>
+                    <select id="invoice-status">
+                      <option value="all">All statuses</option>
+                      <option value="sent">Sent</option>
+                      <option value="overdue">Overdue</option>
+                      <option value="paid">Paid</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="bds-utility bds-muted" id="invoice-count" aria-live="polite"></p>
+                <div class="bds-table-region" role="region" aria-label="Invoices" tabindex="0">
+                  <table class="bds-table">
+                    <caption class="bds-sr-only">Studio invoices, all reporting periods</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Invoice / client</th>
+                        <th scope="col">Due</th>
+                        <th scope="col">Status</th>
+                        <th scope="col" data-align="end">Amount</th>
+                      </tr>
+                    </thead>
+                    <tbody id="invoice-rows">
+                      <tr><td><span class="demo-table-title">The Modern House</span><span class="bds-meta bds-muted">INV–024 / Digital field guide</span></td><td>2026-10-28</td><td><span class="bds-tag">sent</span></td><td data-align="end">£8,400</td></tr><tr><td><span class="demo-table-title">Fern & Field</span><span class="bds-meta bds-muted">INV–023 / Brand and commerce</span></td><td>2026-10-18</td><td><span class="bds-tag">overdue</span></td><td data-align="end">£6,250</td></tr><tr><td><span class="demo-table-title">Open Water</span><span class="bds-meta bds-muted">INV–022 / Research platform</span></td><td>2026-10-30</td><td><span class="bds-tag">sent</span></td><td data-align="end">£12,000</td></tr><tr><td><span class="demo-table-title">Common Ground</span><span class="bds-meta bds-muted">INV–021 / Annual report</span></td><td>2026-10-12</td><td><span class="bds-tag">paid</span></td><td data-align="end">£3,800</td></tr><tr><td><span class="demo-table-title">North Editions</span><span class="bds-meta bds-muted">INV–020 / Editorial website</span></td><td>2026-10-08</td><td><span class="bds-tag">paid</span></td><td data-align="end">£5,400</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="bds-empty" id="invoice-empty" hidden>
+                  <div class="bds-stack" data-align="center">
+                    <h3>No invoices match.</h3>
+                    <p class="bds-copy-small">Try another search or status.</p>
+                    <button
+                      class="bds-button"
+                      data-variant="secondary"
+                      id="invoice-clear"
+                      type="button"
+                    >
+                      Clear invoice filters
+                    </button>
+                  </div>
+                </div>
+                <section class="bds-banner" data-tone="success" id="invoice-feedback" hidden>
+                  <h3>Invoice created.</h3>
+                  <p class="bds-copy-small" role="status" id="invoice-notice"></p>
+                </section>
+              </div>
+            </section>
+            <div class="bds-columns" id="projects">
+              <section>
+                <div class="bds-stack">
+                  <p class="bds-label">On the desks</p>
+                  <h2>Work in motion.</h2>
+                  <article class="bds-card">
+                    <div class="bds-card-body">
+                      <div class="bds-stack" data-space="sm">
+                        <div class="bds-cluster" data-align="between">
+                          <h3>The Modern House</h3>
+                          <span class="bds-tag" data-tone="info">Design</span>
+                        </div>
+                        <p class="bds-copy-small bds-muted">
+                          A digital field guide to a different kind of home.
+                        </p>
+                        <div
+                          class="demo-progress"
+                          role="meter"
+                          aria-label="The Modern House completion"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                          aria-valuenow="68"
+                        >
+                          <span style="--progress: 68%"></span>
+                        </div>
+                        <p class="bds-meta">68% complete / Delivery 06 Nov</p>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="bds-card">
+                    <div class="bds-card-body">
+                      <div class="bds-stack" data-space="sm">
+                        <div class="bds-cluster" data-align="between">
+                          <h3>Fern & Field</h3>
+                          <span class="bds-tag">Development</span>
+                        </div>
+                        <p class="bds-copy-small bds-muted">
+                          Growing a thoughtful independent business.
+                        </p>
+                        <div
+                          class="demo-progress"
+                          role="meter"
+                          aria-label="Fern and Field completion"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                          aria-valuenow="42"
+                        >
+                          <span style="--progress: 42%"></span>
+                        </div>
+                        <p class="bds-meta">42% complete / Delivery 20 Nov</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </section>
+              <aside class="bds-rule" id="activity" aria-label="Studio activity">
+                <div class="bds-stack">
+                  <p class="bds-label">Around the studio</p>
+                  <ul class="bds-timeline">
+                    <li>
+                      <div class="bds-stack" data-space="xs">
+                        <p class="bds-copy-small">Maya shared the first Field Guide concepts.</p>
+                        <p class="bds-meta bds-muted">Today, 10:42</p>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="bds-stack" data-space="xs">
+                        <p class="bds-copy-small">Payment received from Common Ground.</p>
+                        <p class="bds-meta bds-muted">Yesterday, 14:06 / £3,800</p>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="bds-stack" data-space="xs">
+                        <p class="bds-copy-small">Open Water research synthesis completed.</p>
+                        <p class="bds-meta bds-muted">18 October / Milestone</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </main>
+        <footer class="bds-footer">
+          <div class="bds-cluster" data-align="between">
+            <span>Common / Good work. Well considered.</span>
+            <span>Fictional fixtures. Changes reset on reload.</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <dialog id="invoice-dialog" aria-labelledby="invoice-title">
+      <form id="invoice-form">
+        <div class="bds-stack">
+          <div class="bds-overlay-heading">
+            <h2 class="bds-dialog-title" id="invoice-title">New invoice.</h2>
+            <button
+              class="bds-close"
+              type="button"
+              commandfor="invoice-dialog"
+              command="close"
+              aria-label="Close invoice dialog"
+            ></button>
+          </div>
+          <p class="bds-copy-small bds-muted">A little paperwork for a job well done.</p>
+          <div class="bds-field">
+            <label for="client">Client</label>
+            <input id="client" name="client" required maxlength="80" autocomplete="organization" />
+          </div>
+          <div class="bds-field">
+            <label for="amount">Amount (GBP)</label>
+            <input
+              id="amount"
+              name="amount"
+              type="number"
+              min="1"
+              max="1000000"
+              step="0.01"
+              required
+            />
+          </div>
+          <div class="bds-field">
+            <label for="due">Due date</label>
+            <input id="due" name="due" type="date" required />
+          </div>
+          <div class="bds-cluster">
+            <button class="bds-button" data-variant="success" type="submit">Create invoice</button>
+            <button
+              class="bds-button"
+              data-variant="secondary"
+              type="button"
+              commandfor="invoice-dialog"
+              command="close"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+    <noscript>
+      <p class="bds-callout bds-copy-small">
+        The initial dashboard is readable without JavaScript. Enable it for filters, charts, and
+        adding invoices.
+      </p>
+    </noscript>
+  </div>
+  </div></body>
+</html>

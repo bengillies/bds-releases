@@ -1,0 +1,1408 @@
+{
+  "checks": [
+    {
+      "evidence": "Document, declared fragment or original HTTP response.",
+      "phase": "static or served",
+      "cost": "input-dependent",
+      "id": "html",
+      "description": "HTML structure, semantics, native controls and ID relationships.",
+      "static": true,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#html",
+      "rules": [
+        "html/syntax",
+        "html/document",
+        "html/viewport",
+        "html/duplicate-id",
+        "html/attribute",
+        "html/nesting",
+        "html/reference",
+        "html/command",
+        "html/label",
+        "html/aria-name",
+        "html/image-alt",
+        "html/heading",
+        "html/password"
+      ]
+    },
+    {
+      "evidence": "HTML and declared local mount roots.",
+      "phase": "static",
+      "cost": "input-dependent",
+      "id": "links",
+      "description": "Local links, assets and fragments within declared mounts.",
+      "static": true,
+      "browser": false,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#links",
+      "rules": [
+        "links/fragment",
+        "links/missing",
+        "links/mount"
+      ]
+    },
+    {
+      "evidence": "CSS files or inline styles.",
+      "phase": "static",
+      "cost": "input-dependent",
+      "id": "css",
+      "description": "Parse stylesheets and enforce CSS quality, layer, type and motion rules.",
+      "static": true,
+      "browser": false,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#css",
+      "rules": [
+        "css/color-no-invalid-hex",
+        "css/declaration-block-no-duplicate-properties",
+        "css/declaration-block-no-duplicate-custom-properties",
+        "css/font-family-no-duplicate-names",
+        "css/function-calc-no-unspaced-operator",
+        "css/property-no-unknown",
+        "css/unit-no-unknown",
+        "css/block-no-empty",
+        "css/string-no-newline",
+        "css/diagnostic",
+        "css/layer",
+        "css/surface",
+        "css/motion",
+        "css/role",
+        "css/parse"
+      ]
+    },
+    {
+      "evidence": "CSS and pinned BDS token inventory.",
+      "phase": "static",
+      "cost": "input-dependent",
+      "id": "tokens",
+      "description": "Use the pinned BDS tokens, including inside fallback expressions.",
+      "static": true,
+      "browser": false,
+      "contract": true,
+      "active": false,
+      "reference": "../check/#tokens",
+      "rules": [
+        "tokens/unknown",
+        "tokens/global-override"
+      ]
+    },
+    {
+      "evidence": "Closed HTML, CSS and dynamic hook inventory.",
+      "phase": "static",
+      "cost": "input-dependent",
+      "id": "unused",
+      "description": "Check application selector hooks and animations against a declared closed inventory.",
+      "static": true,
+      "browser": false,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#unused",
+      "rules": [
+        "unused/hook",
+        "unused/keyframes"
+      ]
+    },
+    {
+      "evidence": "Pinned asset digests and installed files or verified provenance.",
+      "phase": "static",
+      "cost": "input-dependent",
+      "id": "assets",
+      "description": "Verify original or attested assets against the pinned kit.",
+      "static": true,
+      "browser": false,
+      "contract": true,
+      "active": false,
+      "reference": "../check/#assets",
+      "rules": [
+        "bds/asset-integrity",
+        "bds/asset-reference"
+      ]
+    },
+    {
+      "evidence": "Pinned contract and markup or rendered DOM.",
+      "phase": "static or served",
+      "cost": "input-dependent",
+      "id": "components",
+      "description": "Use supported BDS classes, hooks, modifiers and semantics.",
+      "static": true,
+      "browser": true,
+      "contract": true,
+      "active": false,
+      "reference": "../check/#components",
+      "rules": [
+        "bds/legacy-tag",
+        "bds/unknown-class",
+        "bds/element",
+        "bds/modifier-owner",
+        "bds/modifier-value",
+        "bds/hook",
+        "bds/generated",
+        "bds/action",
+        "bds/close",
+        "bds/switch",
+        "bds/extension"
+      ]
+    },
+    {
+      "evidence": "Pinned contract and related markup or rendered DOM.",
+      "phase": "static or served",
+      "cost": "input-dependent",
+      "id": "composition",
+      "description": "Compose compatible BDS components in the right hierarchy.",
+      "static": true,
+      "browser": true,
+      "contract": true,
+      "active": false,
+      "reference": "../check/#composition",
+      "rules": [
+        "bds/children",
+        "bds/enhancement",
+        "bds/shell-nesting",
+        "bds/shell-controls",
+        "bds/pane-order",
+        "bds/pane-controls",
+        "bds/rail-target",
+        "bds/rail-state",
+        "bds/tab-target",
+        "bds/tab-state",
+        "bds/selection",
+        "bds/accordion",
+        "bds/navigation",
+        "bds/close-target"
+      ]
+    },
+    {
+      "evidence": "Ready, rendered page and browser installation.",
+      "phase": "browser",
+      "cost": "per environment",
+      "id": "accessibility",
+      "description": "Inspect rendered accessibility semantics and WCAG checks.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#accessibility",
+      "rules": [
+        "axe/accesskeys",
+        "axe/area-alt",
+        "axe/aria-allowed-attr",
+        "axe/aria-allowed-role",
+        "axe/aria-braille-equivalent",
+        "axe/aria-command-name",
+        "axe/aria-conditional-attr",
+        "axe/aria-deprecated-role",
+        "axe/aria-dialog-name",
+        "axe/aria-hidden-body",
+        "axe/aria-hidden-focus",
+        "axe/aria-input-field-name",
+        "axe/aria-meter-name",
+        "axe/aria-progressbar-name",
+        "axe/aria-prohibited-attr",
+        "axe/aria-required-attr",
+        "axe/aria-required-children",
+        "axe/aria-required-parent",
+        "axe/aria-roledescription",
+        "axe/aria-roles",
+        "axe/aria-tab-name",
+        "axe/aria-text",
+        "axe/aria-toggle-field-name",
+        "axe/aria-tooltip-name",
+        "axe/aria-treeitem-name",
+        "axe/aria-valid-attr-value",
+        "axe/aria-valid-attr",
+        "axe/audio-caption",
+        "axe/autocomplete-valid",
+        "axe/avoid-inline-spacing",
+        "axe/blink",
+        "axe/button-name",
+        "axe/bypass",
+        "axe/css-orientation-lock",
+        "axe/definition-list",
+        "axe/dlitem",
+        "axe/document-title",
+        "axe/duplicate-id-aria",
+        "axe/empty-heading",
+        "axe/empty-table-header",
+        "axe/focus-order-semantics",
+        "axe/form-field-multiple-labels",
+        "axe/frame-focusable-content",
+        "axe/frame-tested",
+        "axe/frame-title-unique",
+        "axe/frame-title",
+        "axe/heading-order",
+        "axe/hidden-content",
+        "axe/html-has-lang",
+        "axe/html-lang-valid",
+        "axe/html-xml-lang-mismatch",
+        "axe/image-alt",
+        "axe/image-redundant-alt",
+        "axe/input-button-name",
+        "axe/input-image-alt",
+        "axe/label-content-name-mismatch",
+        "axe/label-title-only",
+        "axe/label",
+        "axe/landmark-banner-is-top-level",
+        "axe/landmark-complementary-is-top-level",
+        "axe/landmark-contentinfo-is-top-level",
+        "axe/landmark-main-is-top-level",
+        "axe/landmark-no-duplicate-banner",
+        "axe/landmark-no-duplicate-contentinfo",
+        "axe/landmark-no-duplicate-main",
+        "axe/landmark-one-main",
+        "axe/landmark-unique",
+        "axe/link-in-text-block",
+        "axe/link-name",
+        "axe/list",
+        "axe/listitem",
+        "axe/marquee",
+        "axe/meta-refresh",
+        "axe/meta-viewport-large",
+        "axe/meta-viewport",
+        "axe/nested-interactive",
+        "axe/no-autoplay-audio",
+        "axe/object-alt",
+        "axe/p-as-heading",
+        "axe/page-has-heading-one",
+        "axe/presentation-role-conflict",
+        "axe/region",
+        "axe/role-img-alt",
+        "axe/scope-attr-valid",
+        "axe/scrollable-region-focusable",
+        "axe/select-name",
+        "axe/server-side-image-map",
+        "axe/skip-link",
+        "axe/summary-name",
+        "axe/svg-img-alt",
+        "axe/tabindex",
+        "axe/table-duplicate-name",
+        "axe/table-fake-caption",
+        "axe/target-size",
+        "axe/td-has-header",
+        "axe/td-headers-attr",
+        "axe/th-has-data-cells",
+        "axe/valid-lang",
+        "axe/video-caption"
+      ]
+    },
+    {
+      "evidence": "Ready, rendered page and browser installation.",
+      "phase": "browser",
+      "cost": "per environment",
+      "id": "contrast",
+      "description": "Measure rendered contrast and record unresolved measurements.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#contrast",
+      "rules": [
+        "axe/color-contrast"
+      ]
+    },
+    {
+      "evidence": "Ready, rendered page and browser installation.",
+      "phase": "browser",
+      "cost": "per environment",
+      "id": "layout",
+      "description": "Measure overflow, clipping, controls and component geometry.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#layout",
+      "rules": [
+        "browser/execution",
+        "browser/missing-expected",
+        "layout/overflow",
+        "layout/clipping",
+        "layout/target",
+        "layout/centering",
+        "layout/vertical-tabs",
+        "layout/workspace-mode",
+        "layout/workspace-size"
+      ]
+    },
+    {
+      "evidence": "Ready, rendered page and browser installation.",
+      "phase": "browser",
+      "cost": "per environment",
+      "id": "motion",
+      "description": "Check computed transitions and reduced-motion preferences.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#motion",
+      "rules": [
+        "motion/duration"
+      ]
+    },
+    {
+      "evidence": "At least two distinct viewport widths.",
+      "phase": "browser",
+      "cost": "per environment",
+      "id": "responsive",
+      "description": "Compare measurements in multiple viewport sizes.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#responsive",
+      "rules": []
+    },
+    {
+      "evidence": "Explicit permission to exercise test controls.",
+      "phase": "browser",
+      "cost": "per environment",
+      "id": "keyboard",
+      "description": "Verify keyboard operation using explicit test actions.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": true,
+      "reference": "../check/#keyboard",
+      "rules": [
+        "keyboard/obscured",
+        "keyboard/focus",
+        "keyboard/landmark",
+        "keyboard/rail",
+        "keyboard/open",
+        "keyboard/close",
+        "keyboard/nextTab",
+        "keyboard/previousTab",
+        "keyboard/navigate",
+        "keyboard/restore"
+      ]
+    },
+    {
+      "evidence": "Explicit permission to exercise test controls.",
+      "phase": "browser",
+      "cost": "per environment",
+      "id": "interaction",
+      "description": "Verify component transitions using explicit test actions.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": true,
+      "reference": "../check/#interaction",
+      "rules": [
+        "interaction/rail",
+        "interaction/open",
+        "interaction/close",
+        "interaction/nextTab",
+        "interaction/previousTab",
+        "interaction/navigate",
+        "interaction/restore",
+        "interaction/focus"
+      ]
+    },
+    {
+      "evidence": "Approved digests for each environment.",
+      "phase": "browser",
+      "cost": "high",
+      "id": "visual",
+      "description": "Compare a masked capture with a pinned baseline.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#visual",
+      "rules": [
+        "visual/regression"
+      ]
+    },
+    {
+      "evidence": "Positive budgets and at least three samples.",
+      "phase": "browser",
+      "cost": "high",
+      "id": "performance",
+      "description": "Compare repeated observations with explicit performance budgets.",
+      "static": false,
+      "browser": true,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#performance",
+      "rules": [
+        "performance/domContentLoadedMs",
+        "performance/loadMs",
+        "performance/resources",
+        "performance/transferBytes"
+      ]
+    },
+    {
+      "evidence": "Explicitly owned authored files.",
+      "phase": "format",
+      "cost": "input-dependent",
+      "id": "format",
+      "description": "Verify or format explicitly owned files only.",
+      "static": false,
+      "browser": false,
+      "contract": false,
+      "active": false,
+      "reference": "../check/#format",
+      "rules": [
+        "format/difference"
+      ]
+    }
+  ],
+  "rules": {
+    "html/syntax": {
+      "check": "html",
+      "expected": "Valid HTML syntax.",
+      "fix": "Correct the malformed tag or attribute."
+    },
+    "html/document": {
+      "check": "html",
+      "expected": "A document has one HTML5 doctype, a language and one non-empty title.",
+      "fix": "Declare the document language and use one meaningful title inside the head."
+    },
+    "html/viewport": {
+      "check": "html",
+      "expected": "Responsive viewport metadata.",
+      "fix": "Set the viewport width to device-width in a viewport meta element."
+    },
+    "html/duplicate-id": {
+      "check": "html",
+      "expected": "A non-empty, unique ID without ASCII whitespace.",
+      "fix": "Rename the ID and update every reference."
+    },
+    "html/attribute": {
+      "check": "html",
+      "expected": "One occurrence of each attribute per element.",
+      "fix": "Combine duplicate attributes into one."
+    },
+    "html/nesting": {
+      "check": "html",
+      "expected": "Valid parent, child and interactive element relationships.",
+      "fix": "Move the element into an allowed parent; separate interactive controls."
+    },
+    "html/reference": {
+      "check": "html",
+      "expected": "A valid target ID in this document.",
+      "fix": "Use the unique target ID without a hash; update references when copying an example."
+    },
+    "html/command": {
+      "check": "html",
+      "expected": "A native command with a matching invoker and target type.",
+      "fix": "Pair commandfor with command and a suitable target, or use popovertarget with a popover."
+    },
+    "html/label": {
+      "check": "html",
+      "expected": "An accessible name for each control.",
+      "fix": "Use a label tied to the control or an appropriate accessible name."
+    },
+    "html/aria-name": {
+      "check": "html",
+      "expected": "Nameable semantics and a meaningful accessible name.",
+      "fix": "Name a semantic element or a suitable group instead of a generic container."
+    },
+    "html/image-alt": {
+      "check": "html",
+      "expected": "Text alternatives for images.",
+      "fix": "Supply useful alt text, or an empty alt for a decorative image."
+    },
+    "html/heading": {
+      "check": "html",
+      "expected": "A non-empty heading.",
+      "fix": "Supply a heading that describes the section."
+    },
+    "html/password": {
+      "check": "html",
+      "expected": "A password field declares its autofill purpose.",
+      "fix": "Use current-password or new-password as appropriate."
+    },
+    "bds/legacy-tag": {
+      "check": "components",
+      "expected": "Native HTML with BDS classes.",
+      "fix": "Replace the custom BDS tag with a semantic element using the appropriate class."
+    },
+    "bds/unknown-class": {
+      "check": "components",
+      "expected": "A class from the installed release.",
+      "fix": "Check spelling and the component inventory; use your own prefix for app classes."
+    },
+    "bds/element": {
+      "check": "components",
+      "expected": "The correct element for the class.",
+      "fix": "Use a supported semantic element as illustrated in the reference."
+    },
+    "bds/modifier-owner": {
+      "check": "components",
+      "expected": "The modifier belongs to one of the BDS classes on this element.",
+      "fix": "Move it to its owning class, or namespace an application-only attribute."
+    },
+    "bds/modifier-value": {
+      "check": "components",
+      "expected": "A supported modifier value.",
+      "fix": "Choose a value supported by this class in the installed version."
+    },
+    "bds/hook": {
+      "check": "components",
+      "expected": "A recognised controller hook on a supported element.",
+      "fix": "Use the hook with its documented owner, and keep application data outside data-bds-*."
+    },
+    "bds/generated": {
+      "check": "components",
+      "expected": "Only the BDS controller supplies generated state.",
+      "fix": "Remove runtime-only markup and let the matching BDS module initialise it."
+    },
+    "bds/action": {
+      "check": "components",
+      "expected": "A named button with an explicit type, or a real destination link.",
+      "fix": "Use type=\"button\" for commands or an anchor with href for navigation."
+    },
+    "bds/close": {
+      "check": "components",
+      "expected": "An empty, labelled BDS close button.",
+      "fix": "Use type=\"button\", a contextual aria-label and shared close wiring; remove any glyph."
+    },
+    "bds/switch": {
+      "check": "components",
+      "expected": "A labelled native checkbox with switch semantics.",
+      "fix": "Use one checkbox with role=\"switch\" and a decorative track."
+    },
+    "bds/extension": {
+      "check": "components",
+      "expected": "The local extension meets its declared additive contract.",
+      "fix": "Review the application extension’s required classes and attributes."
+    },
+    "bds/children": {
+      "check": "composition",
+      "expected": "The required direct children in the documented quantities.",
+      "fix": "Check the composition and remove accidental extra wrappers or duplicate parts."
+    },
+    "bds/enhancement": {
+      "check": "composition",
+      "expected": "The declared BDS controller is available.",
+      "fix": "Load the matching bds.js module or supply explicit integration evidence for your bundle."
+    },
+    "bds/shell-nesting": {
+      "check": "composition",
+      "expected": "One non-nested application layout.",
+      "fix": "Use a single sidebar shell or a workspace, not nested shells."
+    },
+    "bds/shell-controls": {
+      "check": "composition",
+      "expected": "One named sidebar, a reachable toggle outside it and a Close action within it.",
+      "fix": "Place the opening icon in the main area and the Close button in the sidebar heading."
+    },
+    "bds/pane-order": {
+      "check": "composition",
+      "expected": "An optional rail, optional start pane, one main pane and optional end pane, in that order.",
+      "fix": "Restore workspace child order and give only side panes a data-side."
+    },
+    "bds/pane-controls": {
+      "check": "composition",
+      "expected": "Each named side pane has a matching external toggle and internal Close.",
+      "fix": "Match data-bds-pane-toggle to the pane ID. Put a named Close in the pane header."
+    },
+    "bds/rail-target": {
+      "check": "composition",
+      "expected": "Each category selects a distinct link group in the start pane scroller.",
+      "fix": "Point aria-controls to the group ID. Use an ordinary link with no controller for a direct route."
+    },
+    "bds/rail-state": {
+      "check": "composition",
+      "expected": "Baseline lists are visible and selectors hidden; enhanced navigation selects one list.",
+      "fix": "Leave every group in flow before enhancement. Do not override controller state."
+    },
+    "bds/tab-target": {
+      "check": "composition",
+      "expected": "A one-to-one mapping between tab links and panels in the same widget.",
+      "fix": "Match each fragment link with a unique local data-tab-panel ID."
+    },
+    "bds/tab-state": {
+      "check": "composition",
+      "expected": "A native baseline with an enabled tab, or one selected tab and visible panel after enhancement.",
+      "fix": "Keep panels visible in source; use at most one enabled initial selection."
+    },
+    "bds/selection": {
+      "check": "composition",
+      "expected": "Only one enabled button selected in an exclusive group.",
+      "fix": "Use named type=\"button\" controls with exactly one pressed item."
+    },
+    "bds/accordion": {
+      "check": "composition",
+      "expected": "Contiguous details sections with independent group names.",
+      "fix": "Use direct details children and keep a shared name inside one accordion only."
+    },
+    "bds/navigation": {
+      "check": "composition",
+      "expected": "Current destinations are unambiguous and initially reachable.",
+      "fix": "Mark at most one destination per navigation scope, open its ancestors and keep links out of summary."
+    },
+    "bds/close-target": {
+      "check": "composition",
+      "expected": "The Close control dismisses its own overlay.",
+      "fix": "Use the enclosing dialog ID with close or popover ID with hide."
+    },
+    "browser/execution": {
+      "check": "layout",
+      "expected": "Complete browser evidence.",
+      "fix": "Check the browser installation, permissions, allowed origins and readiness deadline."
+    },
+    "browser/missing-expected": {
+      "check": "layout",
+      "expected": "Visible matches in the selected region.",
+      "fix": "Check state, readiness and expected selectors."
+    },
+    "layout/overflow": {
+      "check": "layout",
+      "expected": "At most one CSS px of accidental overflow.",
+      "fix": "Let children shrink, wrap content or use a named local scroller."
+    },
+    "layout/clipping": {
+      "check": "layout",
+      "expected": "Header controls and labels fit their containers.",
+      "fix": "Remove fixed heights and allow labels to wrap."
+    },
+    "layout/target": {
+      "check": "layout",
+      "expected": "At least 44 × 44 CSS px with 1px tolerance.",
+      "fix": "Use the standard BDS minimum target size."
+    },
+    "layout/centering": {
+      "check": "layout",
+      "expected": "Control and icon centres agree to within one CSS px.",
+      "fix": "Restore symmetric padding and standard icon alignment."
+    },
+    "layout/vertical-tabs": {
+      "check": "layout",
+      "expected": "Top-aligned list and panel on one row, rail no wider than 30%.",
+      "fix": "Keep the BDS tab grid at narrow widths."
+    },
+    "layout/workspace-mode": {
+      "check": "layout",
+      "expected": "Navigation is modal below 60rem; tools are modal below 30rem.",
+      "fix": "Use the available workspace width, not the viewport width."
+    },
+    "layout/workspace-size": {
+      "check": "layout",
+      "expected": "Full-height tools; full-width modal end tool.",
+      "fix": "Remove header offsets and implicit drawer widths."
+    },
+    "motion/duration": {
+      "check": "motion",
+      "expected": "At most 100ms and no motion under reduced motion.",
+      "fix": "Use BDS timing tokens and reduced motion overrides."
+    },
+    "keyboard/obscured": {
+      "check": "keyboard",
+      "expected": "The focused target is not covered.",
+      "fix": "Review overlays, scrolling and focus management."
+    },
+    "keyboard/focus": {
+      "check": "keyboard",
+      "expected": "Move focus to the expected control.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/landmark": {
+      "check": "keyboard",
+      "expected": "Focus indicators are reserved for interactive controls.",
+      "fix": "Avoid a global focus ring on reading targets."
+    },
+    "visual/regression": {
+      "check": "visual",
+      "expected": "The masked viewport matches its pinned approved baseline.",
+      "fix": "Inspect the rendering in the pinned environment before separate baseline approval."
+    },
+    "performance/domContentLoadedMs": {
+      "check": "performance",
+      "expected": "Median domContentLoadedMs is within the specified limit.",
+      "fix": "Review the load and resources under controlled conditions."
+    },
+    "performance/loadMs": {
+      "check": "performance",
+      "expected": "Median loadMs is within the specified limit.",
+      "fix": "Review the load and resources under controlled conditions."
+    },
+    "performance/resources": {
+      "check": "performance",
+      "expected": "Median resources is within the specified limit.",
+      "fix": "Review the load and resources under controlled conditions."
+    },
+    "performance/transferBytes": {
+      "check": "performance",
+      "expected": "Median transferBytes is within the specified limit.",
+      "fix": "Review the load and resources under controlled conditions."
+    },
+    "interaction/rail": {
+      "check": "interaction",
+      "expected": "Show the selected list without closing compact navigation or changing work, URL or history.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/rail": {
+      "check": "keyboard",
+      "expected": "Show the selected list without closing compact navigation or changing work, URL or history.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "interaction/open": {
+      "check": "interaction",
+      "expected": "Open the pane and focus its controls.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/open": {
+      "check": "keyboard",
+      "expected": "Open the pane and focus its controls.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "interaction/close": {
+      "check": "interaction",
+      "expected": "Hide the pane and return focus to its invoker.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/close": {
+      "check": "keyboard",
+      "expected": "Hide the pane and return focus to its invoker.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "interaction/nextTab": {
+      "check": "interaction",
+      "expected": "Select and focus the next enabled tab.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/nextTab": {
+      "check": "keyboard",
+      "expected": "Select and focus the next enabled tab.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "interaction/previousTab": {
+      "check": "interaction",
+      "expected": "Select and focus the previous enabled tab.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/previousTab": {
+      "check": "keyboard",
+      "expected": "Select and focus the previous enabled tab.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "interaction/navigate": {
+      "check": "interaction",
+      "expected": "Follow the destination and close compact navigation.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/navigate": {
+      "check": "keyboard",
+      "expected": "Follow the destination and close compact navigation.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "interaction/restore": {
+      "check": "interaction",
+      "expected": "Restore the previous route and report.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "keyboard/restore": {
+      "check": "keyboard",
+      "expected": "Restore the previous route and report.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "interaction/focus": {
+      "check": "interaction",
+      "expected": "Move focus to the expected control.",
+      "fix": "Check controller wiring and the recorded before/after states."
+    },
+    "axe/accesskeys": {
+      "check": "accessibility",
+      "expected": "accesskey attribute value should be unique",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/accesskeys?application=axeAPI"
+    },
+    "axe/area-alt": {
+      "check": "accessibility",
+      "expected": "Active <area> elements must have alternative text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/area-alt?application=axeAPI"
+    },
+    "axe/aria-allowed-attr": {
+      "check": "accessibility",
+      "expected": "Elements must only use supported ARIA attributes",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI"
+    },
+    "axe/aria-allowed-role": {
+      "check": "accessibility",
+      "expected": "ARIA role should be appropriate for the element",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI"
+    },
+    "axe/aria-braille-equivalent": {
+      "check": "accessibility",
+      "expected": "aria-braille attributes must have a non-braille equivalent",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-braille-equivalent?application=axeAPI"
+    },
+    "axe/aria-command-name": {
+      "check": "accessibility",
+      "expected": "ARIA commands must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axeAPI"
+    },
+    "axe/aria-conditional-attr": {
+      "check": "accessibility",
+      "expected": "ARIA attributes must be used as specified for the element's role",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-conditional-attr?application=axeAPI"
+    },
+    "axe/aria-deprecated-role": {
+      "check": "accessibility",
+      "expected": "Deprecated ARIA roles must not be used",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-deprecated-role?application=axeAPI"
+    },
+    "axe/aria-dialog-name": {
+      "check": "accessibility",
+      "expected": "ARIA dialog and alertdialog nodes should have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axeAPI"
+    },
+    "axe/aria-hidden-body": {
+      "check": "accessibility",
+      "expected": "aria-hidden=\"true\" must not be present on the document body",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-body?application=axeAPI"
+    },
+    "axe/aria-hidden-focus": {
+      "check": "accessibility",
+      "expected": "ARIA hidden element must not be focusable or contain focusable elements",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI"
+    },
+    "axe/aria-input-field-name": {
+      "check": "accessibility",
+      "expected": "ARIA input fields must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=axeAPI"
+    },
+    "axe/aria-meter-name": {
+      "check": "accessibility",
+      "expected": "ARIA meter nodes must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-meter-name?application=axeAPI"
+    },
+    "axe/aria-progressbar-name": {
+      "check": "accessibility",
+      "expected": "ARIA progressbar nodes must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-progressbar-name?application=axeAPI"
+    },
+    "axe/aria-prohibited-attr": {
+      "check": "accessibility",
+      "expected": "Elements must only use permitted ARIA attributes",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI"
+    },
+    "axe/aria-required-attr": {
+      "check": "accessibility",
+      "expected": "Required ARIA attributes must be provided",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-required-attr?application=axeAPI"
+    },
+    "axe/aria-required-children": {
+      "check": "accessibility",
+      "expected": "Certain ARIA roles must contain particular children",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI"
+    },
+    "axe/aria-required-parent": {
+      "check": "accessibility",
+      "expected": "Certain ARIA roles must be contained by particular parents",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI"
+    },
+    "axe/aria-roledescription": {
+      "check": "accessibility",
+      "expected": "aria-roledescription must be on elements with a semantic role",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-roledescription?application=axeAPI"
+    },
+    "axe/aria-roles": {
+      "check": "accessibility",
+      "expected": "ARIA roles used must conform to valid values",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-roles?application=axeAPI"
+    },
+    "axe/aria-tab-name": {
+      "check": "accessibility",
+      "expected": "ARIA tab nodes must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-tab-name?application=axeAPI"
+    },
+    "axe/aria-text": {
+      "check": "accessibility",
+      "expected": "\"role=text\" should have no focusable descendants",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-text?application=axeAPI"
+    },
+    "axe/aria-toggle-field-name": {
+      "check": "accessibility",
+      "expected": "ARIA toggle fields must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-toggle-field-name?application=axeAPI"
+    },
+    "axe/aria-tooltip-name": {
+      "check": "accessibility",
+      "expected": "ARIA tooltip nodes must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-tooltip-name?application=axeAPI"
+    },
+    "axe/aria-treeitem-name": {
+      "check": "accessibility",
+      "expected": "ARIA treeitem nodes should have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-treeitem-name?application=axeAPI"
+    },
+    "axe/aria-valid-attr-value": {
+      "check": "accessibility",
+      "expected": "ARIA attributes must conform to valid values",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI"
+    },
+    "axe/aria-valid-attr": {
+      "check": "accessibility",
+      "expected": "ARIA attributes must conform to valid names",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr?application=axeAPI"
+    },
+    "axe/audio-caption": {
+      "check": "accessibility",
+      "expected": "<audio> elements must have a captions track",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/audio-caption?application=axeAPI"
+    },
+    "axe/autocomplete-valid": {
+      "check": "accessibility",
+      "expected": "autocomplete attribute must be used correctly",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/autocomplete-valid?application=axeAPI"
+    },
+    "axe/avoid-inline-spacing": {
+      "check": "accessibility",
+      "expected": "Inline text spacing must be adjustable with custom stylesheets",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/avoid-inline-spacing?application=axeAPI"
+    },
+    "axe/blink": {
+      "check": "accessibility",
+      "expected": "<blink> elements are deprecated and must not be used",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/blink?application=axeAPI"
+    },
+    "axe/button-name": {
+      "check": "accessibility",
+      "expected": "Buttons must have discernible text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI"
+    },
+    "axe/bypass": {
+      "check": "accessibility",
+      "expected": "Page must have means to bypass repeated blocks",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/bypass?application=axeAPI"
+    },
+    "axe/color-contrast": {
+      "check": "contrast",
+      "expected": "Elements must meet minimum color contrast ratio thresholds",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI"
+    },
+    "axe/css-orientation-lock": {
+      "check": "accessibility",
+      "expected": "CSS Media queries must not lock display orientation",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/css-orientation-lock?application=axeAPI"
+    },
+    "axe/definition-list": {
+      "check": "accessibility",
+      "expected": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/definition-list?application=axeAPI"
+    },
+    "axe/dlitem": {
+      "check": "accessibility",
+      "expected": "<dt> and <dd> elements must be contained by a <dl>",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/dlitem?application=axeAPI"
+    },
+    "axe/document-title": {
+      "check": "accessibility",
+      "expected": "Documents must have <title> element to aid in navigation",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=axeAPI"
+    },
+    "axe/duplicate-id-aria": {
+      "check": "accessibility",
+      "expected": "IDs used in ARIA and labels must be unique",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/duplicate-id-aria?application=axeAPI"
+    },
+    "axe/empty-heading": {
+      "check": "accessibility",
+      "expected": "Headings should not be empty",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI"
+    },
+    "axe/empty-table-header": {
+      "check": "accessibility",
+      "expected": "Table header text should not be empty",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axeAPI"
+    },
+    "axe/focus-order-semantics": {
+      "check": "accessibility",
+      "expected": "Elements in the focus order should have an appropriate role",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/focus-order-semantics?application=axeAPI"
+    },
+    "axe/form-field-multiple-labels": {
+      "check": "accessibility",
+      "expected": "Form field must not have multiple label elements",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/form-field-multiple-labels?application=axeAPI"
+    },
+    "axe/frame-focusable-content": {
+      "check": "accessibility",
+      "expected": "Frames with focusable content must not have tabindex=-1",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/frame-focusable-content?application=axeAPI"
+    },
+    "axe/frame-tested": {
+      "check": "accessibility",
+      "expected": "Frames should be tested with axe-core",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/frame-tested?application=axeAPI"
+    },
+    "axe/frame-title-unique": {
+      "check": "accessibility",
+      "expected": "Frames must have a unique title attribute",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/frame-title-unique?application=axeAPI"
+    },
+    "axe/frame-title": {
+      "check": "accessibility",
+      "expected": "Frames must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI"
+    },
+    "axe/heading-order": {
+      "check": "accessibility",
+      "expected": "Heading levels should only increase by one",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI"
+    },
+    "axe/hidden-content": {
+      "check": "accessibility",
+      "expected": "Hidden content on the page should be analyzed",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/hidden-content?application=axeAPI"
+    },
+    "axe/html-has-lang": {
+      "check": "accessibility",
+      "expected": "<html> element must have a lang attribute",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI"
+    },
+    "axe/html-lang-valid": {
+      "check": "accessibility",
+      "expected": "<html> element must have a valid value for the lang attribute",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/html-lang-valid?application=axeAPI"
+    },
+    "axe/html-xml-lang-mismatch": {
+      "check": "accessibility",
+      "expected": "HTML elements with lang and xml:lang must have the same base language",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/html-xml-lang-mismatch?application=axeAPI"
+    },
+    "axe/image-alt": {
+      "check": "accessibility",
+      "expected": "Images must have alternative text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI"
+    },
+    "axe/image-redundant-alt": {
+      "check": "accessibility",
+      "expected": "Alternative text of images should not be repeated as text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI"
+    },
+    "axe/input-button-name": {
+      "check": "accessibility",
+      "expected": "Input buttons must have discernible text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/input-button-name?application=axeAPI"
+    },
+    "axe/input-image-alt": {
+      "check": "accessibility",
+      "expected": "Image buttons must have alternative text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/input-image-alt?application=axeAPI"
+    },
+    "axe/label-content-name-mismatch": {
+      "check": "accessibility",
+      "expected": "Elements must have their visible text as part of their accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI"
+    },
+    "axe/label-title-only": {
+      "check": "accessibility",
+      "expected": "Form elements should have a visible label",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=axeAPI"
+    },
+    "axe/label": {
+      "check": "accessibility",
+      "expected": "Form elements must have labels",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI"
+    },
+    "axe/landmark-banner-is-top-level": {
+      "check": "accessibility",
+      "expected": "Banner landmark should not be contained in another landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axeAPI"
+    },
+    "axe/landmark-complementary-is-top-level": {
+      "check": "accessibility",
+      "expected": "Aside should not be contained in another landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-complementary-is-top-level?application=axeAPI"
+    },
+    "axe/landmark-contentinfo-is-top-level": {
+      "check": "accessibility",
+      "expected": "Contentinfo landmark should not be contained in another landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=axeAPI"
+    },
+    "axe/landmark-main-is-top-level": {
+      "check": "accessibility",
+      "expected": "Main landmark should not be contained in another landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axeAPI"
+    },
+    "axe/landmark-no-duplicate-banner": {
+      "check": "accessibility",
+      "expected": "Document should not have more than one banner landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI"
+    },
+    "axe/landmark-no-duplicate-contentinfo": {
+      "check": "accessibility",
+      "expected": "Document should not have more than one contentinfo landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI"
+    },
+    "axe/landmark-no-duplicate-main": {
+      "check": "accessibility",
+      "expected": "Document should not have more than one main landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axeAPI"
+    },
+    "axe/landmark-one-main": {
+      "check": "accessibility",
+      "expected": "Document should have one main landmark",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI"
+    },
+    "axe/landmark-unique": {
+      "check": "accessibility",
+      "expected": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI"
+    },
+    "axe/link-in-text-block": {
+      "check": "accessibility",
+      "expected": "Links must be distinguishable without relying on color",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI"
+    },
+    "axe/link-name": {
+      "check": "accessibility",
+      "expected": "Links must have discernible text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI"
+    },
+    "axe/list": {
+      "check": "accessibility",
+      "expected": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI"
+    },
+    "axe/listitem": {
+      "check": "accessibility",
+      "expected": "<li> elements must be contained in a <ul> or <ol>",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI"
+    },
+    "axe/marquee": {
+      "check": "accessibility",
+      "expected": "<marquee> elements are deprecated and must not be used",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/marquee?application=axeAPI"
+    },
+    "axe/meta-refresh": {
+      "check": "accessibility",
+      "expected": "Delayed refresh under 20 hours must not be used",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/meta-refresh?application=axeAPI"
+    },
+    "axe/meta-viewport-large": {
+      "check": "accessibility",
+      "expected": "Users should be able to zoom and scale the text up to 500%",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axeAPI"
+    },
+    "axe/meta-viewport": {
+      "check": "accessibility",
+      "expected": "Zooming and scaling must not be disabled",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI"
+    },
+    "axe/nested-interactive": {
+      "check": "accessibility",
+      "expected": "Interactive controls must not be nested",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI"
+    },
+    "axe/no-autoplay-audio": {
+      "check": "accessibility",
+      "expected": "<video> or <audio> elements must not play automatically",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/no-autoplay-audio?application=axeAPI"
+    },
+    "axe/object-alt": {
+      "check": "accessibility",
+      "expected": "<object> elements must have alternative text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/object-alt?application=axeAPI"
+    },
+    "axe/p-as-heading": {
+      "check": "accessibility",
+      "expected": "Styled <p> elements must not be used as headings",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/p-as-heading?application=axeAPI"
+    },
+    "axe/page-has-heading-one": {
+      "check": "accessibility",
+      "expected": "Page should contain a level-one heading",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI"
+    },
+    "axe/presentation-role-conflict": {
+      "check": "accessibility",
+      "expected": "Elements marked as presentational should be consistently ignored",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/presentation-role-conflict?application=axeAPI"
+    },
+    "axe/region": {
+      "check": "accessibility",
+      "expected": "All page content should be contained by landmarks",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI"
+    },
+    "axe/role-img-alt": {
+      "check": "accessibility",
+      "expected": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=axeAPI"
+    },
+    "axe/scope-attr-valid": {
+      "check": "accessibility",
+      "expected": "scope attribute should be used correctly",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/scope-attr-valid?application=axeAPI"
+    },
+    "axe/scrollable-region-focusable": {
+      "check": "accessibility",
+      "expected": "Scrollable region must have keyboard access",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI"
+    },
+    "axe/select-name": {
+      "check": "accessibility",
+      "expected": "Select element must have an accessible name",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI"
+    },
+    "axe/server-side-image-map": {
+      "check": "accessibility",
+      "expected": "Server-side image maps must not be used",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/server-side-image-map?application=axeAPI"
+    },
+    "axe/skip-link": {
+      "check": "accessibility",
+      "expected": "The skip-link target should exist and be focusable",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI"
+    },
+    "axe/summary-name": {
+      "check": "accessibility",
+      "expected": "Summary elements must have discernible text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/summary-name?application=axeAPI"
+    },
+    "axe/svg-img-alt": {
+      "check": "accessibility",
+      "expected": "<svg> elements with an img or image role must have alternative text",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI"
+    },
+    "axe/tabindex": {
+      "check": "accessibility",
+      "expected": "Elements should not have tabindex greater than zero",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI"
+    },
+    "axe/table-duplicate-name": {
+      "check": "accessibility",
+      "expected": "Tables should not have the same summary and caption",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/table-duplicate-name?application=axeAPI"
+    },
+    "axe/table-fake-caption": {
+      "check": "accessibility",
+      "expected": "Data or header cells must not be used to give caption to a data table.",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/table-fake-caption?application=axeAPI"
+    },
+    "axe/target-size": {
+      "check": "accessibility",
+      "expected": "All touch targets must be 24px large, or leave sufficient space",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI"
+    },
+    "axe/td-has-header": {
+      "check": "accessibility",
+      "expected": "Non-empty <td> elements in larger <table> must have an associated table header",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/td-has-header?application=axeAPI"
+    },
+    "axe/td-headers-attr": {
+      "check": "accessibility",
+      "expected": "Table cell headers attributes must refer to other <th> elements in the same table",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/td-headers-attr?application=axeAPI"
+    },
+    "axe/th-has-data-cells": {
+      "check": "accessibility",
+      "expected": "Table headers in a data table must refer to data cells",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/th-has-data-cells?application=axeAPI"
+    },
+    "axe/valid-lang": {
+      "check": "accessibility",
+      "expected": "lang attribute must have a valid value",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/valid-lang?application=axeAPI"
+    },
+    "axe/video-caption": {
+      "check": "accessibility",
+      "expected": "<video> elements must have captions",
+      "fix": "https://dequeuniversity.com/rules/axe/4.14/video-caption?application=axeAPI"
+    },
+    "css/color-no-invalid-hex": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s color-no-invalid-hex rule."
+    },
+    "css/declaration-block-no-duplicate-properties": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s declaration-block-no-duplicate-properties rule."
+    },
+    "css/declaration-block-no-duplicate-custom-properties": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s declaration-block-no-duplicate-custom-properties rule."
+    },
+    "css/font-family-no-duplicate-names": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s font-family-no-duplicate-names rule."
+    },
+    "css/function-calc-no-unspaced-operator": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s function-calc-no-unspaced-operator rule."
+    },
+    "css/property-no-unknown": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s property-no-unknown rule."
+    },
+    "css/unit-no-unknown": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s unit-no-unknown rule."
+    },
+    "css/block-no-empty": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s block-no-empty rule."
+    },
+    "css/string-no-newline": {
+      "check": "css",
+      "fix": "Correct the declaration according to Stylelint’s string-no-newline rule."
+    },
+    "css/diagnostic": {
+      "check": "css",
+      "fix": "Correct the CSS tool diagnostic before retrying."
+    },
+    "tokens/unknown": {
+      "check": "tokens",
+      "fix": "Reference a token defined in the pinned kit. A var() fallback does not declare a BDS token."
+    },
+    "tokens/global-override": {
+      "check": "tokens",
+      "fix": "Use a scoped application token rather than replacing a global BDS role."
+    },
+    "css/layer": {
+      "check": "css",
+      "fix": "Choose a named --bds-layer-* stacking token instead of a numeric z-index."
+    },
+    "css/surface": {
+      "check": "css",
+      "fix": "Keep shared controls square and shadow-free."
+    },
+    "css/motion": {
+      "check": "css",
+      "fix": "Transition specific properties only, with a duration of 100ms or less."
+    },
+    "css/role": {
+      "check": "css",
+      "fix": "Use BDS semantic type, spacing and colour tokens on shared surfaces."
+    },
+    "css/parse": {
+      "check": "css",
+      "fix": "Correct the CSS syntax or malformed selector."
+    },
+    "unused/hook": {
+      "check": "unused",
+      "fix": "Verify application and dynamic usage before removing this unreferenced hook."
+    },
+    "unused/keyframes": {
+      "check": "unused",
+      "fix": "Verify animation references, including dynamic names."
+    },
+    "links/fragment": {
+      "check": "links",
+      "fix": "Match the link fragment to an ID on its target page."
+    },
+    "links/missing": {
+      "check": "links",
+      "fix": "Correct the path or declare the appropriate site mount."
+    },
+    "links/mount": {
+      "check": "links",
+      "fix": "Add an explicit mount for the linked resource."
+    },
+    "format/difference": {
+      "check": "format",
+      "fix": "Format the selected sources and review the result."
+    },
+    "bds/asset-integrity": {
+      "check": "assets",
+      "fix": "Restore verified original assets or supply a trusted build record."
+    },
+    "bds/asset-reference": {
+      "check": "assets",
+      "fix": "Load the verified asset or attested bundle from this document."
+    }
+  }
+}

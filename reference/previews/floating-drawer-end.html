@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Floating action / end drawer — BDS</title><link rel="stylesheet" href="../../assets/bds.css"></head><body><a class="bds-skip bds-button" href="#main">Skip to content</a>
+<main class="bds-page" id="main">
+  <div class="bds-stack">
+    <h1>A tool, within reach.</h1>
+    <p class="bds-copy">
+      Floating actions and edge drawers compose from ordinary HTML and shared classes.
+    </p>
+    <p class="bds-copy-small">
+      Only opening and closing this generic modal is native. The application owns whatever feature
+      it places inside.
+    </p>
+  </div>
+</main>
+<div class="bds-floating-actions" role="group" aria-label="Workspace tools">
+  <button
+    class="bds-button"
+    data-size="small"
+    type="button"
+    commandfor="context-tools"
+    command="show-modal"
+  >
+    Open tools
+  </button>
+</div>
+<dialog class="bds-drawer" data-side="end" id="context-tools" aria-labelledby="context-tools-title">
+  <div class="bds-stack">
+    <header class="bds-overlay-heading">
+      <h2 class="bds-dialog-title" id="context-tools-title">Context panel</h2>
+      <button
+        class="bds-close"
+        type="button"
+        commandfor="context-tools"
+        command="close"
+        aria-label="Close tools panel"
+        autofocus
+      ></button>
+    </header>
+    <p class="bds-copy-small">
+      A generic edge drawer for supporting content and application tools. The title, contents and
+      behaviour belong to the consuming app.
+    </p>
+    <section class="bds-stack" data-space="sm">
+      <h3>Compose the contents.</h3>
+      <p class="bds-copy-small">
+        Use existing stacks, fields, collections and actions. The drawer supplies a surface, inset,
+        viewport bounds and motion—not a feature implementation.
+      </p>
+      <a class="bds-link" data-variant="standalone" href="../../guide/">Read the composition guide</a>
+    </section>
+    <div>
+      <button
+        class="bds-button"
+        data-variant="secondary"
+        type="button"
+        commandfor="context-tools"
+        command="close"
+      >
+        Return to workspace
+      </button>
+    </div>
+  </div>
+</dialog></body></html>

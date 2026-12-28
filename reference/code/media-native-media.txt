@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Audio and video — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-stack">
+  <audio controls aria-label="Example audio player"></audio
+  ><video
+    controls
+    width="800"
+    height="450"
+    poster="/media/landscape.svg"
+    aria-label="Example video player"
+  ></video>
+  <p class="bds-copy">
+    These demonstrate empty native controls. Add your media sources and caption tracks.
+  </p>
+</div></div></main></div></body></html>

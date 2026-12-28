@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Direct rail destination / Review — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><main class="bds-page">
+  <div class="bds-stack" data-space="section">
+    <header class="bds-masthead bds-stack">
+      <p class="bds-label">Harbour studio</p>
+      <h1>Review checklist</h1>
+    </header>
+    <div class="bds-prose">
+      <h2>Before publication</h2>
+      <ul>
+        <li>Check the mapped paths against the field guide.</li>
+        <li>Confirm the blue lighthouse drawing is on the cover.</li>
+        <li>Verify the illustration credits.</li>
+      </ul>
+    </div>
+    <nav aria-label="Project workspaces" class="bds-cluster bds-utility">
+      <a class="bds-link" href="./workspace-rail-sidebar.html">Project files</a
+      ><a class="bds-link" href="./composition-multi-pane.html">Project files with Notes</a>
+    </nav>
+  </div>
+</main></body></html>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Relay, a thoughtful Kanban workspace built with BDS." />
+    <title>Relay — Sprint 08</title>
+    <link rel="stylesheet" href="../../assets/bds.css" />
+    <link rel="stylesheet" href="../demo.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="bds-skip bds-button" href="#main">Skip to board</a>
+    <div class="bds-page">
+      <div class="bds-stack" data-space="section">
+        <header class="bds-masthead">
+          <div class="bds-stack" data-space="sm">
+            <div class="bds-cluster" data-align="between">
+              <a class="bds-brand" href="./">
+                relay
+                <span class="bds-accent">/</span>
+              </a>
+              <p class="bds-label">The thoughtful web / Workspace</p>
+              <div class="bds-cluster" role="group" aria-label="Team">
+                <span class="bds-avatar" title="Maya Chen">MC</span>
+                <span class="bds-avatar" title="Alex Morgan">AM</span>
+                <span class="bds-avatar" title="Theo James">TJ</span>
+                <span class="bds-avatar" title="Sam Patel">SP</span>
+              </div>
+            </div>
+            <nav class="bds-cluster" data-align="between" data-demo-navigation aria-label="Relay workspace"><ul class="bds-nav"><li><a href="#main" aria-current="location">Sprint board</a></li><li><a href="#sprint">Sprint goal</a></li></ul><a class="bds-link bds-utility" href="../../demos/">Back to demos</a></nav>
+          </div>
+        </header>
+        <main id="main">
+          <div class="bds-stack" data-space="section">
+            <div class="demo-heading">
+              <div class="bds-stack" data-space="sm">
+                <p class="bds-label">The thoughtful web / Sprint 08</p>
+                <h1>Keep things moving.</h1>
+                <p class="bds-lead">Small steps. Shared direction. Better software.</p>
+              </div>
+              <button
+                class="bds-button"
+                type="button"
+                commandfor="create-dialog"
+                command="show-modal"
+              >
+                + New issue
+              </button>
+            </div>
+            <div class="bds-panel" data-tone="inset" id="sprint">
+              <div class="demo-sprint">
+                <div>
+                  <p class="bds-label">12–23 October 2026</p>
+                  <p class="bds-copy-small">Make the foundations feel effortless.</p>
+                </div>
+                <div>
+                  <strong id="total-issues">12</strong>
+                  <p class="bds-utility bds-muted">issues in this sprint</p>
+                </div>
+                <div>
+                  <strong id="done-points">8 / 38</strong>
+                  <p class="bds-utility bds-muted">points completed</p>
+                </div>
+                <div>
+                  <label class="bds-label" for="sprint-progress">Sprint progress</label>
+                  <progress id="sprint-progress" max="38" value="8">8 of 38 points</progress>
+                </div>
+              </div>
+            </div>
+            <div class="bds-stack">
+              <div class="bds-toolbar">
+                <div class="bds-field">
+                  <label for="issue-search">Search the board</label>
+                  <input
+                    type="search"
+                    id="issue-search"
+                    placeholder="Issue title, description, or ID"
+                  />
+                </div>
+                <div class="bds-field">
+                  <label for="owner-filter">Assignee</label>
+                  <select id="owner-filter">
+                    <option value="all">Everyone</option>
+                    <option value="maya">Maya Chen</option>
+                    <option value="alex">Alex Morgan</option>
+                    <option value="theo">Theo James</option>
+                    <option value="sam">Sam Patel</option>
+                  </select>
+                </div>
+                <button
+                  class="bds-button"
+                  data-variant="secondary"
+                  id="clear-filters"
+                  type="button"
+                >
+                  Clear filters
+                </button>
+              </div>
+              <p class="bds-utility bds-muted" id="board-count" aria-live="polite">
+                12 of 12 issues
+              </p>
+              <div id="board-empty" class="bds-empty" hidden>
+                <div class="bds-stack" data-align="center">
+                  <h2>No issues match.</h2>
+                  <p class="bds-copy-small">Clear the filters to see the whole board.</p>
+                  <button
+                    class="bds-button"
+                    data-variant="secondary"
+                    type="button"
+                    id="board-recover"
+                  >
+                    Clear board filters
+                  </button>
+                </div>
+              </div>
+              <div class="demo-board" id="board"><section class="bds-lane" data-status="backlog" aria-label="Backlog"><header class="bds-lane-header"><h2>Backlog</h2><span class="bds-tag">3</span></header><div class="bds-lane-body"><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–101"><div class="demo-flow"><span class="bds-meta bds-muted">RL–101</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–101" aria-label="Move or drag Map the first-run experience" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">design</span></div><button class="demo-issue-open" type="button" data-id="RL–101">Map the first-run experience</button><div class="demo-flow"><span class="bds-meta bds-muted">high / 5 pts</span><span class="bds-avatar" title="Maya Chen">MC</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–101">Move to lane</label><select id="move-RL–101" data-move="RL–101"><option value="backlog" selected>Backlog</option><option value="ready">Ready</option><option value="progress">In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Map the first-run experience"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–101" data-direction="up" disabled>Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–101" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–102"><div class="demo-flow"><span class="bds-meta bds-muted">RL–102</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–102" aria-label="Move or drag Document the token naming convention" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">task</span></div><button class="demo-issue-open" type="button" data-id="RL–102">Document the token naming convention</button><div class="demo-flow"><span class="bds-meta bds-muted">medium / 2 pts</span><span class="bds-avatar" title="Alex Morgan">AM</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–102">Move to lane</label><select id="move-RL–102" data-move="RL–102"><option value="backlog" selected>Backlog</option><option value="ready">Ready</option><option value="progress">In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Document the token naming convention"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–102" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–102" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–103"><div class="demo-flow"><span class="bds-meta bds-muted">RL–103</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–103" aria-label="Move or drag Research keyboard board patterns" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">research</span></div><button class="demo-issue-open" type="button" data-id="RL–103">Research keyboard board patterns</button><div class="demo-flow"><span class="bds-meta bds-muted">low / 3 pts</span><span class="bds-avatar" title="Sam Patel">SP</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–103">Move to lane</label><select id="move-RL–103" data-move="RL–103"><option value="backlog" selected>Backlog</option><option value="ready">Ready</option><option value="progress">In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Research keyboard board patterns"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–103" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–103" data-direction="down" disabled>Later</button></div></div></details></article></div></section><section class="bds-lane" data-status="ready" aria-label="Ready"><header class="bds-lane-header"><h2>Ready</h2><span class="bds-tag">3</span></header><div class="bds-lane-body"><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–104"><div class="demo-flow"><span class="bds-meta bds-muted">RL–104</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–104" aria-label="Move or drag Build the project settings form" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">feature</span></div><button class="demo-issue-open" type="button" data-id="RL–104">Build the project settings form</button><div class="demo-flow"><span class="bds-meta bds-muted">high / 5 pts</span><span class="bds-avatar" title="Theo James">TJ</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–104">Move to lane</label><select id="move-RL–104" data-move="RL–104"><option value="backlog">Backlog</option><option value="ready" selected>Ready</option><option value="progress">In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Build the project settings form"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–104" data-direction="up" disabled>Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–104" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–105"><div class="demo-flow"><span class="bds-meta bds-muted">RL–105</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–105" aria-label="Move or drag Refine the empty states" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">design</span></div><button class="demo-issue-open" type="button" data-id="RL–105">Refine the empty states</button><div class="demo-flow"><span class="bds-meta bds-muted">medium / 2 pts</span><span class="bds-avatar" title="Maya Chen">MC</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–105">Move to lane</label><select id="move-RL–105" data-move="RL–105"><option value="backlog">Backlog</option><option value="ready" selected>Ready</option><option value="progress">In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Refine the empty states"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–105" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–105" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–106"><div class="demo-flow"><span class="bds-meta bds-muted">RL–106</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–106" aria-label="Move or drag Add responsive table overflow" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">task</span></div><button class="demo-issue-open" type="button" data-id="RL–106">Add responsive table overflow</button><div class="demo-flow"><span class="bds-meta bds-muted">medium / 3 pts</span><span class="bds-avatar" title="Alex Morgan">AM</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–106">Move to lane</label><select id="move-RL–106" data-move="RL–106"><option value="backlog">Backlog</option><option value="ready" selected>Ready</option><option value="progress">In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Add responsive table overflow"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–106" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–106" data-direction="down" disabled>Later</button></div></div></details></article></div></section><section class="bds-lane" data-status="progress" aria-label="In progress"><header class="bds-lane-header"><h2>In progress</h2><span class="bds-tag">3</span></header><div class="bds-lane-body"><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–107"><div class="demo-flow"><span class="bds-meta bds-muted">RL–107</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–107" aria-label="Move or drag A calmer navigation structure" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">feature</span></div><button class="demo-issue-open" type="button" data-id="RL–107">A calmer navigation structure</button><div class="demo-flow"><span class="bds-meta bds-muted">high / 5 pts</span><span class="bds-avatar" title="Alex Morgan">AM</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–107">Move to lane</label><select id="move-RL–107" data-move="RL–107"><option value="backlog">Backlog</option><option value="ready">Ready</option><option value="progress" selected>In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order A calmer navigation structure"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–107" data-direction="up" disabled>Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–107" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–108"><div class="demo-flow"><span class="bds-meta bds-muted">RL–108</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–108" aria-label="Move or drag Fix focus ring on inverse panels" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="danger">bug</span></div><button class="demo-issue-open" type="button" data-id="RL–108">Fix focus ring on inverse panels</button><div class="demo-flow"><span class="bds-meta bds-muted">high / 2 pts</span><span class="bds-avatar" title="Theo James">TJ</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–108">Move to lane</label><select id="move-RL–108" data-move="RL–108"><option value="backlog">Backlog</option><option value="ready">Ready</option><option value="progress" selected>In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Fix focus ring on inverse panels"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–108" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–108" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–109"><div class="demo-flow"><span class="bds-meta bds-muted">RL–109</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–109" aria-label="Move or drag Review the reading measure" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">design</span></div><button class="demo-issue-open" type="button" data-id="RL–109">Review the reading measure</button><div class="demo-flow"><span class="bds-meta bds-muted">medium / 3 pts</span><span class="bds-avatar" title="Maya Chen">MC</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–109">Move to lane</label><select id="move-RL–109" data-move="RL–109"><option value="backlog">Backlog</option><option value="ready">Ready</option><option value="progress" selected>In progress</option><option value="done">Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Review the reading measure"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–109" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–109" data-direction="down" disabled>Later</button></div></div></details></article></div></section><section class="bds-lane" data-status="done" aria-label="Done"><header class="bds-lane-header"><h2>Done</h2><span class="bds-tag">3</span></header><div class="bds-lane-body"><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–110"><div class="demo-flow"><span class="bds-meta bds-muted">RL–110</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–110" aria-label="Move or drag Define the paper and ink palette" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">design</span></div><button class="demo-issue-open" type="button" data-id="RL–110">Define the paper and ink palette</button><div class="demo-flow"><span class="bds-meta bds-muted">medium / 3 pts</span><span class="bds-avatar" title="Maya Chen">MC</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–110">Move to lane</label><select id="move-RL–110" data-move="RL–110"><option value="backlog">Backlog</option><option value="ready">Ready</option><option value="progress">In progress</option><option value="done" selected>Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Define the paper and ink palette"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–110" data-direction="up" disabled>Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–110" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–111"><div class="demo-flow"><span class="bds-meta bds-muted">RL–111</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–111" aria-label="Move or drag Ship native disclosure controls" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">feature</span></div><button class="demo-issue-open" type="button" data-id="RL–111">Ship native disclosure controls</button><div class="demo-flow"><span class="bds-meta bds-muted">medium / 3 pts</span><span class="bds-avatar" title="Theo James">TJ</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–111">Move to lane</label><select id="move-RL–111" data-move="RL–111"><option value="backlog">Backlog</option><option value="ready">Ready</option><option value="progress">In progress</option><option value="done" selected>Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Ship native disclosure controls"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–111" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–111" data-direction="down">Later</button></div></div></details></article><article class="bds-work-card demo-issue" draggable="true" data-issue-id="RL–112"><div class="demo-flow"><span class="bds-meta bds-muted">RL–112</span><button class="bds-icon-button bds-drag-handle" type="button" data-drag-card="RL–112" aria-label="Move or drag Set up the component catalogue" title="Drag to move; press Enter for Move controls"><svg aria-hidden="true" focusable="false" width="16" height="20" viewBox="0 0 16 20" fill="currentColor" pointer-events="none"><circle cx="5" cy="4" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="5" cy="10" r="2"/><circle cx="11" cy="10" r="2"/><circle cx="5" cy="16" r="2"/><circle cx="11" cy="16" r="2"/></svg></button><span class="bds-tag" data-tone="info">task</span></div><button class="demo-issue-open" type="button" data-id="RL–112">Set up the component catalogue</button><div class="demo-flow"><span class="bds-meta bds-muted">low / 2 pts</span><span class="bds-avatar" title="Sam Patel">SP</span></div><details class="demo-move"><summary>Move</summary><div class="bds-stack" data-space="sm"><div class="bds-field"><label for="move-RL–112">Move to lane</label><select id="move-RL–112" data-move="RL–112"><option value="backlog">Backlog</option><option value="ready">Ready</option><option value="progress">In progress</option><option value="done" selected>Done</option></select></div><div class="bds-button-group" role="group" aria-label="Order Set up the component catalogue"><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–112" data-direction="up">Earlier</button><button class="bds-button" data-variant="secondary" data-size="small" type="button" data-reorder="RL–112" data-direction="down" disabled>Later</button></div></div></details></article></div></section></div>
+              <p class="bds-field-message" data-tone="success" id="board-notice" role="status"></p>
+            </div>
+          </div>
+        </main>
+        <footer class="bds-footer">
+          <div class="bds-cluster" data-align="between">
+            <span>Relay / A little progress, every day.</span>
+            <span>Fixture board. Reload resets changes.</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <dialog id="issue-dialog" aria-labelledby="issue-dialog-title">
+      <form id="issue-form">
+        <div class="bds-stack">
+          <div class="bds-overlay-heading">
+            <p class="bds-label" id="issue-id"></p>
+            <button
+              class="bds-close"
+              type="button"
+              commandfor="issue-dialog"
+              command="close"
+              aria-label="Close issue"
+            ></button>
+          </div>
+          <h2 id="issue-dialog-title" class="bds-dialog-title">Issue details.</h2>
+          <div class="bds-field">
+            <label for="edit-title">Title</label>
+            <input id="edit-title" name="title" required maxlength="160" />
+          </div>
+          <div class="bds-field">
+            <label for="edit-description">Description</label>
+            <textarea id="edit-description" name="description" maxlength="2000"></textarea>
+          </div>
+          <div class="bds-grid">
+            <div class="bds-field">
+              <label for="edit-status">Status / move to</label>
+              <select id="edit-status" name="status">
+                <option value="backlog">Backlog</option>
+                <option value="ready">Ready</option>
+                <option value="progress">In progress</option>
+                <option value="done">Done</option>
+              </select>
+            </div>
+            <div class="bds-field">
+              <label for="edit-owner">Assignee</label>
+              <select id="edit-owner" name="assignee">
+                <option value="maya">Maya Chen</option>
+                <option value="alex">Alex Morgan</option>
+                <option value="theo">Theo James</option>
+                <option value="sam">Sam Patel</option>
+              </select>
+            </div>
+            <div class="bds-field">
+              <label for="edit-priority">Priority</label>
+              <select id="edit-priority" name="priority">
+                <option>low</option>
+                <option>medium</option>
+                <option>high</option>
+              </select>
+            </div>
+          </div>
+          <div class="bds-cluster">
+            <button class="bds-button" data-variant="success" type="submit">Save changes</button>
+            <button
+              class="bds-button"
+              data-variant="secondary"
+              type="button"
+              commandfor="issue-dialog"
+              command="close"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="create-dialog" aria-labelledby="create-title">
+      <form id="create-form">
+        <div class="bds-stack">
+          <div class="bds-overlay-heading">
+            <h2 id="create-title" class="bds-dialog-title">A small next step.</h2>
+            <button
+              class="bds-close"
+              type="button"
+              commandfor="create-dialog"
+              command="close"
+              aria-label="Close new issue"
+            ></button>
+          </div>
+          <div class="bds-field">
+            <label for="new-title">Issue title</label>
+            <input id="new-title" name="title" required maxlength="160" />
+          </div>
+          <div class="bds-field">
+            <label for="new-description">Description</label>
+            <textarea id="new-description" name="description" maxlength="2000"></textarea>
+          </div>
+          <div class="bds-field">
+            <label for="new-type">Type</label>
+            <select id="new-type" name="type">
+              <option>task</option>
+              <option>feature</option>
+              <option>design</option>
+              <option>bug</option>
+              <option>research</option>
+            </select>
+          </div>
+          <div class="bds-field">
+            <label for="new-owner">Assignee</label>
+            <select id="new-owner" name="assignee">
+              <option value="alex">Alex Morgan</option>
+              <option value="maya">Maya Chen</option>
+              <option value="theo">Theo James</option>
+              <option value="sam">Sam Patel</option>
+            </select>
+          </div>
+          <div class="bds-field">
+            <label for="new-points">Story points</label>
+            <input
+              id="new-points"
+              name="points"
+              type="number"
+              min="1"
+              max="21"
+              value="3"
+              required
+            />
+          </div>
+          <div class="bds-cluster">
+            <button class="bds-button" type="submit">Create issue</button>
+            <button
+              class="bds-button"
+              data-variant="secondary"
+              type="button"
+              commandfor="create-dialog"
+              command="close"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+    <noscript>
+      <p class="bds-callout bds-copy-small">
+        This is a readable fixture board. Enable JavaScript to search, edit, and create issues.
+      </p>
+    </noscript>
+  </body>
+</html>

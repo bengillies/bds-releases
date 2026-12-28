@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Input group / suffix — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="amount-suffix">Budget (GBP per month)</label>
+  <div class="bds-input-group">
+    <input id="amount-suffix" type="number" value="1200" /><span aria-hidden="true">/ month</span>
+  </div>
+</div></div></main></div></body></html>

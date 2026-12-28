@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inset prose — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-prose">
+  <p>Start with the work, then choose the right tools.</p>
+  <aside class="bds-inset"><p>A small constraint can leave more room for a good idea.</p></aside>
+  <p>Keep the main reading rhythm intact.</p>
+</div></div></main></div></body></html>

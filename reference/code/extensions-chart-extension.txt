@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A chart extension — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><figure class="example-chart bds-stack" data-space="sm">
+  <figcaption>Quarterly revenue comparison</figcaption>
+  <svg width="100%" height="40" aria-hidden="true" fill="var(--bds-color-chart-1)">
+    <rect width="60%" height="16" />
+    <rect y="24" width="84%" height="16" />
+  </svg>
+  <dl class="bds-summary-list">
+    <div class="bds-summary-row">
+      <dt>Previous quarter</dt>
+      <dd>£60,000</dd>
+    </div>
+    <div class="bds-summary-row">
+      <dt>This quarter</dt>
+      <dd>£84,000</dd>
+    </div>
+  </dl>
+</figure></div></main></div></body></html>

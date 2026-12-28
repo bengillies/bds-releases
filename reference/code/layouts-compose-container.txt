@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Intrinsic grid in available space — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-grid">
+  <div class="bds-panel"><p class="bds-copy-small">One clear thought.</p></div>
+  <div class="bds-panel"><p class="bds-copy-small">A little breathing room.</p></div>
+  <div class="bds-panel"><p class="bds-copy-small">The next useful thing.</p></div>
+</div></div></main></div></body></html>

@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Navigation sidebar only — BDS</title><link rel="stylesheet" href="../../assets/bds.css"><script type="module" src="../../assets/bds.js"></script></head><body><a class="bds-skip bds-button" href="#work">Skip to projects</a>
+<div class="bds-workspace" data-bds-workspace>
+  <aside class="bds-pane" data-side="start" id="files" aria-label="Files">
+    <header class="bds-pane-header">
+      <h2>Files</h2>
+      <button type="button" class="bds-close" data-bds-pane-close aria-label="Close files"></button>
+    </header>
+    <nav class="bds-scroll-region bds-stack" aria-label="Project files">
+      <ul class="bds-side-nav">
+        <li><a href="#work">All projects</a></li>
+        <li><a href="#brief">Field guide</a></li>
+        <li><a href="#sketch">Cover sketch</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main class="bds-pane">
+    <header class="bds-pane-header">
+      <button
+        type="button"
+        class="bds-icon-button bds-pane-toggle"
+        data-bds-pane-toggle="files"
+        aria-label="Toggle files"
+      ></button>
+      <h1>Projects</h1>
+    </header>
+    <div
+      id="work"
+      class="bds-scroll-region bds-focusable"
+      tabindex="0"
+      role="region"
+      aria-label="Project content"
+    >
+      <div class="bds-stack">
+        <section id="brief" class="bds-stack" data-space="sm">
+          <h2>Field guide</h2>
+          <p class="bds-copy">A pocket guide to the paths around the harbour.</p>
+        </section>
+        <section id="sketch" class="bds-stack" data-space="sm">
+          <h2>Cover sketch</h2>
+          <p class="bds-copy">Use the blue ink drawing of the lighthouse.</p>
+        </section>
+        <section id="review" class="bds-panel bds-stack" data-space="sm">
+          <h2>Review</h2>
+          <p class="bds-copy-small">Two files ready for review.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</div></body></html>

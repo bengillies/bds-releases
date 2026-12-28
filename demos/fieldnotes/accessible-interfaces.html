@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Fieldnotes: a thoughtful handbook for the open web." />
+    <title>Access is the starting point. — Fieldnotes</title>
+    <link rel="stylesheet" href="../../assets/bds.css" />
+    <link rel="stylesheet" href="../demo.css" />
+  </head>
+  <body>
+    <a class="bds-skip bds-button" href="#main">Skip to document</a>
+    <div class="bds-page">
+      <div class="bds-stack" data-space="section">
+        <header class="bds-masthead">
+          <div class="bds-stack" data-space="sm">
+            <div class="bds-cluster" data-align="between">
+              <a class="bds-brand" href="./">
+                fieldnotes
+                <span class="bds-accent">/</span>
+              </a>
+              <p class="bds-label">A handbook for the open web</p>
+            </div>
+            <nav class="bds-cluster" data-align="between" data-demo-navigation aria-label="Documents"><ul class="bds-nav"><li><a href="./principles.html">Principles</a></li><li><a href="./accessible-interfaces.html" aria-current="page">Accessible interfaces</a></li><li><a href="./design-tokens.html">Design tokens</a></li></ul><a class="bds-link bds-utility" href="../../demos/">Back to demos</a></nav>
+          </div>
+        </header>
+        <div class="bds-document" data-layout="reader">
+          <nav class="bds-contents" aria-label="On this page">
+            <div class="bds-stack" data-space="sm">
+              <p class="bds-label">On this page</p>
+              <ul class="bds-side-nav">
+                <li><a href="#meaning-first">Meaning first</a></li><li><a href="#keyboard">Follow the keyboard</a></li><li><a href="#forms">Asking good questions</a></li><li><a href="#colour">Beyond colour</a></li>
+              </ul>
+            </div>
+          </nav>
+          <main id="main">
+            <article>
+              <div class="bds-stack" data-space="lg">
+                <header>
+                  <div class="bds-stack">
+                    <p class="bds-utility bds-muted">
+                      <a class="bds-link" href="./">Handbook</a>
+                      /
+                      02 / Accessible interfaces
+                    </p>
+                    <h1>Access is the starting point.</h1>
+                    <p class="bds-lead">Make the useful path available to everyone. Semantics, clear language, and visible focus take us a long way.</p>
+                    <div class="bds-cluster">
+                      <span class="bds-tag">Essay</span>
+                      <span class="bds-meta bds-muted">6 minute read / Ben Gillies</span>
+                    </div>
+                  </div>
+                </header>
+                <hr />
+                <details class="bds-disclosure">
+                  <summary>Reading options</summary>
+                  <div class="bds-disclosure-body">
+                    The large Georgia text follows your browser default. Use browser zoom for larger
+                    text. Documents and section links work without JavaScript. Print to keep a copy.
+                  </div>
+                </details>
+                <div class="bds-prose"><p>Accessibility is part of how an interface works. It shapes the markup, the language, and every transition between states.</p><h2 id="meaning-first">Meaning first.</h2><p>Use a button for an action and a link for a destination. Give each navigation landmark a distinct name. Build headings in a logical sequence, independent of how large they look.</p><pre role="group" tabindex="0" aria-label="Code example"><code>&lt;nav aria-label="Documents"&gt;
+  &lt;a href="principles.html"&gt;Principles&lt;/a&gt;
+&lt;/nav&gt;</code></pre><p>Native elements already bring keyboard behaviour and accessible meaning. Keep those advantages intact.</p><h2 id="keyboard">Follow the keyboard.</h2><p>Tab through every page. Focus should be visible and the order should make sense. A modal should keep focus inside itself, close with Escape, and return focus to its invoker.</p><div class="bds-callout"><p class="bds-copy-small">Never remove an outline without providing a clearly visible replacement. Check it against both paper and inverse surfaces.</p></div><h2 id="forms">Asking good questions.</h2><p>Labels should be visible and associated with their controls. Explain the required format before submission. Put errors beside the field and summarize them when the form is long.</p><ul><li>Use appropriate input types and autocomplete values.</li><li>Do not use a placeholder as a label.</li><li>Group related choices with a fieldset and legend.</li><li>Keep labels clickable for checkboxes and radios.</li></ul><details class="bds-disclosure"><summary>When should we use an ARIA role?</summary><div class="bds-disclosure-body">When native HTML cannot express the necessary meaning. Start with native elements; a role does not add the keyboard behaviour of the element it describes.</div></details><h2 id="colour">Beyond colour.</h2><p>Pair status colours with words. A red dot alone is ambiguous; a label reading “Overdue” is clear. Charts need data descriptions so their meaning survives without colour or vision.</p><blockquote>Design for the person, not for an imagined average.</blockquote></div>
+                <nav class="bds-rule" aria-label="Adjacent documents">
+                  <ul class="bds-collection">
+                    <li class="bds-collection-row"><div><p class="bds-label">Previous document</p><a class="bds-link" href="./principles.html">01 / Principles</a></div></li><li class="bds-collection-row"><div><p class="bds-label">Next document</p><a class="bds-link" href="./design-tokens.html">03 / Design tokens</a></div></li>
+                  </ul>
+                </nav>
+              </div>
+            </article>
+          </main>
+        </div>
+        <footer class="bds-footer">
+          <div class="bds-cluster" data-align="between">
+            <span>Fieldnotes / Read slowly. Build thoughtfully.</span>
+            <span>Plain HTML. No client JavaScript.</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

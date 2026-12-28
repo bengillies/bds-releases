@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page gutters and maximum — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-page">
+  <div class="bds-stack">
+    <h2>Room to think.</h2>
+    <div class="bds-panel"><p>Page gutter, stack gap, panel inset.</p></div>
+  </div>
+</div></div></main></div></body></html>

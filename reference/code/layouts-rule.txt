@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section rule — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><section class="bds-rule">
+  <div class="bds-stack" data-space="sm">
+    <h2>Further reading</h2>
+    <p class="bds-copy-small">A new section begins here.</p>
+  </div>
+</section></div></main></div></body></html>

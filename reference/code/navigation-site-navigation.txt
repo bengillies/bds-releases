@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Document-site navigation / in flow — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><header class="bds-site-header">
+  <a class="bds-brand" href="/" aria-label="BDS home">bds<span class="bds-accent">/</span></a>
+  <nav aria-label="BDS site">
+    <ul class="bds-nav">
+      <li><a href="/">Home</a></li>
+      <li><a href="/catalog/" aria-current="page">System</a></li>
+      <li><a href="/guide/">Using BDS</a></li>
+      <li><a href="/reference/">Reference</a></li>
+      <li><a href="/demos/">Demos</a></li>
+      <li><a href="/upgrades/">Upgrades</a></li>
+      <li><a href="/check/">Check</a></li>
+      <li><a href="/getting-started/">Get BDS</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="bds-page" id="main">
+  <div class="bds-stack">
+    <h1>A traditional reading site.</h1>
+    <p class="bds-copy">
+      A small page list belongs in the page header. It stays visible at narrow widths, without
+      becoming a floating app toolbar or a second navigation system.
+    </p>
+  </div>
+</main></body></html>

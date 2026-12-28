@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Floating image / end — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-prose">
+  <figure class="bds-media" data-float="end">
+    <img src="/media/landscape.svg" width="800" height="600" alt="Layered mountain landscape" />
+    <figcaption>A little perspective.</figcaption>
+  </figure>
+  <p>
+    Good interfaces give people room to think. The image belongs to this passage, not to the page
+    chrome.
+  </p>
+  <p>
+    Keep the reading measure and let the content determine its own height. Generous space and plain
+    language make a useful foundation.
+  </p>
+</div></div></main></div></body></html>

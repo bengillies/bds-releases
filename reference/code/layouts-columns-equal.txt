@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Columns / equal — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-columns" data-ratio="equal">
+  <div class="bds-panel">Main content</div>
+  <div class="bds-panel">Supporting content</div>
+</div></div></main></div></body></html>

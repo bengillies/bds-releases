@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>plain card — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-stack">
+  <article class="bds-card">
+    <div class="bds-card-body">
+      <p class="bds-label">Field guide</p>
+      <h2><a class="bds-link" href="#guide">A useful perspective.</a></h2>
+      <p class="bds-copy-small">A small collection of ideas with room to grow.</p>
+    </div>
+  </article>
+  <p id="guide" class="bds-copy-small">The guide begins here.</p>
+</div></div></main></div></body></html>

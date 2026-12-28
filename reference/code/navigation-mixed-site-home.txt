@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mixed site / ordinary page — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><a class="bds-skip bds-button" href="#main">Skip to content</a>
+<header class="bds-site-header">
+  <a class="bds-brand" href="./navigation-mixed-site-home.html" aria-label="Field guide home"
+    >field guide<span class="bds-accent">/</span></a
+  >
+  <nav aria-label="Field guide site">
+    <ul class="bds-nav">
+      <li><a href="./navigation-mixed-site-home.html" aria-current="page">Home</a></li>
+      <li><a href="./app-shell-mixed-site-library.html">Library</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="bds-page" id="main">
+  <div class="bds-stack" data-space="section">
+    <h1>Field guide home</h1>
+    <p class="bds-copy">
+      A shallow page needs only the shared horizontal menu. Open Library to see the same header
+      beside its section-only sidebar.
+    </p>
+  </div>
+</main></body></html>

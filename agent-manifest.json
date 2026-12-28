@@ -1,0 +1,257 @@
+{
+  "name": "BDS",
+  "version": "0.10.0",
+  "license": "MIT",
+  "entry": "./getting-started/",
+  "contract": "./DESIGN.md",
+  "guide": "./guide/",
+  "upgrades": "./upgrades/",
+  "upgradeInventory": "./upgrades.json",
+  "currentUpgrade": "./upgrades/0.10.0.html",
+  "upgradeHandbook": "./docs/UPGRADING.md",
+  "quickstart": "./docs/AGENT-QUICKSTART.md",
+  "extensions": "./docs/EXTENDING.md",
+  "audit": "./docs/AUDIT.md",
+  "evaluation": "./docs/EVALUATION.md",
+  "reference": "./reference/",
+  "navigationGuide": "./specs/navigation.md",
+  "workspaceGuide": "./specs/workspace.md",
+  "components": "./components.json",
+  "contracts": "./contracts.json",
+  "checker": {
+    "version": "0.1.0",
+    "guide": "./check/",
+    "manifest": "./check/manifest.json",
+    "schema": "./check/schema.json",
+    "rules": "./check/rules.json",
+    "compatibility": "./check/compatibility.json",
+    "skill": "./check/skills/bds-check/SKILL.md"
+  },
+  "kitManifestSHA256": "4d54354c0531cc970d87df490986331aec25647cc69e1d00c469437431c681ec",
+  "tokens": "./tokens.json",
+  "kit": "./downloads/bds-0.10.0.zip",
+  "runtimeDependencies": [],
+  "optionalEnhancements": [
+    "app-shell",
+    "multi-pane-workspace",
+    "tabs",
+    "exclusive-button-group"
+  ],
+  "assets": [
+    {
+      "path": "./assets/bds.css",
+      "bytes": 96100,
+      "sha256": "befc6c0ae28d1bc65586af44decfaa044420f2338f949ef4ded17e5758f90958"
+    },
+    {
+      "path": "./assets/bds.js",
+      "bytes": 16956,
+      "sha256": "3a7ae53864aaecaefff0c6a4fe2e6bcc510d74f7c94320953c0449afaedc719d"
+    },
+    {
+      "path": "./downloads/starter.html",
+      "bytes": 1388,
+      "sha256": "05790a2def2cc0971c14e1ab188df309bf39c5775cf68eec61d8469a832ce065"
+    },
+    {
+      "path": "./tokens.json",
+      "bytes": 21727,
+      "sha256": "62691713ec90892f41fcd8726e2b9801c4131a18dacbb05a9d9a04ae74d90c0f"
+    },
+    {
+      "path": "./components.json",
+      "bytes": 400685,
+      "sha256": "8492a65c956bf0dc47ba72c0aba381a7046ef3b8f6dbf01ea4479dbd1d576f82"
+    },
+    {
+      "path": "./contracts.json",
+      "bytes": 178666,
+      "sha256": "39e22e7860ec9c84fec792685c75b6ad306dedd18c526b613b7541309108de67"
+    },
+    {
+      "path": "./check/index.html",
+      "bytes": 8026,
+      "sha256": "69a2b78597953aa43c6d19a67718106e9c740b53beeb4201130d3ab383b774d7"
+    },
+    {
+      "path": "./check/manifest.json",
+      "bytes": 1001,
+      "sha256": "479c9e25c54ad862d770c393897c8c0cb0e173640c6ac49572c3772c52033557"
+    },
+    {
+      "path": "./check/schema.json",
+      "bytes": 40326,
+      "sha256": "ee9b672584bd5cba1eaf162f561230a04733b68ea66578572f95ba163a69e064"
+    },
+    {
+      "path": "./check/rules.json",
+      "bytes": 55630,
+      "sha256": "867512d27843f4bfee103327978c6641078e1a39d726b460f7eb23abad56f7f9"
+    },
+    {
+      "path": "./check/compatibility.json",
+      "bytes": 201,
+      "sha256": "6242d01a4ebf88918f576d72aba4294c5a81474a16af35ff3ea8122278476ede"
+    },
+    {
+      "path": "./check/skills/bds-check/SKILL.md",
+      "bytes": 3250,
+      "sha256": "b0f9bcd339764895eb5f3e86a794f2c1836a85a93e557b545b30664ed9a56259"
+    },
+    {
+      "path": "./DESIGN.md",
+      "bytes": 71826,
+      "sha256": "1d5225ce40a59b5a381f08e0d85059614c0c0e0353a0e08e5ad215edb6a686df"
+    },
+    {
+      "path": "./guide/index.html",
+      "bytes": 61383,
+      "sha256": "e379b56e1628bcd4b3fd9b9a8adfb1918954d8d22673a6194611cf7bd30bcbc2"
+    },
+    {
+      "path": "./docs/AGENT-QUICKSTART.md",
+      "bytes": 12493,
+      "sha256": "a3afd6ab181606e35bca357184eb24901edd7135d4709e3babc4a6b398b023ba"
+    },
+    {
+      "path": "./docs/EXTENDING.md",
+      "bytes": 5422,
+      "sha256": "0ddd5f68a33e0b4398d40f031af6fea0bb4448d71b1a43ab1fc83464bf6fbbb0"
+    },
+    {
+      "path": "./specs/navigation.md",
+      "bytes": 13813,
+      "sha256": "4cdb62ecb392f9ebca867a92964a82cb906f03fd6b725195c8363ac1900e5b65"
+    },
+    {
+      "path": "./specs/workspace.md",
+      "bytes": 3986,
+      "sha256": "3398c237ff7df8c3a8a4f0274e6ce3931a42057fecf17120914af9f36880a0b3"
+    },
+    {
+      "path": "./docs/AUDIT.md",
+      "bytes": 30108,
+      "sha256": "caaf5fe8578298d06f252c154fdf361b2022d7202efd97e5fff063fb670d5d02"
+    },
+    {
+      "path": "./docs/EVALUATION.md",
+      "bytes": 70240,
+      "sha256": "ad9e779c6b5043bdd29afd4eae86505faa46bfc2d34c01d0508e05043e9ea394"
+    },
+    {
+      "path": "./docs/UPGRADING.md",
+      "bytes": 43941,
+      "sha256": "781890c342936ac779e9f19a961a91065efb9dfd125d2db1877311a78c54ee95"
+    },
+    {
+      "path": "./upgrades.json",
+      "bytes": 49958,
+      "sha256": "f6d70e42e87dab8e49a154938cc41dd4426717622cd032598355e19a8c0dec00"
+    },
+    {
+      "path": "./upgrades/index.html",
+      "bytes": 11253,
+      "sha256": "886744de07f7dd57689f129fe85d98f3eab38b608668d645583634a0fbfda145"
+    },
+    {
+      "path": "./upgrades/0.1.0.html",
+      "bytes": 5402,
+      "sha256": "ce6182f12a1b725e284815723b2514506906778db19b365004419f7a3a11678a"
+    },
+    {
+      "path": "./upgrades/0.2.0.html",
+      "bytes": 5853,
+      "sha256": "15b1b33e55ffc92b2b0bce413de73503610feda58b46b2528ae67f58921eae14"
+    },
+    {
+      "path": "./upgrades/0.3.0.html",
+      "bytes": 6414,
+      "sha256": "dae13246e38815939ac6acc43fc253a476f8d44c5b03e1ce6c5fb8fc70ac7626"
+    },
+    {
+      "path": "./upgrades/0.4.0.html",
+      "bytes": 6523,
+      "sha256": "30ec82c8351c4b0b0bafba6f9a4b4e7add8e66df7064438ab0c2f1899164ebc1"
+    },
+    {
+      "path": "./upgrades/0.5.0.html",
+      "bytes": 5669,
+      "sha256": "f7b2d37e059d88b24b148390ce9138939c7296f2fc9a7253fafeb6acc9c9b90b"
+    },
+    {
+      "path": "./upgrades/0.5.1.html",
+      "bytes": 6275,
+      "sha256": "0334b6a01d0be8302c448be0526600133b5c1b545f46670622a9f00a0ac71cef"
+    },
+    {
+      "path": "./upgrades/0.5.2.html",
+      "bytes": 5465,
+      "sha256": "96fe6a8067cd03a589f4d235155be86f686868725ced88ec486e0fd41d6cdc50"
+    },
+    {
+      "path": "./upgrades/0.6.0.html",
+      "bytes": 5821,
+      "sha256": "52617c8d976dace4e0f160040b7d328dea3a8723453bba62fc24e0be8934b42c"
+    },
+    {
+      "path": "./upgrades/0.7.0.html",
+      "bytes": 6098,
+      "sha256": "4add77cc7bbd1880ff907ed11d7b6c9cb9eba6b889d5ddaa2d66570929a6aab3"
+    },
+    {
+      "path": "./upgrades/0.8.0.html",
+      "bytes": 6233,
+      "sha256": "aedf126cc422bfc23a8f1e2fe0695fba62e60c9b41c70a94efa13b9228a106fb"
+    },
+    {
+      "path": "./upgrades/0.8.1.html",
+      "bytes": 6832,
+      "sha256": "ad32e49af63b3570ebabe3607e5ab680c518a3791ca7020f7ebeef13926a8a76"
+    },
+    {
+      "path": "./upgrades/0.8.2.html",
+      "bytes": 8203,
+      "sha256": "23ca10350ae58fd95f05a01d1ab61e6024b5a7b9e627b2dcaf143b350665e52e"
+    },
+    {
+      "path": "./upgrades/0.8.3.html",
+      "bytes": 7549,
+      "sha256": "d037a82d8b42c555560e3d7b47fbc80c7fe21a172170203fd28adfa0cf542d5c"
+    },
+    {
+      "path": "./upgrades/0.8.4.html",
+      "bytes": 6336,
+      "sha256": "0b69f0fd12d07826590f11ddb7745c015b6c33aaa6ea671fbcbb295d8b9ed629"
+    },
+    {
+      "path": "./upgrades/0.9.0.html",
+      "bytes": 6563,
+      "sha256": "4a651d123045321b375ec1fd7849d9865d82e8c3df18bfa3dbebfffb3dab3332"
+    },
+    {
+      "path": "./upgrades/0.9.1.html",
+      "bytes": 6501,
+      "sha256": "d93cc3dba23ae68df317454555623c7e3ba047a7450a849efb3a88e67011d839"
+    },
+    {
+      "path": "./upgrades/0.9.2.html",
+      "bytes": 6023,
+      "sha256": "7d1f4652756813222a4c0ae3b18fac0923ed77d434f6b3a966d393c6b0918ac6"
+    },
+    {
+      "path": "./upgrades/0.9.3.html",
+      "bytes": 7476,
+      "sha256": "9bd4f7545d397de52aa1ab7cd711953f47ef476fe1d7aef3c28ef5c05ee0399a"
+    },
+    {
+      "path": "./upgrades/0.10.0.html",
+      "bytes": 8063,
+      "sha256": "7dc80fc524b0c970af318ae3bfe59604277404412a8efd5d3ad7cb803576cb31"
+    },
+    {
+      "path": "./downloads/bds-0.10.0.zip",
+      "bytes": 2034030,
+      "sha256": "f49db21c880ef2a501933dd5ded1be6e807daae2d8a11159b1c9dd1e2bd8294c"
+    }
+  ]
+}

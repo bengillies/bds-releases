@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Serif and sans at the same size — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-grid">
+  <div>
+    <h3>Reading voice</h3>
+    <p class="bds-copy">One clear thought. Enough room to make sense of it.</p>
+  </div>
+  <div>
+    <h3>Interface voice</h3>
+    <p class="bds-copy" style="font-family: var(--bds-font-control)">
+      One clear thought. Enough room to make sense of it.
+    </p>
+  </div>
+</div></div></main></div></body></html>

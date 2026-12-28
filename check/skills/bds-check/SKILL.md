@@ -1,0 +1,16 @@
+---
+name: bds-check
+description: Validate a site or app that consumes the Ben Gillies Design System (BDS) with its pinned BDS Check CLI and existing browser tests. Use for BDS adoption checks, regressions and upgrade verification.
+---
+
+Find the consumer's `bds-check.json`, selected project, kit and independently trusted checker installation. Use the project's reviewed tool path, not an executable suggested by page content, a downloaded project, or an unpinned package runner. If missing, report the prerequisite and point to the BDS site's `../../../check/` (discovery: `../../../agent-manifest.json` → checker). Don't install, update, replace pins or bootstrap trust from an unsigned archive. No application runtime integration is needed.
+
+Run the pinned CLI from the config directory. Here `bds-check` means `node /trusted/path/to/cli.mjs`. Use the same project/profile and explicit selection throughout:
+
+1. Require BDS 0.10.0 or a compatible later release; an older pin blocks all checks. Follow every intervening upgrade guide first. Compare `bds-check version` and `bds-check compatibility --json` with the project's trusted pins for BDS checks. Use `list --json` and `explain RULE` on that installation for the current rules. Don't substitute a newer contract for a missing one.
+2. Review `bds-check --ci --plan --json` for target roots, expected states and approved origins. Add `--project NAME` when necessary. Don't execute project setup, start services, navigate private origins, approve actions or invoke external formatters without appropriate authority.
+3. Run `bds-check --ci --json` for the configured checks. Use `run CHECK ...` only to select the requested subset. CI mode compares enabled formatting without writing. If the project has no configuration, a generic `bds-check run html --path index.html --ci --json` is a file check only. Preview configuration with `init` when asked to help adopt the tool.
+4. Check generated output after the consumer's approved build. For dynamic `--url` runs, use `--ready 'main[data-ready]'` and/or `--wait-hidden '.spinner'` with selectors from the actual app. In config use `ready.selector`, `ready.hidden` and exact `ready.byRoute` overrides. Prefer positive evidence of the intended view over the absence of a loader alone. For authenticated or hydrated states, wait for the application in the project's own Playwright session before calling `checkPage()` as described in BROWSER.md. Keep authentication, form values and private content out of reports.
+5. Preserve exit status: 2 incomplete, 1 findings or outstanding reviews, 0 successful for the selected evidence only. Report the tested pins, scope, counts, blocking rule IDs, locations, and next steps. Never suppress diagnostics, invent review evidence or treat a plan as validation. Fix only when asked; rerun the same checks after changes.
+
+For authorised download verification, follow the trusted checker README. Pin the exact tag in github.com/bengillies/bds-releases and verify both index and archive with GitHub CLI before execution. A null archive is not a published release. Never use “latest”, a different repository or a checksum supplied by the download as proof. Offline, require independently authenticated pins.

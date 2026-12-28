@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Breadcrumbs — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><nav aria-label="Breadcrumb">
+  <ol class="bds-breadcrumbs">
+    <li><a class="bds-link" href="#home">Home</a></li>
+    <li><a class="bds-link" href="#projects">Projects</a></li>
+    <li aria-current="page">Fieldnotes</li>
+  </ol>
+</nav>
+<div id="home"></div>
+<div id="projects"></div></div></main></div></body></html>

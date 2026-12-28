@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Split download action — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-button-group" role="group" aria-label="Download BDS">
+  <a class="bds-button" href="/assets/bds.css" download>Download CSS</a
+  ><button
+    class="bds-button"
+    type="button"
+    popovertarget="download-options"
+    aria-label="Other download formats"
+  >
+    More formats
+  </button>
+</div>
+<div id="download-options" popover class="bds-action-popover">
+  <div class="bds-stack" data-space="sm">
+    <div class="bds-overlay-heading">
+      <h2 class="bds-dialog-title">Download</h2>
+      <button
+        class="bds-close"
+        type="button"
+        popovertarget="download-options"
+        popovertargetaction="hide"
+        aria-label="Close download options"
+      ></button>
+    </div>
+    <ul class="bds-action-list">
+      <li><a class="bds-link" href="/tokens.json" download>Token inventory (JSON)</a></li>
+      <li>
+        <a class="bds-link" href="/assets/bds.js" download>Optional enhancement module (JS)</a>
+      </li>
+    </ul>
+  </div>
+</div></div></main></div></body></html>

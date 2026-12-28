@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page navigation / vertical — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><nav aria-label="Project pages">
+  <ul class="bds-page-tabs" data-orientation="vertical">
+    <li><a href="#overview" aria-current="page">Overview</a></li>
+    <li><a href="#activity">Activity</a></li>
+    <li><a href="#files">Files</a></li>
+  </ul>
+</nav>
+<div id="overview"></div>
+<div id="activity"></div>
+<div id="files"></div></div></main></div></body></html>

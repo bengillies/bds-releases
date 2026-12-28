@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Textarea / invalid — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="description">Description</label
+  ><textarea id="description" rows="4" aria-invalid="true" aria-describedby="description-error">
+A little room for the idea.</textarea>
+  <p class="bds-field-message" data-tone="error" id="description-error">
+    Error: explain the intended outcome.
+  </p>
+</div></div></main></div></body></html>

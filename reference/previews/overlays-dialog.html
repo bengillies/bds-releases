@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Modal dialog — BDS</title><link rel="stylesheet" href="../../assets/bds.css"></head><body><div class="bds-page"><main><div><button class="bds-button" type="button" commandfor="dialog" command="show-modal">
+  Open dialog
+</button>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <div class="bds-stack">
+    <div class="bds-overlay-heading">
+      <h2 id="dialog-title">Room for a decision.</h2>
+      <button
+        class="bds-close"
+        type="button"
+        commandfor="dialog"
+        command="close"
+        aria-label="Close decision dialog"
+      ></button>
+    </div>
+    <p class="bds-copy">
+      Good interfaces give people room to think. They tell you where you are, what matters, and what
+      you can do next.
+    </p>
+    <button class="bds-button" type="button" commandfor="dialog" command="close">Done</button>
+  </div>
+</dialog></div></main></div></body></html>

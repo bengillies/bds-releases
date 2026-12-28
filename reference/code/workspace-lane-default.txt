@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>default lane — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><section class="bds-lane" aria-label="Ready">
+  <header class="bds-lane-header">
+    <h3>Ready</h3>
+    <span class="bds-tag">1</span>
+  </header>
+  <div class="bds-lane-body">
+    <article class="bds-work-card">
+      <div class="bds-cluster" data-align="between">
+        <span class="bds-meta">RL–101</span><span class="bds-tag">Task</span>
+      </div>
+      <h3>Make the foundations feel effortless.</h3>
+      <p class="bds-meta bds-muted">Maya Chen · 3 points</p>
+    </article>
+  </div>
+</section></div></main></div></body></html>

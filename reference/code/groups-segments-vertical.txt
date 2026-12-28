@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Native segments / vertical — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><fieldset>
+  <legend>Reporting interval</legend>
+  <div class="bds-button-group" data-orientation="vertical">
+    <label class="bds-segment"
+      ><input type="radio" name="interval" value="day" checked /><span>Day</span></label
+    ><label class="bds-segment"
+      ><input type="radio" name="interval" value="week" /><span>Week</span></label
+    ><label class="bds-segment"
+      ><input type="radio" name="interval" value="month" /><span>Month</span></label
+    >
+  </div>
+</fieldset></div></main></div></body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>On this page — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><details class="bds-page-contents">
+  <summary>On this page</summary>
+  <nav aria-label="On this page">
+    <ul class="bds-side-nav">
+      <li><a href="#principles">Principles</a></li>
+      <li><a href="#next-steps">Next steps</a></li>
+    </ul>
+  </nav>
+</details>
+<div class="bds-stack">
+  <section id="principles">
+    <h2>Principles</h2>
+    <p class="bds-copy-small">Keep the different navigation levels distinct.</p>
+  </section>
+  <section id="next-steps">
+    <h2>Next steps</h2>
+    <p class="bds-copy-small">Choose a real destination.</p>
+  </section>
+</div></div></main></div></body></html>

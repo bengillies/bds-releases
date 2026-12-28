@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Single-sidebar application — BDS</title><link rel="stylesheet" href="../../assets/bds.css"><script type="module" src="../../assets/bds.js"></script></head><body><a class="bds-skip bds-button" href="#workspace-main">Skip to workspace</a>
+<div class="bds-app-shell" data-bds-shell data-sidebar-controls="basic">
+  <aside class="bds-app-sidebar" aria-label="Project workspace">
+    <div class="bds-sidebar-heading">
+      <a class="bds-brand" href="#workspace-main" aria-label="BDS home"
+        ><span class="bds-nav-icon" aria-hidden="true">b/</span
+        ><span class="bds-nav-label">bds</span></a
+      >
+      <div class="bds-sidebar-tools">
+        <button
+          class="bds-close"
+          type="button"
+          data-bds-shell-close
+          aria-label="Close sidebar"
+        ></button>
+      </div>
+    </div>
+    <nav aria-label="Project workspace">
+      <p class="bds-label bds-nav-heading">Project workspace</p>
+      <ul class="bds-side-nav">
+        <li>
+          <a href="#workspace-main" aria-label="Overview" title="Overview"
+            ><span class="bds-nav-icon" aria-hidden="true">Ov</span
+            ><span class="bds-nav-label">Overview</span></a
+          >
+        </li>
+        <li>
+          <a href="#activity" aria-label="Recent work" title="Recent work"
+            ><span class="bds-nav-icon" aria-hidden="true">Re</span
+            ><span class="bds-nav-label">Recent work</span></a
+          >
+        </li>
+      </ul>
+    </nav>
+  </aside>
+  <div class="bds-app-main">
+    <div class="bds-app-bar" role="region" aria-label="Application controls">
+      <div class="bds-app-bar-start">
+        <button
+          class="bds-icon-button"
+          type="button"
+          data-bds-shell-open
+          aria-label="Show sidebar"
+          title="Show sidebar"
+        ></button
+        ><span class="bds-app-context" title="Project workspace">Project workspace</span>
+      </div>
+    </div>
+    <div class="bds-page">
+      <main id="workspace-main">
+        <div class="bds-stack" data-space="section">
+          <header class="bds-masthead">
+            <div class="bds-stack" data-space="sm">
+              <p class="bds-label">Workspace page</p>
+              <h1>The work, in view.</h1>
+              <p class="bds-copy">
+                Keep orientation, filters and records separate from explanatory copy.
+              </p>
+            </div>
+          </header>
+          <section aria-labelledby="overview-title">
+            <div class="bds-stack">
+              <h2 id="overview-title">Overview</h2>
+              <div class="bds-grid" data-layout="metrics">
+                <div class="bds-panel">
+                  <div class="bds-stack" data-space="sm">
+                    <p class="bds-label">Active projects</p>
+                    <p class="bds-metric-value">4</p>
+                    <p class="bds-meta">Fixture snapshot</p>
+                  </div>
+                </div>
+                <div class="bds-panel">
+                  <div class="bds-stack" data-space="sm">
+                    <p class="bds-label">Ready for review</p>
+                    <p class="bds-metric-value">2</p>
+                    <p class="bds-meta">Fixture snapshot</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="activity">
+            <div class="bds-stack">
+              <h2>Recent work</h2>
+              <ul class="bds-collection">
+                <li class="bds-collection-row">
+                  <div>
+                    <h3>Field guide</h3>
+                    <p class="bds-copy-small">A considered starting point for the next project.</p>
+                  </div>
+                  <span class="bds-tag" data-tone="info">In progress</span>
+                </li>
+                <li class="bds-collection-row">
+                  <div>
+                    <h3>Reading room</h3>
+                    <p class="bds-copy-small">The brief is ready for a second look.</p>
+                  </div>
+                  <span class="bds-tag" data-tone="success">Ready</span>
+                </li>
+              </ul>
+              <p class="bds-copy-small">
+                Fixture records demonstrate composition, not live data. Your application owns
+                filtering and mutations.
+              </p>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</div></body></html>

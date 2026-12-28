@@ -1,0 +1,2 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>muted link — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><p><a class="bds-link" data-variant="muted" href="#destination">Read the field notes</a></p>
+<p id="destination" class="bds-copy">A real destination in this example.</p></div></main></div></body></html>

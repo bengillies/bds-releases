@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Joined input / invalid — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="budget">Budget (GBP per month)</label>
+  <div class="bds-input-group">
+    <span aria-hidden="true">£</span
+    ><input
+      id="budget"
+      type="number"
+      value="1200"
+      aria-invalid="true"
+      aria-describedby="budget-error"
+    /><span aria-hidden="true">/ month</span>
+  </div>
+  <p id="budget-error" class="bds-field-message" data-tone="error">
+    Error: enter an amount within the approved budget.
+  </p>
+</div></div></main></div></body></html>

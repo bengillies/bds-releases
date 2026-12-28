@@ -1,0 +1,20 @@
+@layer app {
+  .ref-example {
+    scroll-margin-block-start: var(--bds-space-6);
+  }
+  .ref-example iframe {
+    display: block;
+    inline-size: 100%;
+    border: 1px solid var(--bds-color-border);
+    background: var(--bds-color-canvas);
+  }
+  .ref-example pre {
+    max-block-size: 34rem;
+    overflow: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .ref-example h2 {
+    font-size: var(--bds-text-xl);
+  }
+}

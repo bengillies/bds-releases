@@ -1,0 +1,25 @@
+{
+  "version": "0.1.0",
+  "guide": "../check/",
+  "manifest": "../check/manifest.json",
+  "schema": "../check/schema.json",
+  "rules": "../check/rules.json",
+  "compatibility": "../check/compatibility.json",
+  "skill": "../check/skills/bds-check/SKILL.md",
+  "archive": "https://github.com/bengillies/bds-releases/releases/download/bds-check-v0.1.0/bds-check-0.1.0.tgz",
+  "index": "https://github.com/bengillies/bds-releases/releases/download/bds-check-v0.1.0/index.json",
+  "indexSHA256": "cb927ab9177dce99f4b2e0548e205da3ed8a50942b2960b23a8a7b826bfb986c",
+  "path": "bds-check-0.1.0.tgz",
+  "sha256": "e5f5aaee3be6e8733e57cd5da23fefd553958aa7ed0a99f24be587447842b21c",
+  "bytes": 10133141,
+  "verification": {
+    "repository": "github.com/bengillies/bds-releases",
+    "tag": "bds-check-v0.1.0",
+    "index": "index.json",
+    "method": "gh release verify-asset"
+  },
+  "contracts": "../contracts.json",
+  "documentation": "README.md",
+  "browser": "BROWSER.md",
+  "releaseNotes": "CHANGELOG.md"
+}

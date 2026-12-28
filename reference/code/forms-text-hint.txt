@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Text / hint — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="state-hint">Project name</label
+  ><input
+    id="state-hint"
+    type="text"
+    aria-describedby="state-hint-hint"
+    value="A thoughtful project"
+  />
+  <p class="bds-field-message" id="state-hint-hint">Use a name your team will recognize.</p>
+</div></div></main></div></body></html>

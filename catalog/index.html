@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The system — BDS</title>
+    <link rel="stylesheet" href="../assets/bds.css" />
+    <link rel="stylesheet" href="../demos/demo.css" />
+    <link rel="stylesheet" href="./catalog.css" />
+  </head>
+  <body>
+    <a class="bds-skip bds-button" href="#main">Skip to content</a>
+    <header class="bds-site-header">
+    <a class="bds-brand" href="../" aria-label="BDS home">bds<span class="bds-accent">/</span></a>
+    <nav aria-label="BDS site"><ul class="bds-nav"><li><a href="../">Home</a></li><li><a href="../catalog/" aria-current="page">System</a></li><li><a href="../guide/">Using BDS</a></li><li><a href="../reference/">Reference</a></li><li><a href="../demos/">Demos</a></li><li><a href="../upgrades/">Upgrades</a></li><li><a href="../check/">Check</a></li><li><a href="../getting-started/">Get BDS</a></li></ul></nav>
+  </header>
+    <div class="bds-page">
+      <div class="bds-stack" data-space="section">
+        <main id="main">
+          <div class="bds-stack catalog-sections" data-space="section">
+            <header class="catalog-heading bds-masthead">
+              <div class="bds-stack" data-space="sm">
+                <p class="bds-label">Foundations, components and composition</p>
+                <h1>The system, in plain sight.</h1>
+                <p class="bds-copy">
+                  Learn the relationships first. These examples use the same CSS, type roles and
+                  spacing as the apps. This page needs no JavaScript.
+                </p>
+              </div>
+            </header>
+            <details class="bds-page-contents">
+              <summary>On this page</summary>
+              <nav aria-label="On this page">
+                <ul class="bds-side-nav">
+                  <li><a href="#usage">Using BDS</a></li>
+                  <li><a href="#workspace-parts">Icon rails and workspace sidebars</a></li>
+                  <li><a href="#type">Typography</a></li>
+                  <li><a href="#layouts">Layouts</a></li>
+                  <li><a href="#components">Components</a></li>
+                  <li><a href="#patterns">Patterns</a></li>
+                  <li><a href="#layers">Layers</a></li>
+                  <li><a href="#tokens">Tokens</a></li>
+                  <li><a href="#extending">Extending</a></li>
+                </ul>
+              </nav>
+            </details>
+            <section id="usage" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Start with the task</p>
+                <h2>How to use BDS.</h2>
+                <p class="bds-copy-small">
+                  Choose the page structure before choosing individual controls. The
+                  <a href="../guide/">Using BDS guide</a>
+                  explains when to use each pattern, what to avoid, and how to combine them.
+                </p>
+              </header>
+              <div class="bds-grid"><article class="bds-card"><div class="bds-card-body"><h3><a class="bds-link" href="../guide/#page-document">Document page</a></h3><p class="bds-copy-small">A handbook, article or reference document with a clear reading order.</p><p class="bds-utility">Native HTML + CSS</p></div></article><article class="bds-card"><div class="bds-card-body"><h3><a class="bds-link" href="../guide/#page-form">Form page</a></h3><p class="bds-copy-small">Settings, a brief or a focused data-entry task.</p><p class="bds-utility">Native HTML + CSS</p></div></article><article class="bds-card"><div class="bds-card-body"><h3><a class="bds-link" href="../guide/#page-workspace">Single-sidebar application</a></h3><p class="bds-copy-small">Several durable destinations, repeated records and operational controls.</p><p class="bds-utility">Enhanced with bds.js</p></div></article><article class="bds-card"><div class="bds-card-body"><h3><a class="bds-link" href="../guide/#page-multi-pane">Multi-pane workspace</a></h3><p class="bds-copy-small">People switch views, drill into records and use contextual tools without losing their place.</p><p class="bds-utility">Enhanced with bds.js</p></div></article></div>
+              <p class="bds-copy-small">
+                <a href="../demos/common/">Single-sidebar dashboard</a>
+                for one scrolling report and its forms.
+                <a href="../demos/common/workspace.html">Multi-pane workspace</a>
+                for rich, interactive web applications with complex workflows.
+              </p>
+              <div class="bds-panel" data-tone="inset">
+                <div class="bds-stack">
+                  <h3>One owner for each space.</h3>
+                  <ol class="catalog-rule-list bds-copy-small">
+                    <li>The page owns outside gutters.</li>
+                    <li>A stack owns vertical rhythm between groups.</li>
+                    <li>A grid or cluster owns the gap between peers.</li>
+                    <li>A panel owns its inside padding.</li>
+                    <li>Prose owns reading rhythm; do not put every paragraph in a box.</li>
+                  </ol>
+                  <div class="bds-cluster">
+                    <a class="bds-button" href="../guide/">Read the composition guide</a>
+                    <a class="bds-link bds-utility" href="../reference/composition.html">
+                      Complete page recipes
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section id="workspace-parts" class="bds-rule">
+              <header class="catalog-section-heading">
+                <h2>Icon rails and workspace sidebars.</h2>
+                <p class="bds-copy-small">
+                  Choose the parts a rich application needs. Each example includes live HTML, source
+                  and a download. For one scrolling page use the
+                  <a href="../reference/app-shell.html#app-shell-footer">
+                    single sidebar with a footer
+                  </a>
+                  instead.
+                </p>
+              </header>
+              <ul class="catalog-rule-list bds-copy-small"><li><a href="../reference/workspace.html#workspace-rail">Icon rail</a> — A few named destinations, always visible.</li><li><a href="../reference/workspace.html#workspace-start-pane">Navigation sidebar</a> — One scrollable list beside the work.</li><li><a href="../reference/workspace.html#workspace-rail-sidebar">Icon rail and navigation sidebar</a> — Projects and Resources change the list; the Review link opens a page directly.</li><li><a href="../reference/workspace.html#workspace-end-pane">Tool sidebar</a> — Open a draft or inspector on demand.</li><li><a href="../reference/workspace.html#workspace-rail-tool">Icon rail and tool sidebar</a> — Keep area shortcuts but omit the list.</li><li><a href="../reference/workspace.html#workspace-sidebars">Both sidebars</a> — Browse files and take notes without an area rail.</li><li><a href="../reference/composition.html#composition-multi-pane">Icon rail and both sidebars</a> — Combine area links, a file list and an optional tool.</li></ul>
+              <p class="bds-copy-small">
+                Try
+                <a href="../reference/previews/workspace-rail-sidebar.html">
+                  the rail and sidebar at full width
+                </a>
+                . Below 60rem, use Toggle files to open them together. A category button leaves the
+                drawer open. Follow a link in the list or use the tick for
+                <a href="../reference/workspace.html#workspace-review">
+                  a direct page with no sidebar
+                </a>
+                . See
+                <a href="../guide/#pane-layout">how to assemble a workspace</a>
+                for placement, scrolling and controls.
+              </p>
+            </section>
+            <section id="type" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Typography</p>
+                <h2>Big ideas need room.</h2>
+                <p class="bds-copy-small">
+                  Different sizes have different jobs. Keep the reading voice generous; do not
+                  shrink every sentence to control size simply because it sits inside an
+                  application. See the
+                  <a href="../reference/type.html#type-display">display title</a>
+                  for a short opening statement.
+                </p>
+              </header>
+              <div class="bds-prose">
+                <p>
+                  Good interfaces give people room to think. They tell you where you are, what
+                  matters, and what you can do next.
+                </p>
+                <blockquote>
+                  <p>Whitespace is part of the structure, not space waiting to be filled.</p>
+                </blockquote>
+              </div>
+              <div class="bds-grid" data-layout="pairs">
+                <section class="bds-panel catalog-annotated">
+                  <h3>Reading</h3>
+                  <p class="bds-label">Georgia / 1.5rem / 24px nominal</p>
+                  <p class="bds-copy">Enough room for a complete thought.</p>
+                  <p class="bds-copy-small bds-muted">
+                    Use body text or
+                    <code>.bds-prose</code>
+                    for sustained reading, articles and introductions.
+                  </p>
+                </section>
+                <section class="bds-panel catalog-annotated">
+                  <h3>Supporting explanation</h3>
+                  <p class="bds-label">Georgia / 1.25rem / 20px nominal</p>
+                  <p class="bds-copy-small">A little context helps the next decision.</p>
+                  <p class="bds-copy-small bds-muted">
+                    Use
+                    <code>.bds-copy-small</code>
+                    for card descriptions and shorter explanations, not all reading.
+                  </p>
+                </section>
+                <section class="bds-panel catalog-annotated">
+                  <h3>Supporting actions</h3>
+                  <p class="bds-label">Georgia / 1.125rem / 18px nominal</p>
+                  <nav class="bds-cluster bds-utility" aria-label="Typography resources">
+                    <a class="bds-link" href="../reference/type.html#type-utility">
+                      Utility reference
+                    </a>
+                    <a class="bds-link" href="../guide/#type-and-measure">Usage guidance</a>
+                  </nav>
+                  <p class="bds-copy-small bds-muted">
+                    Use
+                    <code>.bds-utility</code>
+                    for supporting actions and short instructions. Downloads and permalinks are not
+                    reading paragraphs or tiny metadata.
+                  </p>
+                </section>
+                <section class="bds-panel catalog-annotated">
+                  <h3>Source code</h3>
+                  <p class="bds-label">Mono / 1.125rem / 18px nominal</p>
+                  <pre
+                    role="group"
+                    tabindex="0"
+                    aria-label="Type role source"
+                  ><code>&lt;p class="bds-utility"&gt;A supporting instruction.&lt;/p&gt;</code></pre>
+                  <p class="bds-copy-small bds-muted">
+                    Source uses the shared code role;
+                    <code>pre &gt; code</code>
+                    inherits it once. Inline code follows the surrounding sentence instead of a
+                    fixed tiny size.
+                  </p>
+                </section>
+                <section class="bds-panel catalog-annotated">
+                  <h3>Operational UI</h3>
+                  <p class="bds-label">Sans-serif / 1rem / 16px nominal</p>
+                  <p class="bds-ui">4 projects selected. Ready for review.</p>
+                  <p class="bds-copy-small bds-muted">
+                    Use
+                    <code>.bds-ui</code>
+                    for concise operational facts. Navigation and controls share this role; do not
+                    apply it to every explanation or supporting link.
+                  </p>
+                </section>
+                <section class="bds-panel catalog-annotated">
+                  <h3>Metadata</h3>
+                  <p class="bds-label">Mono / 0.875rem / 14px nominal</p>
+                  <p class="bds-meta">Updated today / Fixture snapshot</p>
+                  <p class="bds-copy-small bds-muted">
+                    Use
+                    <code>.bds-meta</code>
+                    for secondary facts, not navigation, instructions or field hints.
+                  </p>
+                </section>
+              </div>
+              <p class="bds-copy-small">
+                <a href="../guide/#type-and-measure">Choose type and reading measure</a>
+                , or inspect
+                <a href="../reference/type.html">every typography example</a>
+                .
+              </p>
+            </section>
+            <section id="layouts" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Layout primitives</p>
+                <h2>Compose. Give things space.</h2>
+                <p class="bds-copy-small">
+                  Start with these three relationships. The cards align their explanations and code;
+                  each recipe uses the same shared spacing and panel geometry.
+                </p>
+              </header>
+              <div class="bds-grid catalog-recipe-grid"><article class="catalog-recipe"><header><h3>Stack</h3><p class="bds-copy-small">Use for a vertical sequence: page sections, a card body, or a form.</p></header><p class="catalog-recipe-use bds-copy-small"><strong>Avoid:</strong> Do not add margins to each child to recreate the same rhythm.</p><pre role="group" tabindex="0" aria-label="Stack source"><code>&lt;div class=&quot;bds-stack&quot;&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;One clear thought.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;The next useful thing.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></article><article class="catalog-recipe"><header><h3>Intrinsic grid</h3><p class="bds-copy-small">Use for peer items that share importance, such as cards or records.</p></header><p class="catalog-recipe-use bds-copy-small"><strong>Avoid:</strong> Do not use a grid to force unrelated reading and navigation into equal columns.</p><pre role="group" tabindex="0" aria-label="Intrinsic grid source"><code>&lt;div class=&quot;bds-grid&quot; data-layout=&quot;cards&quot;&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;One clear thought.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;The next useful thing.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></article><article class="catalog-recipe"><header><h3>Main and aside</h3><p class="bds-copy-small">Use for primary content with a genuinely supporting secondary region.</p></header><p class="catalog-recipe-use bds-copy-small"><strong>Avoid:</strong> Do not use the narrower aside for a second equally important reading task.</p><pre role="group" tabindex="0" aria-label="Main and aside source"><code>&lt;div class=&quot;bds-columns&quot;&gt;
+  &lt;section&gt;
+    &lt;div class=&quot;bds-stack&quot;&gt;
+      &lt;h3&gt;The main task&lt;/h3&gt;
+      &lt;p class=&quot;bds-copy-small&quot;&gt;Give the primary content room.&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+  &lt;aside&gt;
+    &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;Supporting context belongs here.&lt;/p&gt;&lt;/div&gt;
+  &lt;/aside&gt;
+&lt;/div&gt;</code></pre></article></div>
+              <p class="bds-copy-small">
+                Start a new section with a
+                <a href="../reference/layouts.html#layouts-rule">single rule</a>
+                or whitespace, not two facing borders. In narrow panes,
+                <a href="../reference/data.html#data-summary-actions">summary rows with actions</a>
+                keep controls beneath their record.
+              </p>
+              <header class="catalog-section-heading">
+                <h3>Try a smaller container.</h3>
+                <p class="bds-copy-small">
+                  The exact same grid and panels appear below at available width and within a
+                  narrower parent. Only the available space changes: not the text size, inset or
+                  component style. The first example can also be resized with a pointer.
+                </p>
+              </header>
+              <figure class="catalog-example"><figcaption>Available width / resize this example</figcaption><div class="catalog-example-body"><div class="catalog-resizer" data-container="available"><div data-example-preview="available"><div class="bds-grid">
+  <div class="bds-panel"><p class="bds-copy-small">One clear thought.</p></div>
+  <div class="bds-panel"><p class="bds-copy-small">A little breathing room.</p></div>
+  <div class="bds-panel"><p class="bds-copy-small">The next useful thing.</p></div>
+</div></div></div></div><pre role="group" tabindex="0" aria-label="Available width / resize this example source"><code>&lt;div class=&quot;bds-grid&quot;&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;One clear thought.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;A little breathing room.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;The next useful thing.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></figure><figure class="catalog-example"><figcaption>Constrained parent / 30rem maximum</figcaption><div class="catalog-example-body"><div class="catalog-fixed-container" data-container="constrained"><div data-example-preview="constrained"><div class="bds-grid">
+  <div class="bds-panel"><p class="bds-copy-small">One clear thought.</p></div>
+  <div class="bds-panel"><p class="bds-copy-small">A little breathing room.</p></div>
+  <div class="bds-panel"><p class="bds-copy-small">The next useful thing.</p></div>
+</div></div></div></div><pre role="group" tabindex="0" aria-label="Constrained parent / 30rem maximum source"><code>&lt;div class=&quot;bds-grid&quot;&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;One clear thought.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;A little breathing room.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;bds-panel&quot;&gt;&lt;p class=&quot;bds-copy-small&quot;&gt;The next useful thing.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></figure>
+              <p class="bds-copy-small">
+                The labelled outer frame belongs to this documentation. Copy the inner recipe, not
+                its demonstration frame.
+                <a href="../guide/#grids">Choose a grid and understand its thresholds.</a>
+                <a href="../guide/#space-ownership">
+                  See how space ownership prevents double padding.
+                </a>
+              </p>
+            </section>
+            <section id="components" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Everyday components</p>
+                <h2>Choose by meaning.</h2>
+                <p class="bds-copy-small">
+                  Buttons do things; links go somewhere. Forms need visible labels and useful hints.
+                  Disclosures are for optional supporting content.
+                </p>
+              </header>
+              <div class="bds-grid" data-layout="pairs">
+                <section class="bds-panel">
+                  <div class="bds-stack">
+                    <h3>Actions</h3>
+                    <p class="bds-copy-small">
+                      One primary action, a quieter alternative, and a success variant for a
+                      confirmation action.
+                    </p>
+                    <div class="bds-cluster">
+                      <button
+                        type="button"
+                        class="bds-button"
+                        commandfor="example-dialog"
+                        command="show-modal"
+                      >
+                        Open dialog
+                      </button>
+                      <button
+                        type="button"
+                        class="bds-button"
+                        data-variant="secondary"
+                        popovertarget="example-popover"
+                      >
+                        Open popover
+                      </button>
+                      <button
+                        type="button"
+                        class="bds-button"
+                        data-variant="success"
+                        commandfor="example-dialog"
+                        command="show-modal"
+                      >
+                        Confirm decision
+                      </button>
+                      <button type="button" class="bds-button" disabled>Unavailable</button>
+                    </div>
+                    <a class="bds-link bds-utility" href="../reference/actions.html">
+                      All action variants and states
+                    </a>
+                  </div>
+                </section>
+                <section class="bds-panel">
+                  <div class="bds-stack">
+                    <h3>Forms</h3>
+                    <p class="bds-copy-small">
+                      Keep labels, controls and hints together. Descriptions use readable serif
+                      text, not metadata styling.
+                    </p>
+                    <div class="bds-field">
+                      <label for="sample-input">Project name</label>
+                      <input
+                        id="sample-input"
+                        value="A thoughtful project"
+                        aria-describedby="sample-hint"
+                      />
+                      <p id="sample-hint" class="bds-field-message">
+                        Use a name the team recognises.
+                      </p>
+                    </div>
+                    <div class="bds-field">
+                      <label for="sample-select">Working approach</label>
+                      <select id="sample-select">
+                        <option>Make room for good ideas</option>
+                        <option>Start with the task</option>
+                      </select>
+                    </div>
+                    <label class="bds-choice">
+                      <input type="checkbox" />
+                      <span>Include time to think</span>
+                    </label>
+                    <a class="bds-link bds-utility" href="../reference/forms.html">
+                      All form controls and states
+                    </a>
+                  </div>
+                </section>
+                <section class="bds-panel">
+                  <div class="bds-stack">
+                    <h3>Accordion</h3>
+                    <p class="bds-copy-small">
+                      Use a named group for related, optional answers. Shared edges replace gaps
+                      between disclosure sections.
+                    </p>
+                    <div class="bds-accordion">
+                      <details class="bds-disclosure" name="catalogue-accordion">
+                        <summary>What is the starting point?</summary>
+                        <div class="bds-disclosure-body">
+                          <p class="bds-copy-small">
+                            Semantic HTML, shared classes, and a layout that gives the content room.
+                          </p>
+                        </div>
+                      </details>
+                      <details class="bds-disclosure" name="catalogue-accordion">
+                        <summary>How much JavaScript does BDS require?</summary>
+                        <div class="bds-disclosure-body">
+                          <p class="bds-copy-small">
+                            The visual core and native controls need none. Optional application
+                            navigation, workspace panes, tabs and selection groups use a small
+                            module.
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                    <a class="bds-link bds-utility" href="../reference/disclosures.html">
+                      Disclosure and accordion recipes
+                    </a>
+                  </div>
+                </section>
+                <section class="bds-panel" data-tone="inverse">
+                  <div class="bds-stack">
+                    <h3>A different surface, not a different system.</h3>
+                    <p class="bds-copy-small">
+                      Inverse panels keep the same padding, typography roles and action geometry.
+                      Use contrast deliberately, not as another layer of decoration.
+                    </p>
+                    <div>
+                      <a class="bds-button" data-variant="accent" href="../demos/elsewhere/">
+                        Explore Elsewhere
+                      </a>
+                    </div>
+                    <a class="bds-link bds-utility" href="../guide/#choose-a-surface">
+                      Choose a surface
+                    </a>
+                  </div>
+                </section>
+              </div>
+            </section>
+            <section id="patterns" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Native-first application patterns</p>
+                <h2>Boundaries should say something.</h2>
+                <p class="bds-copy-small">
+                  A banner explains an outcome; a card groups a record; a tag gives a short state.
+                  Do not put an extra panel around a component that already owns its boundary.
+                </p>
+              </header>
+              <div class="bds-grid" data-layout="pairs">
+                <section class="bds-banner" data-tone="success" aria-labelledby="pattern-saved">
+                  <h3 id="pattern-saved">Changes saved.</h3>
+                  <p class="bds-copy-small">
+                    A static outcome example. The application owns the real save and announcement.
+                  </p>
+                  <a href="../reference/feedback.html">Feedback patterns</a>
+                </section>
+                <article class="bds-card">
+                  <div class="bds-card-body">
+                    <h3>Bounded, not crowded.</h3>
+                    <p class="bds-copy-small">
+                      A card contains one useful record, with enough room to understand it.
+                    </p>
+                    <div class="bds-cluster">
+                      <span class="bds-tag" data-tone="info">In progress</span>
+                    </div>
+                  </div>
+                  <footer class="bds-card-footer">
+                    <a class="bds-link bds-utility" href="../reference/collections.html">
+                      Cards and collections
+                    </a>
+                  </footer>
+                </article>
+              </div>
+              <p class="bds-copy-small">
+                Find the complete states in the
+                <a href="../reference/">reference</a>
+                . Use the
+                <a href="../guide/">composition guide</a>
+                to decide how they fit together.
+              </p>
+              <div class="bds-panel" data-tone="inset">
+                <div class="bds-stack">
+                  <h3>Help at the edge of the workspace.</h3>
+                  <p class="bds-copy-small">
+                    Compose a floating action, generic drawer, title/close row and existing layouts.
+                    The surface opens natively and animates from its edge; an app owns whatever
+                    feature it puts inside. An AI sidebar is one possible composition, not a BDS
+                    component or service.
+                  </p>
+                  <div class="bds-cluster">
+                    <a class="bds-button" href="../reference/previews/floating-drawer-end.html">
+                      Try a generic drawer
+                    </a>
+                    <a class="bds-link bds-utility" href="../reference/floating.html">
+                      Floating tools: variants and source
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section id="layers" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Stacking and elevation</p>
+                <h2>Layers with names.</h2>
+                <p class="bds-copy-small">
+                  Layer names express order, not shadows or padding. A local layer group keeps an
+                  overlap independent from unrelated page chrome.
+                </p>
+              </header>
+              <div class="bds-grid" data-layout="pairs">
+                <div class="bds-layer-group demo-lab-sample" id="layer-lab">
+                  <div class="demo-layer-swatch" data-layer="notice">Notice / 80</div>
+                  <div class="demo-layer-swatch" data-layer="navigation">Navigation / 40</div>
+                  <div class="demo-layer-swatch" data-layer="content">Content / 10</div>
+                </div>
+                <div class="bds-panel">
+                  <div class="bds-stack">
+                    <h3>An explicit local group.</h3>
+                    <p class="bds-copy-small">
+                      The highest named layer wins inside this isolated group, regardless of source
+                      order. Native modal dialogs and popovers use the browser’s top layer.
+                    </p>
+                    <pre tabindex="0"><code>&lt;div class="bds-layer-group"&gt;
+  &lt;div data-layer="notice"&gt;Notice&lt;/div&gt;
+  &lt;div data-layer="content"&gt;Content&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    <div>
+                      <button
+                        type="button"
+                        class="bds-button"
+                        commandfor="example-dialog"
+                        command="show-modal"
+                      >
+                        Test native top layer
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bds-table-region" role="region" aria-label="Layer roles" tabindex="0">
+                <table class="bds-table">
+                  <caption>Named stacking roles</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Layer</th>
+                      <th scope="col">Value</th>
+                      <th scope="col">Use</th>
+                    </tr>
+                  </thead>
+                  <tbody><tr><td><code>inset</code></td><td>0</td><td>Inset diagrams and backgrounds</td></tr><tr><td><code>content</code></td><td>10</td><td>Ordinary content</td></tr><tr><td><code>raised</code></td><td>20</td><td>Raised cards and local selections</td></tr><tr><td><code>sticky</code></td><td>30</td><td>Sticky table headers and local tools</td></tr><tr><td><code>navigation</code></td><td>40</td><td>Application navigation</td></tr><tr><td><code>scrim</code></td><td>50</td><td>Non-modal dimming surfaces</td></tr><tr><td><code>drawer</code></td><td>60</td><td>Non-modal drawers and inspectors</td></tr><tr><td><code>overlay</code></td><td>70</td><td>Custom non-modal floating surfaces</td></tr><tr><td><code>notice</code></td><td>80</td><td>Status notices</td></tr><tr><td><code>tooltip</code></td><td>90</td><td>Non-native hints within their group</td></tr><tr><td><code>critical</code></td><td>100</td><td>Skip links and essential document-level controls</td></tr></tbody>
+                </table>
+              </div>
+              <p class="bds-copy-small">
+                Surfaces are shadow-free. Historical elevation aliases resolve to
+                <code>none</code>
+                , not different shadows.
+                <a href="../guide/#layers-and-behaviour">
+                  Choose positioning, stacking and behaviour separately.
+                </a>
+              </p>
+            </section>
+            <section id="tokens" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Decisions with names</p>
+                <h2>
+                  268
+                  shared decisions.
+                </h2>
+                <p class="bds-copy-small">
+                  Tokens are canonical in CSS. Prefer semantic roles; reference values are building
+                  blocks, not a second theme to maintain.
+                </p>
+              </header>
+              <div class="bds-cluster">
+                <a class="bds-button" data-variant="secondary" href="../tokens.json" download>
+                  Download token inventory
+                </a>
+                <a class="bds-link bds-utility" href="../src/tokens.css">Canonical CSS tokens</a>
+              </div>
+              <div class="bds-stack" data-space="sm"><details class="bds-disclosure"><summary>Reference colours / 27 tokens</summary><div class="bds-disclosure-body bds-table-region" role="region" aria-label="Reference colours" tabindex="0"><table class="bds-table"><thead><tr><th scope="col">Token</th><th scope="col">CSS value</th></tr></thead><tbody><tr><td class="demo-token-name">--bds-ref-paper</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-paper)"></span> #faf9f5</td></tr><tr><td class="demo-token-name">--bds-ref-ink</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-ink)"></span> #333322</td></tr><tr><td class="demo-token-name">--bds-ref-white</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-white)"></span> #ffffff</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-50</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-50)"></span> #f4f3ed</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-100</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-100)"></span> #eeede5</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-200</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-200)"></span> #dfded3</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-300</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-300)"></span> #c5c4b6</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-400</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-400)"></span> #a6a594</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-500</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-500)"></span> #848474</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-600</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-600)"></span> #646453</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-700</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-700)"></span> #4c4c3c</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-800</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-800)"></span> #333322</td></tr><tr><td class="demo-token-name">--bds-ref-neutral-900</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-neutral-900)"></span> #222218</td></tr><tr><td class="demo-token-name">--bds-ref-blue-50</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-blue-50)"></span> #eff1ff</td></tr><tr><td class="demo-token-name">--bds-ref-blue-100</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-blue-100)"></span> #dce2ff</td></tr><tr><td class="demo-token-name">--bds-ref-blue-300</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-blue-300)"></span> #9caeff</td></tr><tr><td class="demo-token-name">--bds-ref-blue-500</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-blue-500)"></span> #3050ff</td></tr><tr><td class="demo-token-name">--bds-ref-blue-700</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-blue-700)"></span> #203acb</td></tr><tr><td class="demo-token-name">--bds-ref-blue-900</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-blue-900)"></span> #172878</td></tr><tr><td class="demo-token-name">--bds-ref-green-50</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-green-50)"></span> #eaf0e8</td></tr><tr><td class="demo-token-name">--bds-ref-green-700</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-green-700)"></span> #355c39</td></tr><tr><td class="demo-token-name">--bds-ref-amber-50</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-amber-50)"></span> #f7eed8</td></tr><tr><td class="demo-token-name">--bds-ref-amber-700</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-amber-700)"></span> #79500d</td></tr><tr><td class="demo-token-name">--bds-ref-red-50</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-red-50)"></span> #f6e9e3</td></tr><tr><td class="demo-token-name">--bds-ref-red-700</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-red-700)"></span> #9a3426</td></tr><tr><td class="demo-token-name">--bds-ref-purple-50</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-purple-50)"></span> #f0ebf6</td></tr><tr><td class="demo-token-name">--bds-ref-purple-700</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-ref-purple-700)"></span> #69458b</td></tr></tbody></table></div></details><details class="bds-disclosure"><summary>Semantic colours / 46 tokens</summary><div class="bds-disclosure-body bds-table-region" role="region" aria-label="Semantic colours" tabindex="0"><table class="bds-table"><thead><tr><th scope="col">Token</th><th scope="col">CSS value</th></tr></thead><tbody><tr><td class="demo-token-name">--bds-color-canvas</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-canvas)"></span> var(--bds-ref-paper)</td></tr><tr><td class="demo-token-name">--bds-color-surface</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-surface)"></span> var(--bds-ref-paper)</td></tr><tr><td class="demo-token-name">--bds-color-surface-subtle</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-surface-subtle)"></span> var(--bds-ref-neutral-50)</td></tr><tr><td class="demo-token-name">--bds-color-surface-inset</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-surface-inset)"></span> var(--bds-ref-neutral-100)</td></tr><tr><td class="demo-token-name">--bds-color-surface-raised</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-surface-raised)"></span> var(--bds-ref-white)</td></tr><tr><td class="demo-token-name">--bds-color-surface-inverse</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-surface-inverse)"></span> var(--bds-ref-ink)</td></tr><tr><td class="demo-token-name">--bds-color-surface-selected</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-surface-selected)"></span> var(--bds-ref-blue-50)</td></tr><tr><td class="demo-token-name">--bds-color-text</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-text)"></span> var(--bds-ref-ink)</td></tr><tr><td class="demo-token-name">--bds-color-text-muted</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-text-muted)"></span> var(--bds-ref-neutral-600)</td></tr><tr><td class="demo-token-name">--bds-color-text-inverse</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-text-inverse)"></span> var(--bds-ref-paper)</td></tr><tr><td class="demo-token-name">--bds-color-text-placeholder</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-text-placeholder)"></span> var(--bds-ref-neutral-600)</td></tr><tr><td class="demo-token-name">--bds-color-border</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-border)"></span> var(--bds-ref-neutral-300)</td></tr><tr><td class="demo-token-name">--bds-color-border-subtle</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-border-subtle)"></span> var(--bds-ref-neutral-200)</td></tr><tr><td class="demo-token-name">--bds-color-border-strong</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-border-strong)"></span> var(--bds-ref-ink)</td></tr><tr><td class="demo-token-name">--bds-color-link</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-link)"></span> var(--bds-ref-blue-500)</td></tr><tr><td class="demo-token-name">--bds-color-link-hover</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-link-hover)"></span> var(--bds-ref-blue-700)</td></tr><tr><td class="demo-token-name">--bds-color-link-visited</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-link-visited)"></span> var(--bds-ref-purple-700)</td></tr><tr><td class="demo-token-name">--bds-color-accent</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-accent)"></span> var(--bds-ref-blue-500)</td></tr><tr><td class="demo-token-name">--bds-color-on-accent</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-on-accent)"></span> var(--bds-ref-white)</td></tr><tr><td class="demo-token-name">--bds-color-action</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-action)"></span> var(--bds-ref-ink)</td></tr><tr><td class="demo-token-name">--bds-color-action-hover</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-action-hover)"></span> var(--bds-ref-neutral-900)</td></tr><tr><td class="demo-token-name">--bds-color-accent-hover</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-accent-hover)"></span> var(--bds-ref-blue-700)</td></tr><tr><td class="demo-token-name">--bds-color-on-action</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-on-action)"></span> var(--bds-ref-paper)</td></tr><tr><td class="demo-token-name">--bds-color-disabled</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-disabled)"></span> var(--bds-ref-neutral-100)</td></tr><tr><td class="demo-token-name">--bds-color-on-disabled</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-on-disabled)"></span> var(--bds-ref-neutral-600)</td></tr><tr><td class="demo-token-name">--bds-color-focus</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-focus)"></span> var(--bds-ref-blue-500)</td></tr><tr><td class="demo-token-name">--bds-color-selection</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-selection)"></span> var(--bds-ref-blue-100)</td></tr><tr><td class="demo-token-name">--bds-color-success</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-success)"></span> var(--bds-ref-green-700)</td></tr><tr><td class="demo-token-name">--bds-color-on-success</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-on-success)"></span> var(--bds-ref-white)</td></tr><tr><td class="demo-token-name">--bds-color-success-hover</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-success-hover)"></span> color-mix(in srgb, var(--bds-color-success), var(--bds-ref-ink) 20%)</td></tr><tr><td class="demo-token-name">--bds-color-success-surface</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-success-surface)"></span> var(--bds-ref-green-50)</td></tr><tr><td class="demo-token-name">--bds-color-warning</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-warning)"></span> var(--bds-ref-amber-700)</td></tr><tr><td class="demo-token-name">--bds-color-on-warning</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-on-warning)"></span> var(--bds-ref-white)</td></tr><tr><td class="demo-token-name">--bds-color-warning-hover</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-warning-hover)"></span> color-mix(in srgb, var(--bds-color-warning), var(--bds-ref-ink) 20%)</td></tr><tr><td class="demo-token-name">--bds-color-warning-surface</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-warning-surface)"></span> var(--bds-ref-amber-50)</td></tr><tr><td class="demo-token-name">--bds-color-danger</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-danger)"></span> var(--bds-ref-red-700)</td></tr><tr><td class="demo-token-name">--bds-color-danger-hover</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-danger-hover)"></span> color-mix(in srgb, var(--bds-color-danger), var(--bds-ref-ink) 20%)</td></tr><tr><td class="demo-token-name">--bds-color-on-danger</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-on-danger)"></span> var(--bds-ref-white)</td></tr><tr><td class="demo-token-name">--bds-color-danger-surface</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-danger-surface)"></span> var(--bds-ref-red-50)</td></tr><tr><td class="demo-token-name">--bds-color-info</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-info)"></span> var(--bds-ref-blue-700)</td></tr><tr><td class="demo-token-name">--bds-color-info-surface</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-info-surface)"></span> var(--bds-ref-blue-50)</td></tr><tr><td class="demo-token-name">--bds-color-backdrop</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-backdrop)"></span> rgb(34 34 24 / 42%)</td></tr><tr><td class="demo-token-name">--bds-color-chart-1</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-chart-1)"></span> var(--bds-ref-blue-500)</td></tr><tr><td class="demo-token-name">--bds-color-chart-2</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-chart-2)"></span> var(--bds-ref-ink)</td></tr><tr><td class="demo-token-name">--bds-color-chart-3</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-chart-3)"></span> var(--bds-ref-neutral-400)</td></tr><tr><td class="demo-token-name">--bds-color-chart-4</td><td class="demo-token-value"><span class="demo-swatch" style="--swatch:var(--bds-color-chart-4)"></span> var(--bds-ref-amber-700)</td></tr></tbody></table></div></details><details class="bds-disclosure"><summary>Typography / 45 tokens</summary><div class="bds-disclosure-body bds-table-region" role="region" aria-label="Typography" tabindex="0"><table class="bds-table"><thead><tr><th scope="col">Token</th><th scope="col">CSS value</th></tr></thead><tbody><tr><td class="demo-token-name">--bds-font-prose</td><td class="demo-token-value">Georgia, &#39;Times New Roman&#39;, serif</td></tr><tr><td class="demo-token-name">--bds-font-ui</td><td class="demo-token-value">&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif</td></tr><tr><td class="demo-token-name">--bds-font-mono</td><td class="demo-token-value">&#39;Courier New&#39;, Courier, monospace</td></tr><tr><td class="demo-token-name">--bds-text-2xs</td><td class="demo-token-value">0.75rem</td></tr><tr><td class="demo-token-name">--bds-text-xs</td><td class="demo-token-value">0.875rem</td></tr><tr><td class="demo-token-name">--bds-text-sm</td><td class="demo-token-value">1rem</td></tr><tr><td class="demo-token-name">--bds-text-md</td><td class="demo-token-value">1.125rem</td></tr><tr><td class="demo-token-name">--bds-text-lg</td><td class="demo-token-value">1.25rem</td></tr><tr><td class="demo-token-name">--bds-text-xl</td><td class="demo-token-value">1.5rem</td></tr><tr><td class="demo-token-name">--bds-text-2xl</td><td class="demo-token-value">1.75rem</td></tr><tr><td class="demo-token-name">--bds-text-3xl</td><td class="demo-token-value">2rem</td></tr><tr><td class="demo-token-name">--bds-text-4xl</td><td class="demo-token-value">2.5rem</td></tr><tr><td class="demo-token-name">--bds-text-5xl</td><td class="demo-token-value">3rem</td></tr><tr><td class="demo-token-name">--bds-text-6xl</td><td class="demo-token-value">3.5rem</td></tr><tr><td class="demo-token-name">--bds-text-7xl</td><td class="demo-token-value">4.5rem</td></tr><tr><td class="demo-token-name">--bds-text-8xl</td><td class="demo-token-value">6rem</td></tr><tr><td class="demo-token-name">--bds-text-9xl</td><td class="demo-token-value">8rem</td></tr><tr><td class="demo-token-name">--bds-font-weight-regular</td><td class="demo-token-value">400</td></tr><tr><td class="demo-token-name">--bds-font-weight-medium</td><td class="demo-token-value">500</td></tr><tr><td class="demo-token-name">--bds-font-weight-semibold</td><td class="demo-token-value">600</td></tr><tr><td class="demo-token-name">--bds-font-weight-bold</td><td class="demo-token-value">700</td></tr><tr><td class="demo-token-name">--bds-leading-solid</td><td class="demo-token-value">1</td></tr><tr><td class="demo-token-name">--bds-leading-tight</td><td class="demo-token-value">1.12</td></tr><tr><td class="demo-token-name">--bds-leading-heading</td><td class="demo-token-value">1.2</td></tr><tr><td class="demo-token-name">--bds-leading-ui</td><td class="demo-token-value">1.45</td></tr><tr><td class="demo-token-name">--bds-leading-prose</td><td class="demo-token-value">1.5</td></tr><tr><td class="demo-token-name">--bds-leading-relaxed</td><td class="demo-token-value">1.7</td></tr><tr><td class="demo-token-name">--bds-tracking-tight</td><td class="demo-token-value">-0.045em</td></tr><tr><td class="demo-token-name">--bds-tracking-normal</td><td class="demo-token-value">0</td></tr><tr><td class="demo-token-name">--bds-tracking-label</td><td class="demo-token-value">0.08em</td></tr><tr><td class="demo-token-name">--bds-type-body</td><td class="demo-token-value">var(--bds-text-xl)</td></tr><tr><td class="demo-token-name">--bds-type-ui</td><td class="demo-token-value">var(--bds-text-sm)</td></tr><tr><td class="demo-token-name">--bds-type-utility</td><td class="demo-token-value">var(--bds-text-md)</td></tr><tr><td class="demo-token-name">--bds-type-code</td><td class="demo-token-value">var(--bds-text-md)</td></tr><tr><td class="demo-token-name">--bds-type-label</td><td class="demo-token-value">var(--bds-text-xs)</td></tr><tr><td class="demo-token-name">--bds-type-meta</td><td class="demo-token-value">var(--bds-text-xs)</td></tr><tr><td class="demo-token-name">--bds-type-lead</td><td class="demo-token-value">clamp(1.5rem, 1.3rem + 0.5vi, 1.875rem)</td></tr><tr><td class="demo-token-name">--bds-type-title</td><td class="demo-token-value">clamp(2.5rem, 1.75rem + 3vi, 4.5rem)</td></tr><tr><td class="demo-token-name">--bds-type-display</td><td class="demo-token-value">clamp(3rem, 1.5rem + 6vi, 7rem)</td></tr><tr><td class="demo-token-name">--bds-type-section</td><td class="demo-token-value">clamp(1.75rem, 1.5rem + 1vi, 2.5rem)</td></tr><tr><td class="demo-token-name">--bds-type-metric</td><td class="demo-token-value">clamp(2.5rem, 2rem + 2vi, 4rem)</td></tr><tr><td class="demo-token-name">--bds-font-copy</td><td class="demo-token-value">var(--bds-font-prose)</td></tr><tr><td class="demo-token-name">--bds-font-control</td><td class="demo-token-value">var(--bds-font-ui)</td></tr><tr><td class="demo-token-name">--bds-font-navigation</td><td class="demo-token-value">var(--bds-font-ui)</td></tr><tr><td class="demo-token-name">--bds-type-copy-small</td><td class="demo-token-value">var(--bds-text-lg)</td></tr></tbody></table></div></details><details class="bds-disclosure"><summary>Spacing / 25 tokens</summary><div class="bds-disclosure-body bds-table-region" role="region" aria-label="Spacing" tabindex="0"><table class="bds-table"><thead><tr><th scope="col">Token</th><th scope="col">CSS value</th></tr></thead><tbody><tr><td class="demo-token-name">--bds-space-0</td><td class="demo-token-value">0</td></tr><tr><td class="demo-token-name">--bds-space-0-5</td><td class="demo-token-value">0.125rem</td></tr><tr><td class="demo-token-name">--bds-space-1</td><td class="demo-token-value">0.25rem</td></tr><tr><td class="demo-token-name">--bds-space-1-5</td><td class="demo-token-value">0.375rem</td></tr><tr><td class="demo-token-name">--bds-space-2</td><td class="demo-token-value">0.5rem</td></tr><tr><td class="demo-token-name">--bds-space-2-5</td><td class="demo-token-value">0.625rem</td></tr><tr><td class="demo-token-name">--bds-space-3</td><td class="demo-token-value">0.75rem</td></tr><tr><td class="demo-token-name">--bds-space-4</td><td class="demo-token-value">1rem</td></tr><tr><td class="demo-token-name">--bds-space-5</td><td class="demo-token-value">1.25rem</td></tr><tr><td class="demo-token-name">--bds-space-6</td><td class="demo-token-value">1.5rem</td></tr><tr><td class="demo-token-name">--bds-space-7</td><td class="demo-token-value">1.75rem</td></tr><tr><td class="demo-token-name">--bds-space-8</td><td class="demo-token-value">2rem</td></tr><tr><td class="demo-token-name">--bds-space-9</td><td class="demo-token-value">2.25rem</td></tr><tr><td class="demo-token-name">--bds-space-10</td><td class="demo-token-value">2.5rem</td></tr><tr><td class="demo-token-name">--bds-space-12</td><td class="demo-token-value">3rem</td></tr><tr><td class="demo-token-name">--bds-space-14</td><td class="demo-token-value">3.5rem</td></tr><tr><td class="demo-token-name">--bds-space-16</td><td class="demo-token-value">4rem</td></tr><tr><td class="demo-token-name">--bds-space-20</td><td class="demo-token-value">5rem</td></tr><tr><td class="demo-token-name">--bds-space-24</td><td class="demo-token-value">6rem</td></tr><tr><td class="demo-token-name">--bds-space-28</td><td class="demo-token-value">7rem</td></tr><tr><td class="demo-token-name">--bds-space-32</td><td class="demo-token-value">8rem</td></tr><tr><td class="demo-token-name">--bds-space-40</td><td class="demo-token-value">10rem</td></tr><tr><td class="demo-token-name">--bds-space-48</td><td class="demo-token-value">12rem</td></tr><tr><td class="demo-token-name">--bds-space-56</td><td class="demo-token-value">14rem</td></tr><tr><td class="demo-token-name">--bds-space-64</td><td class="demo-token-value">16rem</td></tr></tbody></table></div></details><details class="bds-disclosure"><summary>Layout & responsive metadata / 21 tokens</summary><div class="bds-disclosure-body bds-table-region" role="region" aria-label="Layout & responsive metadata" tabindex="0"><table class="bds-table"><thead><tr><th scope="col">Token</th><th scope="col">CSS value</th></tr></thead><tbody><tr><td class="demo-token-name">--bds-page-max</td><td class="demo-token-value">104rem</td></tr><tr><td class="demo-token-name">--bds-page-gutter</td><td class="demo-token-value">clamp(1.25rem, 4vi, 5rem)</td></tr><tr><td class="demo-token-name">--bds-page-space</td><td class="demo-token-value">clamp(2rem, 4vi, 4.5rem)</td></tr><tr><td class="demo-token-name">--bds-section-gap</td><td class="demo-token-value">clamp(2.5rem, 4vi, 4rem)</td></tr><tr><td class="demo-token-name">--bds-layout-gap</td><td class="demo-token-value">clamp(1.5rem, 3vi, 3rem)</td></tr><tr><td class="demo-token-name">--bds-panel-padding</td><td class="demo-token-value">clamp(1.25rem, 2vi, 2rem)</td></tr><tr><td class="demo-token-name">--bds-panel-gap</td><td class="demo-token-value">var(--bds-space-6)</td></tr><tr><td class="demo-token-name">--bds-stack-gap</td><td class="demo-token-value">var(--bds-space-6)</td></tr><tr><td class="demo-token-name">--bds-cluster-gap</td><td class="demo-token-value">var(--bds-space-3)</td></tr><tr><td class="demo-token-name">--bds-grid-min</td><td class="demo-token-value">18rem</td></tr><tr><td class="demo-token-name">--bds-sidebar-width</td><td class="demo-token-value">15rem</td></tr><tr><td class="demo-token-name">--bds-sidebar-content-min</td><td class="demo-token-value">34rem</td></tr><tr><td class="demo-token-name">--bds-measure-reading</td><td class="demo-token-value">64ch</td></tr><tr><td class="demo-token-name">--bds-measure-short</td><td class="demo-token-value">42ch</td></tr><tr><td class="demo-token-name">--bds-measure-wide</td><td class="demo-token-value">80ch</td></tr><tr><td class="demo-token-name">--bds-measure-form</td><td class="demo-token-value">40rem</td></tr><tr><td class="demo-token-name">--bds-measure-dialog</td><td class="demo-token-value">36rem</td></tr><tr><td class="demo-token-name">--bds-query-sm</td><td class="demo-token-value">30rem</td></tr><tr><td class="demo-token-name">--bds-query-md</td><td class="demo-token-value">48rem</td></tr><tr><td class="demo-token-name">--bds-query-lg</td><td class="demo-token-value">64rem</td></tr><tr><td class="demo-token-name">--bds-query-xl</td><td class="demo-token-value">80rem</td></tr></tbody></table></div></details><details class="bds-disclosure"><summary>Layers & visual elevation / 15 tokens</summary><div class="bds-disclosure-body bds-table-region" role="region" aria-label="Layers & visual elevation" tabindex="0"><table class="bds-table"><thead><tr><th scope="col">Token</th><th scope="col">CSS value</th></tr></thead><tbody><tr><td class="demo-token-name">--bds-shadow-flat</td><td class="demo-token-value">none</td></tr><tr><td class="demo-token-name">--bds-shadow-edge</td><td class="demo-token-value">none</td></tr><tr><td class="demo-token-name">--bds-shadow-lift</td><td class="demo-token-value">none</td></tr><tr><td class="demo-token-name">--bds-shadow-floating</td><td class="demo-token-value">none</td></tr><tr><td class="demo-token-name">--bds-layer-inset</td><td class="demo-token-value">0</td></tr><tr><td class="demo-token-name">--bds-layer-content</td><td class="demo-token-value">10</td></tr><tr><td class="demo-token-name">--bds-layer-raised</td><td class="demo-token-value">20</td></tr><tr><td class="demo-token-name">--bds-layer-sticky</td><td class="demo-token-value">30</td></tr><tr><td class="demo-token-name">--bds-layer-navigation</td><td class="demo-token-value">40</td></tr><tr><td class="demo-token-name">--bds-layer-scrim</td><td class="demo-token-value">50</td></tr><tr><td class="demo-token-name">--bds-layer-drawer</td><td class="demo-token-value">60</td></tr><tr><td class="demo-token-name">--bds-layer-overlay</td><td class="demo-token-value">70</td></tr><tr><td class="demo-token-name">--bds-layer-notice</td><td class="demo-token-value">80</td></tr><tr><td class="demo-token-name">--bds-layer-tooltip</td><td class="demo-token-value">90</td></tr><tr><td class="demo-token-name">--bds-layer-critical</td><td class="demo-token-value">100</td></tr></tbody></table></div></details><details class="bds-disclosure"><summary>Controls, geometry, motion & component hooks / 89 tokens</summary><div class="bds-disclosure-body bds-table-region" role="region" aria-label="Controls, geometry, motion & component hooks" tabindex="0"><table class="bds-table"><thead><tr><th scope="col">Token</th><th scope="col">CSS value</th></tr></thead><tbody><tr><td class="demo-token-name">--bds-border-hairline</td><td class="demo-token-value">1px</td></tr><tr><td class="demo-token-name">--bds-border-medium</td><td class="demo-token-value">2px</td></tr><tr><td class="demo-token-name">--bds-border-heavy</td><td class="demo-token-value">4px</td></tr><tr><td class="demo-token-name">--bds-border-display</td><td class="demo-token-value">8px</td></tr><tr><td class="demo-token-name">--bds-radius-square</td><td class="demo-token-value">0</td></tr><tr><td class="demo-token-name">--bds-radius-round</td><td class="demo-token-value">50%</td></tr><tr><td class="demo-token-name">--bds-focus-width</td><td class="demo-token-value">3px</td></tr><tr><td class="demo-token-name">--bds-focus-offset</td><td class="demo-token-value">3px</td></tr><tr><td class="demo-token-name">--bds-control-min</td><td class="demo-token-value">2.75rem</td></tr><tr><td class="demo-token-name">--bds-target-min</td><td class="demo-token-value">44px</td></tr><tr><td class="demo-token-name">--bds-control-padding-block</td><td class="demo-token-value">0.65em</td></tr><tr><td class="demo-token-name">--bds-control-padding-inline</td><td class="demo-token-value">1.1em</td></tr><tr><td class="demo-token-name">--bds-control-gap</td><td class="demo-token-value">0.5em</td></tr><tr><td class="demo-token-name">--bds-icon-xs</td><td class="demo-token-value">0.75em</td></tr><tr><td class="demo-token-name">--bds-icon-sm</td><td class="demo-token-value">1em</td></tr><tr><td class="demo-token-name">--bds-icon-md</td><td class="demo-token-value">1.25em</td></tr><tr><td class="demo-token-name">--bds-icon-lg</td><td class="demo-token-value">1.5em</td></tr><tr><td class="demo-token-name">--bds-avatar-sm</td><td class="demo-token-value">2rem</td></tr><tr><td class="demo-token-name">--bds-avatar-md</td><td class="demo-token-value">3rem</td></tr><tr><td class="demo-token-name">--bds-avatar-lg</td><td class="demo-token-value">4rem</td></tr><tr><td class="demo-token-name">--bds-opacity-disabled</td><td class="demo-token-value">0.55</td></tr><tr><td class="demo-token-name">--bds-opacity-subtle</td><td class="demo-token-value">0.7</td></tr><tr><td class="demo-token-name">--bds-duration-instant</td><td class="demo-token-value">0ms</td></tr><tr><td class="demo-token-name">--bds-duration-fast</td><td class="demo-token-value">60ms</td></tr><tr><td class="demo-token-name">--bds-duration-normal</td><td class="demo-token-value">80ms</td></tr><tr><td class="demo-token-name">--bds-duration-slow</td><td class="demo-token-value">100ms</td></tr><tr><td class="demo-token-name">--bds-ease-standard</td><td class="demo-token-value">cubic-bezier(0.2, 0, 0, 1)</td></tr><tr><td class="demo-token-name">--bds-ease-enter</td><td class="demo-token-value">cubic-bezier(0, 0, 0.2, 1)</td></tr><tr><td class="demo-token-name">--bds-ease-exit</td><td class="demo-token-value">cubic-bezier(0.4, 0, 1, 1)</td></tr><tr><td class="demo-token-name">--bds-button-background</td><td class="demo-token-value">var(--bds-color-action)</td></tr><tr><td class="demo-token-name">--bds-button-color</td><td class="demo-token-value">var(--bds-color-on-action)</td></tr><tr><td class="demo-token-name">--bds-input-background</td><td class="demo-token-value">var(--bds-color-surface-raised)</td></tr><tr><td class="demo-token-name">--bds-input-border</td><td class="demo-token-value">var(--bds-color-border-strong)</td></tr><tr><td class="demo-token-name">--bds-card-background</td><td class="demo-token-value">var(--bds-color-surface)</td></tr><tr><td class="demo-token-name">--bds-dialog-background</td><td class="demo-token-value">var(--bds-surface-floating)</td></tr><tr><td class="demo-token-name">--bds-nav-selected-border</td><td class="demo-token-value">var(--bds-color-accent)</td></tr><tr><td class="demo-token-name">--bds-table-padding-block</td><td class="demo-token-value">var(--bds-space-4)</td></tr><tr><td class="demo-token-name">--bds-table-padding-inline</td><td class="demo-token-value">var(--bds-space-4)</td></tr><tr><td class="demo-token-name">--bds-table-min</td><td class="demo-token-value">32rem</td></tr><tr><td class="demo-token-name">--bds-chart-height</td><td class="demo-token-value">14rem</td></tr><tr><td class="demo-token-name">--bds-board-card-gap</td><td class="demo-token-value">var(--bds-space-4)</td></tr><tr><td class="demo-token-name">--bds-board-lane-min</td><td class="demo-token-value">16rem</td></tr><tr><td class="demo-token-name">--bds-rule-thin</td><td class="demo-token-value">2px</td></tr><tr><td class="demo-token-name">--bds-rule-gap</td><td class="demo-token-value">0.15rem</td></tr><tr><td class="demo-token-name">--bds-rule-thick</td><td class="demo-token-value">4px</td></tr><tr><td class="demo-token-name">--bds-surface-floating</td><td class="demo-token-value">var(--bds-color-canvas)</td></tr><tr><td class="demo-token-name">--bds-surface-boundary</td><td class="demo-token-value">var(--bds-color-border)</td></tr><tr><td class="demo-token-name">--bds-select-indicator-inset</td><td class="demo-token-value">1rem</td></tr><tr><td class="demo-token-name">--bds-select-indicator-size</td><td class="demo-token-value">0.8rem</td></tr><tr><td class="demo-token-name">--bds-select-padding-end</td><td class="demo-token-value">2.75rem</td></tr><tr><td class="demo-token-name">--bds-accordion-padding</td><td class="demo-token-value">var(--bds-space-6)</td></tr><tr><td class="demo-token-name">--bds-lane-background</td><td class="demo-token-value">var(--bds-color-surface-subtle)</td></tr><tr><td class="demo-token-name">--bds-lane-border</td><td class="demo-token-value">var(--bds-color-border)</td></tr><tr><td class="demo-token-name">--bds-lane-padding</td><td class="demo-token-value">var(--bds-space-4)</td></tr><tr><td class="demo-token-name">--bds-lane-min-height</td><td class="demo-token-value">22rem</td></tr><tr><td class="demo-token-name">--bds-app-sidebar-width</td><td class="demo-token-value">17rem</td></tr><tr><td class="demo-token-name">--bds-rail-width</td><td class="demo-token-value">4.5rem</td></tr><tr><td class="demo-token-name">--bds-pane-start-width</td><td class="demo-token-value">15rem</td></tr><tr><td class="demo-token-name">--bds-pane-end-width</td><td class="demo-token-value">22rem</td></tr><tr><td class="demo-token-name">--bds-pane-main-min</td><td class="demo-token-value">18rem</td></tr><tr><td class="demo-token-name">--bds-pane-inset</td><td class="demo-token-value">clamp(1rem, 1.5vi, 1.5rem)</td></tr><tr><td class="demo-token-name">--bds-app-sidebar-collapsed</td><td class="demo-token-value">4.75rem</td></tr><tr><td class="demo-token-name">--bds-app-sidebar-max</td><td class="demo-token-value">36rem</td></tr><tr><td class="demo-token-name">--bds-app-bar-height</td><td class="demo-token-value">4rem</td></tr><tr><td class="demo-token-name">--bds-app-bar-padding</td><td class="demo-token-value">var(--bds-space-2)</td></tr><tr><td class="demo-token-name">--bds-scroll-offset</td><td class="demo-token-value">calc(var(--bds-app-bar-height) + var(--bds-safe-top) + var(--bds-space-6))</td></tr><tr><td class="demo-token-name">--bds-safe-top</td><td class="demo-token-value">env(safe-area-inset-top, 0px)</td></tr><tr><td class="demo-token-name">--bds-safe-right</td><td class="demo-token-value">env(safe-area-inset-right, 0px)</td></tr><tr><td class="demo-token-name">--bds-safe-bottom</td><td class="demo-token-value">env(safe-area-inset-bottom, 0px)</td></tr><tr><td class="demo-token-name">--bds-safe-left</td><td class="demo-token-value">env(safe-area-inset-left, 0px)</td></tr><tr><td class="demo-token-name">--bds-drawer-width</td><td class="demo-token-value">25rem</td></tr><tr><td class="demo-token-name">--bds-tabs-gap</td><td class="demo-token-value">var(--bds-space-2)</td></tr><tr><td class="demo-token-name">--bds-tabs-padding</td><td class="demo-token-value">var(--bds-space-4)</td></tr><tr><td class="demo-token-name">--bds-tabs-rail-max</td><td class="demo-token-value">12rem</td></tr><tr><td class="demo-token-name">--bds-media-small</td><td class="demo-token-value">16rem</td></tr><tr><td class="demo-token-name">--bds-media-medium</td><td class="demo-token-value">30rem</td></tr><tr><td class="demo-token-name">--bds-media-large</td><td class="demo-token-value">48rem</td></tr><tr><td class="demo-token-name">--bds-media-ratio</td><td class="demo-token-value">16 / 9</td></tr><tr><td class="demo-token-name">--bds-media-position</td><td class="demo-token-value">center</td></tr><tr><td class="demo-token-name">--bds-card-gap</td><td class="demo-token-value">var(--bds-space-5)</td></tr><tr><td class="demo-token-name">--bds-collection-padding</td><td class="demo-token-value">var(--bds-space-5)</td></tr><tr><td class="demo-token-name">--bds-banner-padding</td><td class="demo-token-value">var(--bds-panel-padding)</td></tr><tr><td class="demo-token-name">--bds-step-min</td><td class="demo-token-value">10rem</td></tr><tr><td class="demo-token-name">--bds-switch-width</td><td class="demo-token-value">2.75rem</td></tr><tr><td class="demo-token-name">--bds-switch-height</td><td class="demo-token-value">1.5rem</td></tr><tr><td class="demo-token-name">--bds-spinner-size</td><td class="demo-token-value">1.15em</td></tr><tr><td class="demo-token-name">--bds-spinner-duration</td><td class="demo-token-value">800ms</td></tr><tr><td class="demo-token-name">--bds-floating-offset</td><td class="demo-token-value">var(--bds-space-5)</td></tr><tr><td class="demo-token-name">--bds-floating-clearance</td><td class="demo-token-value">var(--bds-space-24)</td></tr></tbody></table></div></details></div>
+            </section>
+            <section id="extending" class="bds-rule">
+              <header class="catalog-section-heading">
+                <p class="bds-label">Keep the language coherent</p>
+                <h2>Extend without losing the language.</h2>
+                <p class="bds-copy-small">
+                  Start with a real use case and its states. Compose shared primitives before adding
+                  a new public component.
+                </p>
+              </header>
+              <div class="bds-prose">
+                <p>
+                  Use semantic HTML, existing type roles and tokens. Scope domain-specific drawing
+                  or application behaviour rather than overriding shared component geometry.
+                </p>
+                <p>
+                  Charts need labels, units, a text summary and exact data. Rich widgets need a
+                  behaviour and accessibility contract, not just a convincing screenshot.
+                </p>
+              </div>
+              <div class="bds-cluster">
+                <a class="bds-link bds-utility" href="../docs/EXTENDING.md">
+                  Extension and maintenance guide
+                </a>
+                <a class="bds-link bds-utility" href="../reference/extensions.html">
+                  Extension examples
+                </a>
+                <a class="bds-link bds-utility" href="../docs/COVERAGE.md">
+                  Coverage and future components
+                </a>
+              </div>
+            </section>
+          </div>
+        </main>
+        <footer class="bds-footer">
+          BDS / A working system. Visual decisions await Ben’s review.
+        </footer>
+      </div>
+    </div>
+    <dialog id="example-dialog" aria-labelledby="dialog-title">
+      <div class="bds-stack">
+        <div class="bds-overlay-heading">
+          <h2 class="bds-dialog-title" id="dialog-title">Above the ordinary.</h2>
+          <button
+            type="button"
+            class="bds-close"
+            commandfor="example-dialog"
+            command="close"
+            aria-label="Close example dialog"
+          ></button>
+        </div>
+        <p class="bds-copy-small">
+          One quiet surface, one consistent boundary. The browser owns this modal interaction.
+        </p>
+        <div>
+          <button type="button" class="bds-button" commandfor="example-dialog" command="close">
+            Back to the page
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <div popover id="example-popover">
+      <div class="bds-stack">
+        <div class="bds-overlay-heading">
+          <h2 class="bds-dialog-title">A little more context.</h2>
+          <button
+            type="button"
+            class="bds-close"
+            popovertarget="example-popover"
+            popovertargetaction="hide"
+            aria-label="Close example popover"
+          ></button>
+        </div>
+        <p class="bds-copy-small">
+          The same quiet fill and boundary as the dialog, without modal behaviour.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

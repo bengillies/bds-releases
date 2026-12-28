@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Fieldnotes: a thoughtful handbook for the open web." />
+    <title>Decisions with names. — Fieldnotes</title>
+    <link rel="stylesheet" href="../../assets/bds.css" />
+    <link rel="stylesheet" href="../demo.css" />
+  </head>
+  <body>
+    <a class="bds-skip bds-button" href="#main">Skip to document</a>
+    <div class="bds-page">
+      <div class="bds-stack" data-space="section">
+        <header class="bds-masthead">
+          <div class="bds-stack" data-space="sm">
+            <div class="bds-cluster" data-align="between">
+              <a class="bds-brand" href="./">
+                fieldnotes
+                <span class="bds-accent">/</span>
+              </a>
+              <p class="bds-label">A handbook for the open web</p>
+            </div>
+            <nav class="bds-cluster" data-align="between" data-demo-navigation aria-label="Documents"><ul class="bds-nav"><li><a href="./principles.html">Principles</a></li><li><a href="./accessible-interfaces.html">Accessible interfaces</a></li><li><a href="./design-tokens.html" aria-current="page">Design tokens</a></li></ul><a class="bds-link bds-utility" href="../../demos/">Back to demos</a></nav>
+          </div>
+        </header>
+        <div class="bds-document" data-layout="reader">
+          <nav class="bds-contents" aria-label="On this page">
+            <div class="bds-stack" data-space="sm">
+              <p class="bds-label">On this page</p>
+              <ul class="bds-side-nav">
+                <li><a href="#three-levels">Three levels</a></li><li><a href="#units">Choose the right unit</a></li><li><a href="#layout">Compose a layout</a></li><li><a href="#layers">A place for everything</a></li>
+              </ul>
+            </div>
+          </nav>
+          <main id="main">
+            <article>
+              <div class="bds-stack" data-space="lg">
+                <header>
+                  <div class="bds-stack">
+                    <p class="bds-utility bds-muted">
+                      <a class="bds-link" href="./">Handbook</a>
+                      /
+                      03 / Design tokens
+                    </p>
+                    <h1>Decisions with names.</h1>
+                    <p class="bds-lead">A shared vocabulary for colour, type, space, and layers. Change a decision once; carry it everywhere.</p>
+                    <div class="bds-cluster">
+                      <span class="bds-tag">Essay</span>
+                      <span class="bds-meta bds-muted">6 minute read / Ben Gillies</span>
+                    </div>
+                  </div>
+                </header>
+                <hr />
+                <details class="bds-disclosure">
+                  <summary>Reading options</summary>
+                  <div class="bds-disclosure-body">
+                    The large Georgia text follows your browser default. Use browser zoom for larger
+                    text. Documents and section links work without JavaScript. Print to keep a copy.
+                  </div>
+                </details>
+                <div class="bds-prose"><p>A design token is a named decision. It connects an idea—such as muted text or a panel’s padding—to a value we can use consistently.</p><h2 id="three-levels">Three levels.</h2><p>Reference tokens hold palette and scale values. Semantic tokens say what they are for. Component tokens expose the few decisions a component needs to make public.</p><pre role="group" tabindex="0" aria-label="Code example"><code>--bds-ref-blue-500: #3050ff;
+--bds-color-accent: var(--bds-ref-blue-500);
+--bds-nav-selected-border: var(--bds-color-accent);</code></pre><h2 id="units">Choose the right unit.</h2><p>Use rem for type and shared spacing; em for details that should follow a control’s own text. Fine borders use CSS pixels. Reading measures use ch, and flexible tracks use fr.</p><div class="bds-callout"><p class="bds-copy-small">A CSS pixel still scales with browser zoom. Rem additionally follows changes to the root font size. Neither unit makes a fixed-height, clipped control accessible by itself.</p></div><h2 id="layout">Compose a layout.</h2><p>Pages own outside gutters, panels own inside padding, and stacks and grids own the gaps between children. Components do not add mysterious outside margins.</p><pre role="group" tabindex="0" aria-label="Code example"><code>&lt;div class="bds-page"&gt;
+  &lt;div class="bds-stack" data-space="section"&gt;
+    &lt;h1&gt;A little perspective.&lt;/h1&gt;
+    &lt;div class="bds-grid"&gt;…&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre><h2 id="layers">A place for everything.</h2><p>Stacking order and visual elevation are different decisions. A flat navigation bar can sit above a raised card. A dialog uses the browser’s top layer.</p><details class="bds-disclosure"><summary>Why can a large z-index still lose?</summary><div class="bds-disclosure-body">Children are ordered inside their own stacking context. A child cannot escape an ancestor below another context. Use a shared layer group or a native dialog/popover for overlays.</div></details><p><a href="../../catalog/#layers">Explore the layer demonstration →</a></p></div>
+                <nav class="bds-rule" aria-label="Adjacent documents">
+                  <ul class="bds-collection">
+                    <li class="bds-collection-row"><div><p class="bds-label">Previous document</p><a class="bds-link" href="./accessible-interfaces.html">02 / Accessible interfaces</a></div></li>
+                  </ul>
+                </nav>
+              </div>
+            </article>
+          </main>
+        </div>
+        <footer class="bds-footer">
+          <div class="bds-cluster" data-align="between">
+            <span>Fieldnotes / Read slowly. Build thoughtfully.</span>
+            <span>Plain HTML. No client JavaScript.</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

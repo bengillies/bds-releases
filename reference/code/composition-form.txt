@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Form page — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><a class="bds-skip bds-button" href="#settings-main">Skip to settings</a>
+<div class="bds-page">
+  <main id="settings-main">
+    <div class="bds-stack" data-space="section">
+      <header class="bds-masthead">
+        <div class="bds-stack" data-space="sm">
+          <p class="bds-label">Form page</p>
+          <h1>Project preferences.</h1>
+          <p class="bds-copy">One task, visible labels and a comfortable form measure.</p>
+        </div>
+      </header>
+      <section class="bds-form-region" aria-labelledby="settings-title">
+        <div class="bds-panel">
+          <form>
+            <div class="bds-stack">
+              <h2 id="settings-title">Project details</h2>
+              <div class="bds-field">
+                <label for="project-name">Project name (required)</label
+                ><input
+                  id="project-name"
+                  name="project"
+                  value="A thoughtful project"
+                  required
+                  aria-describedby="project-name-hint"
+                />
+                <p class="bds-field-message" id="project-name-hint">
+                  Use a name the team recognizes.
+                </p>
+              </div>
+              <fieldset>
+                <legend>Project visibility</legend>
+                <label class="bds-choice"
+                  ><input type="radio" name="visibility" value="team" checked /><span
+                    >Team only<small>Available to your project team.</small></span
+                  ></label
+                ><label class="bds-choice"
+                  ><input type="radio" name="visibility" value="workspace" /><span
+                    >Workspace<small>Available to everyone in this workspace.</small></span
+                  ></label
+                >
+              </fieldset>
+              <label class="bds-switch"
+                ><input type="checkbox" name="updates" role="switch" checked /><span
+                  class="bds-switch-track"
+                  aria-hidden="true"
+                ></span
+                ><span>Receive project updates</span></label
+              >
+              <p class="bds-copy-small" id="save-help">
+                This is a layout recipe, not a connected settings service. Reset works natively;
+                connect your application’s save operation before enabling Save.
+              </p>
+              <div class="bds-cluster">
+                <button
+                  class="bds-button"
+                  data-variant="success"
+                  type="submit"
+                  disabled
+                  aria-describedby="save-help"
+                >
+                  Save changes</button
+                ><button class="bds-button" data-variant="secondary" type="reset">
+                  Reset values
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+</div></body></html>

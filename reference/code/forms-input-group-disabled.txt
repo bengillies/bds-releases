@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Joined input / disabled — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="budget">Budget (GBP per month)</label>
+  <div class="bds-input-group">
+    <span aria-hidden="true">£</span><input id="budget" type="number" value="1200" disabled /><span
+      aria-hidden="true"
+      >/ month</span
+    >
+  </div>
+</div></div></main></div></body></html>

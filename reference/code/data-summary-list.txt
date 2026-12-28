@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Summary list — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><dl class="bds-summary-list">
+  <div class="bds-summary-row">
+    <dt>Project</dt>
+    <dd>Fieldnotes</dd>
+  </div>
+  <div class="bds-summary-row">
+    <dt>Owner</dt>
+    <dd>Maya Chen</dd>
+  </div>
+  <div class="bds-summary-row">
+    <dt>Status</dt>
+    <dd>In progress</dd>
+  </div>
+</dl></div></main></div></body></html>

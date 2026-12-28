@@ -1,0 +1,22 @@
+# BDS 0.10.0
+
+> Native-first personal design system. CSS-only visual core, optional tiny dependency-free JavaScript. Preserve large Georgia reading text, whitespace, square controls, warm paper, dark ink and electric blue.
+
+- [BDS Check](./check/): optional local checks, configuration and browser guide. Pin the checker separately.
+- [Start here](./getting-started/): copy/paste and download instructions
+- [Agent manifest](./agent-manifest.json): version, paths and SHA-256 digests
+- [Using BDS](./guide/): visible composition guidance and complete page recipes
+- [Design contract](./DESIGN.md): mandatory implementation rules
+- [Agent quickstart](./docs/AGENT-QUICKSTART.md)
+- [Navigation contract](./specs/navigation.md): global/local/in-page placement and current-location rules
+- [Icon rail and workspace sidebars](./guide/#pane-layout): seven combinations with source and live previews
+- [Multi-pane workspace](./specs/workspace.md): opt-in tool layout, not the single-sidebar shell
+- [Full reference](./reference/): every public variant, preview and source
+- [Component inventory](./components.json): exact markup, requirements and URLs
+- [Tokens](./tokens.json): generated CSS-native inventory
+- [Extension guide](./docs/EXTENDING.md)
+- [Consumer upgrade guides](./upgrades/): one actionable migration page for every version
+- [Upgrade inventory](./upgrades.json): transition order, scope, steps, semantics and checks
+- [Versioned kit](./downloads/bds-0.10.0.zip)
+
+Relative URLs resolve from this hosted site root. Pin the kit version; validate hashes. No package installation or framework required for consuming apps.

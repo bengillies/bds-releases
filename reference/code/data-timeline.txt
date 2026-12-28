@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Timeline — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><ol class="bds-timeline">
+  <li>
+    <p class="bds-copy">The first concepts are ready.</p>
+    <time class="bds-meta" datetime="2026-11-28">28 November</time>
+  </li>
+  <li>
+    <p class="bds-copy">The team agrees a direction.</p>
+    <time class="bds-meta" datetime="2026-11-29">29 November</time>
+  </li>
+</ol></div></main></div></body></html>

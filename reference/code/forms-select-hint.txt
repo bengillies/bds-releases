@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Select / hint — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="select-hint">Reporting period</label
+  ><select id="select-hint" aria-describedby="select-help">
+    <option>Quarter report</option>
+    <option>Month report</option>
+    <option>Year report</option>
+  </select>
+  <p id="select-help" class="bds-field-message">Applies to all report totals.</p>
+</div></div></main></div></body></html>

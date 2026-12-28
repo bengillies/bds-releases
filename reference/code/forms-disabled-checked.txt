@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Disabled selected choice — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><label class="bds-choice"
+  ><input type="checkbox" name="disabled-selected" checked disabled /><span
+    >A thoughtful choice<small>A short explanation of what it means.</small></span
+  ></label
+></div></main></div></body></html>

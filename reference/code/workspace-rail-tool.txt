@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Icon rail and tool sidebar — BDS</title><link rel="stylesheet" href="/assets/bds.css"><script type="module" src="/assets/bds.js"></script></head><body><a class="bds-skip bds-button" href="#work">Skip to projects</a>
+<div class="bds-workspace" data-bds-workspace>
+  <nav class="bds-rail" aria-label="Areas">
+    <a class="bds-icon-button" href="#work" title="Projects" aria-label="Projects"
+      ><svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        aria-hidden="true"
+      >
+        <path d="M2 5h8l2 3h10v12H2zM2 11h20" /></svg
+    ></a>
+    <a class="bds-icon-button" href="#review" title="Review" aria-label="Review">
+      <svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        aria-hidden="true"
+      >
+        <path d="M3 12l6 6L21 5" />
+      </svg>
+    </a>
+  </nav>
+
+  <main class="bds-pane">
+    <header class="bds-pane-header">
+      <h1>Projects</h1>
+    </header>
+    <div
+      id="work"
+      class="bds-scroll-region bds-focusable"
+      tabindex="0"
+      role="region"
+      aria-label="Project content"
+    >
+      <div class="bds-stack">
+        <section id="brief" class="bds-stack" data-space="sm">
+          <h2>Field guide</h2>
+          <p class="bds-copy">A pocket guide to the paths around the harbour.</p>
+        </section>
+        <section id="sketch" class="bds-stack" data-space="sm">
+          <h2>Cover sketch</h2>
+          <p class="bds-copy">Use the blue ink drawing of the lighthouse.</p>
+        </section>
+        <section id="review" class="bds-panel bds-stack" data-space="sm">
+          <h2>Review</h2>
+          <p class="bds-copy-small">Two files ready for review.</p>
+        </section>
+      </div>
+    </div>
+    <button
+      type="button"
+      class="bds-button bds-pane-launcher"
+      data-size="small"
+      data-bds-pane-toggle="notes"
+    >
+      Notes
+    </button>
+  </main>
+  <aside class="bds-pane" data-side="end" id="notes" aria-label="Notes">
+    <header class="bds-pane-header">
+      <h2>Notes</h2>
+      <button type="button" class="bds-close" data-bds-pane-close aria-label="Close notes"></button>
+    </header>
+    <div
+      class="bds-scroll-region bds-focusable"
+      role="region"
+      aria-label="Review notes"
+      tabindex="0"
+    >
+      <p class="bds-copy-small">Check the cover against the brief before sign-off.</p>
+    </div>
+    <footer class="bds-pane-footer bds-field">
+      <label for="note">Draft note</label>
+      <textarea id="note" rows="3" placeholder="Not saved"></textarea>
+    </footer>
+  </aside>
+</div></body></html>

@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>radio / checked and disabled — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><label class="bds-choice"
+  ><input type="radio" checked disabled /><span
+    >Archived preference<small>Selected in the original record.</small></span
+  ></label
+></div></main></div></body></html>

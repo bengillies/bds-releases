@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Text utilities — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-stack">
+  <p class="bds-copy bds-muted">Secondary reading copy.</p>
+  <p class="bds-copy bds-accent">An accent thought.</p>
+  <p class="bds-meta bds-nowrap">ID 204</p>
+  <p>Visible text.<span class="bds-sr-only"> Supplementary screen-reader context.</span></p>
+</div></div></main></div></body></html>

@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Switch / off / enabled — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><label class="bds-switch"
+  ><input type="checkbox" role="switch" /><span class="bds-switch-track" aria-hidden="true"></span
+  ><span>Receive project updates</span></label
+></div></main></div></body></html>

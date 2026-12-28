@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stack / sm — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-stack" data-space="sm">
+  <div class="bds-panel">One clear thought.</div>
+  <div class="bds-panel">Another useful thing.</div>
+</div></div></main></div></body></html>

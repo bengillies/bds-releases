@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Block quotation with attribution — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-prose">
+  <blockquote>
+    <p>The best technology leaves space for the person using it.</p>
+    <footer><cite>A working principle</cite></footer>
+  </blockquote>
+</div></div></main></div></body></html>

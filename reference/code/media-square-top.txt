@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Square crop / top — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><figure
+  class="bds-media"
+  data-size="small"
+  data-fit="cover"
+  data-ratio="square"
+  style="--bds-media-position: top"
+>
+  <img src="/media/landscape.svg" width="800" height="600" alt="Mountain ridges and a blue sun" />
+  <figcaption>Square crop, top.</figcaption>
+</figure></div></main></div></body></html>

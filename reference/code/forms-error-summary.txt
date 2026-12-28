@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Error summary — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-stack">
+  <div class="bds-error-summary" role="region" tabindex="-1" aria-labelledby="error-title">
+    <h2 id="error-title">There is a problem</h2>
+    <ul>
+      <li><a class="bds-link" href="#required-name">Enter a project name</a></li>
+    </ul>
+  </div>
+  <div class="bds-field">
+    <label for="required-name">Project name</label
+    ><input id="required-name" aria-invalid="true" aria-describedby="name-error" />
+    <p id="name-error" class="bds-field-error">Enter a project name.</p>
+  </div>
+</div></div></main></div></body></html>

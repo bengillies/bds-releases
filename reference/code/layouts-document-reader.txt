@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Document / reader — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-document" data-layout="reader">
+  <nav class="bds-contents" aria-label="Contents">
+    <a class="bds-link" href="#article">First principles</a>
+  </nav>
+  <article id="article">
+    <div class="bds-prose">
+      <h2>First principles.</h2>
+      <p class="bds-copy">
+        Good interfaces give people room to think. They tell you where you are, what matters, and
+        what you can do next.
+      </p>
+    </div>
+  </article>
+</div></div></main></div></body></html>

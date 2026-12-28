@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Floating action / start drawer — BDS</title><link rel="stylesheet" href="../../assets/bds.css"></head><body><main class="bds-page"><h1>Choose the appropriate edge.</h1></main>
+<div class="bds-floating-actions" role="group" aria-label="Workspace tools">
+  <button
+    class="bds-button"
+    data-size="small"
+    type="button"
+    commandfor="start-tools"
+    command="show-modal"
+  >
+    Open tools
+  </button>
+</div>
+<dialog class="bds-drawer" data-side="start" id="start-tools" aria-labelledby="start-tools-title">
+  <div class="bds-stack">
+    <header class="bds-overlay-heading">
+      <h2 class="bds-dialog-title" id="start-tools-title">Context panel</h2>
+      <button
+        class="bds-close"
+        type="button"
+        commandfor="start-tools"
+        command="close"
+        aria-label="Close tools panel"
+        autofocus
+      ></button>
+    </header>
+    <p class="bds-copy-small">
+      A generic edge drawer for supporting content and application tools. The title, contents and
+      behaviour belong to the consuming app.
+    </p>
+    <section class="bds-stack" data-space="sm">
+      <h3>Compose the contents.</h3>
+      <p class="bds-copy-small">
+        Use existing stacks, fields, collections and actions. The drawer supplies a surface, inset,
+        viewport bounds and motion—not a feature implementation.
+      </p>
+      <a class="bds-link" data-variant="standalone" href="../../guide/">Read the composition guide</a>
+    </section>
+    <div>
+      <button
+        class="bds-button"
+        data-variant="secondary"
+        type="button"
+        commandfor="start-tools"
+        command="close"
+      >
+        Return to workspace
+      </button>
+    </div>
+  </div>
+</dialog></body></html>

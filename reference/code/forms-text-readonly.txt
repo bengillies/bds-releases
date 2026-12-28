@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Text / readonly — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-field">
+  <label for="state-readonly">Project name</label
+  ><input id="state-readonly" type="text" readonly value="A thoughtful project" />
+</div></div></main></div></body></html>

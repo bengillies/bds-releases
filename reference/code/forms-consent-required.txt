@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Required consent choice — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><label class="bds-choice"
+  ><input type="checkbox" required aria-describedby="consent-hint" /><span
+    >I have reviewed the brief (required)<small id="consent-hint"
+      >Review the details before continuing.</small
+    ></span
+  ></label
+></div></main></div></body></html>

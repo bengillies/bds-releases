@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Choice fieldset — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><fieldset>
+  <legend>How should we contact you?</legend>
+  <label class="bds-choice"
+    ><input type="radio" name="example-choice" value="email" checked /><span
+      >A thoughtful choice<small>A short explanation of what it means.</small></span
+    ></label
+  ><label class="bds-choice"
+    ><input type="radio" name="example-choice" value="post" /><span
+      >A thoughtful choice<small>A short explanation of what it means.</small></span
+    ></label
+  >
+</fieldset></div></main></div></body></html>

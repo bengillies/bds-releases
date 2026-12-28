@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Empty state — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-empty">
+  <div class="bds-stack">
+    <h3>A little breathing room.</h3>
+    <p>No projects match your filters. Clear the filters to see the whole workspace.</p>
+  </div>
+</div></div></main></div></body></html>

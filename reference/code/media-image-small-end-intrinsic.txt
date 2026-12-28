@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>small / end / intrinsic — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><figure class="bds-media" data-size="small" data-align="end">
+  <img
+    src="/media/landscape.svg"
+    width="800"
+    height="600"
+    alt="Layered mountain ridges under a blue sun"
+  />
+  <figcaption>A little perspective. small, end, intrinsic.</figcaption>
+</figure></div></main></div></body></html>

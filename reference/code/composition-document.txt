@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Document page — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><a class="bds-skip bds-button" href="#document-main">Skip to document</a>
+<div class="bds-page">
+  <div class="bds-stack" data-space="section">
+    <header class="bds-masthead">
+      <a class="bds-brand" href="#document-main">Field guide<span class="bds-accent">/</span></a>
+    </header>
+    <div class="bds-document" data-layout="reader">
+      <nav class="bds-contents" aria-label="On this page">
+        <div class="bds-stack" data-space="sm">
+          <p class="bds-label">On this page</p>
+          <ul class="bds-side-nav">
+            <li><a href="#principle">The principle</a></li>
+            <li><a href="#checklist">Before you finish</a></li>
+          </ul>
+        </div>
+      </nav>
+      <main id="document-main">
+        <article>
+          <div class="bds-stack" data-space="lg">
+            <header>
+              <div class="bds-stack" data-space="sm">
+                <p class="bds-label">Reading page</p>
+                <h1>Leave room for the idea.</h1>
+                <p class="bds-copy">
+                  Start with a useful structure, then let the words do the work.
+                </p>
+              </div>
+            </header>
+            <div class="bds-prose">
+              <h2 id="principle">The principle</h2>
+              <p>
+                Use a real article, a comfortable reading measure and meaningful headings. The page
+                owns the outside space; the prose owns the reading rhythm.
+              </p>
+              <aside class="bds-inset">
+                <p>Not every paragraph needs its own bordered box.</p>
+              </aside>
+              <h2 id="checklist">Before you finish</h2>
+              <ul>
+                <li>Check the reading order.</li>
+                <li>Keep links meaningful.</li>
+                <li>Try a narrow window and larger text.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </main>
+    </div>
+    <footer class="bds-footer">A native HTML reading page. No script required.</footer>
+  </div>
+</div></body></html>

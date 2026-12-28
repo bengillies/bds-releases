@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inverse / quiet / small / disabled — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-panel" data-tone="inverse">
+  <div class="bds-stack" data-align="start">
+    <button class="bds-button" type="button" data-variant="quiet" data-size="small" disabled>
+      Save draft
+    </button>
+  </div>
+</div></div></main></div></body></html>

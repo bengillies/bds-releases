@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Standalone disclosure — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><details class="bds-disclosure">
+  <summary>A little more context</summary>
+  <div class="bds-disclosure-body">
+    Native keyboard behaviour, a clear indicator, and room for the explanation.
+  </div>
+</details></div></main></div></body></html>

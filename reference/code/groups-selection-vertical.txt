@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exclusive buttons / vertical — BDS</title><link rel="stylesheet" href="/assets/bds.css"><script type="module" src="/assets/bds.js"></script></head><body><div class="bds-page"><main><div><div
+  class="bds-button-group"
+  role="group"
+  aria-label="View"
+  data-bds-selection
+  data-orientation="vertical"
+>
+  <button class="bds-button" data-variant="secondary" type="button" aria-pressed="true">Day</button
+  ><button class="bds-button" data-variant="secondary" type="button" aria-pressed="false">
+    Week</button
+  ><button class="bds-button" data-variant="secondary" type="button" aria-pressed="false">
+    Month
+  </button>
+</div></div></main></div></body></html>

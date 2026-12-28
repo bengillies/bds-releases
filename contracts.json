@@ -1,0 +1,6818 @@
+{
+  "schemaVersion": 1,
+  "bdsVersion": "0.10.0",
+  "minimumChecker": "0.1.0",
+  "capabilities": [
+    "components",
+    "composition",
+    "tokens"
+  ],
+  "classes": {
+    "bds-accent": {
+      "variants": [
+        "navigation-site-navigation",
+        "navigation-masthead",
+        "navigation-mixed-site-home",
+        "app-shell-shell-section",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "data-metric",
+        "layers-utilities",
+        "composition-document"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-accordion": {
+      "variants": [
+        "disclosures-accordion-multiple",
+        "disclosures-accordion-exclusive"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-action-list": {
+      "variants": [
+        "actions-split-download"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-action-popover": {
+      "variants": [
+        "actions-split-download"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-app-bar": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-app-bar-start": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-app-context": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-app-main": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-app-shell": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-sidebar-controls": [
+          "basic",
+          "advanced"
+        ],
+        "data-sidebar-layout": [
+          "section"
+        ],
+        "data-sidebar-state": [
+          "expanded",
+          "hidden",
+          "collapsed"
+        ]
+      },
+      "children": {
+        "bds-app-sidebar": [
+          1,
+          1
+        ],
+        "bds-app-main": [
+          1,
+          1
+        ]
+      }
+    },
+    "bds-app-sidebar": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "aside"
+      ]
+    },
+    "bds-avatar": {
+      "variants": [
+        "data-avatar-small",
+        "data-avatar-medium",
+        "data-avatar-large"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-size": [
+          "small",
+          "medium",
+          "large"
+        ]
+      }
+    },
+    "bds-banner": {
+      "variants": [
+        "feedback-banner-info",
+        "feedback-banner-success",
+        "feedback-banner-warning",
+        "feedback-banner-danger"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-tone": [
+          "info",
+          "success",
+          "warning",
+          "danger"
+        ]
+      }
+    },
+    "bds-brand": {
+      "variants": [
+        "navigation-site-navigation",
+        "navigation-masthead",
+        "navigation-mixed-site-home",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-document",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-breadcrumbs": {
+      "variants": [
+        "navigation-breadcrumbs"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-button": {
+      "variants": [
+        "actions-button-primary-small-enabled",
+        "actions-button-primary-small-disabled",
+        "actions-button-primary-default-enabled",
+        "actions-button-primary-default-disabled",
+        "actions-button-primary-large-enabled",
+        "actions-button-primary-large-disabled",
+        "actions-button-secondary-small-enabled",
+        "actions-button-secondary-small-disabled",
+        "actions-button-secondary-default-enabled",
+        "actions-button-secondary-default-disabled",
+        "actions-button-secondary-large-enabled",
+        "actions-button-secondary-large-disabled",
+        "actions-button-quiet-small-enabled",
+        "actions-button-quiet-small-disabled",
+        "actions-button-quiet-default-enabled",
+        "actions-button-quiet-default-disabled",
+        "actions-button-quiet-large-enabled",
+        "actions-button-quiet-large-disabled",
+        "actions-button-accent-small-enabled",
+        "actions-button-accent-small-disabled",
+        "actions-button-accent-default-enabled",
+        "actions-button-accent-default-disabled",
+        "actions-button-accent-large-enabled",
+        "actions-button-accent-large-disabled",
+        "actions-button-success-small-enabled",
+        "actions-button-success-small-disabled",
+        "actions-button-success-default-enabled",
+        "actions-button-success-default-disabled",
+        "actions-button-success-large-enabled",
+        "actions-button-success-large-disabled",
+        "actions-button-danger-small-enabled",
+        "actions-button-danger-small-disabled",
+        "actions-button-danger-default-enabled",
+        "actions-button-danger-default-disabled",
+        "actions-button-danger-large-enabled",
+        "actions-button-danger-large-disabled",
+        "actions-link-button",
+        "actions-close",
+        "actions-inverse-primary",
+        "actions-inverse-secondary",
+        "actions-inverse-quiet",
+        "actions-inverse-accent",
+        "actions-inverse-success",
+        "actions-inverse-danger",
+        "actions-inverse-primary-small-enabled",
+        "actions-inverse-primary-small-disabled",
+        "actions-inverse-primary-default-enabled",
+        "actions-inverse-primary-default-disabled",
+        "actions-inverse-primary-large-enabled",
+        "actions-inverse-primary-large-disabled",
+        "actions-inverse-secondary-small-enabled",
+        "actions-inverse-secondary-small-disabled",
+        "actions-inverse-secondary-default-enabled",
+        "actions-inverse-secondary-default-disabled",
+        "actions-inverse-secondary-large-enabled",
+        "actions-inverse-secondary-large-disabled",
+        "actions-inverse-quiet-small-enabled",
+        "actions-inverse-quiet-small-disabled",
+        "actions-inverse-quiet-default-enabled",
+        "actions-inverse-quiet-default-disabled",
+        "actions-inverse-quiet-large-enabled",
+        "actions-inverse-quiet-large-disabled",
+        "actions-inverse-accent-small-enabled",
+        "actions-inverse-accent-small-disabled",
+        "actions-inverse-accent-default-enabled",
+        "actions-inverse-accent-default-disabled",
+        "actions-inverse-accent-large-enabled",
+        "actions-inverse-accent-large-disabled",
+        "actions-inverse-success-small-enabled",
+        "actions-inverse-success-small-disabled",
+        "actions-inverse-success-default-enabled",
+        "actions-inverse-success-default-disabled",
+        "actions-inverse-success-large-enabled",
+        "actions-inverse-success-large-disabled",
+        "actions-inverse-danger-small-enabled",
+        "actions-inverse-danger-small-disabled",
+        "actions-inverse-danger-default-enabled",
+        "actions-inverse-danger-default-disabled",
+        "actions-inverse-danger-large-enabled",
+        "actions-inverse-danger-large-disabled",
+        "actions-button-warning-small-enabled",
+        "actions-inverse-warning-small-enabled",
+        "actions-button-warning-small-disabled",
+        "actions-inverse-warning-small-disabled",
+        "actions-button-warning-default-enabled",
+        "actions-inverse-warning-default-enabled",
+        "actions-button-warning-default-disabled",
+        "actions-inverse-warning-default-disabled",
+        "actions-button-warning-large-enabled",
+        "actions-inverse-warning-large-enabled",
+        "actions-button-warning-large-disabled",
+        "actions-inverse-warning-large-disabled",
+        "actions-busy",
+        "actions-split-download",
+        "groups-actions-horizontal",
+        "groups-selection-horizontal",
+        "groups-actions-vertical",
+        "groups-selection-vertical",
+        "surfaces-panel-default",
+        "surfaces-panel-inset",
+        "surfaces-panel-inverse",
+        "overlays-dialog",
+        "overlays-popover",
+        "overlays-drawer-start-modal",
+        "overlays-drawer-start-nonmodal",
+        "overlays-drawer-end-modal",
+        "overlays-drawer-end-nonmodal",
+        "navigation-skip",
+        "navigation-mixed-site-home",
+        "layouts-stack-align-start",
+        "layouts-stack-align-center",
+        "layouts-stack-align-end",
+        "layouts-cluster-default",
+        "layouts-cluster-between",
+        "layouts-cluster-start",
+        "layouts-toolbar",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "feedback-recovery-empty",
+        "feedback-recovery-no-results",
+        "feedback-recovery-error",
+        "feedback-recovery-permission",
+        "collections-card-footer",
+        "collections-card-media",
+        "collections-list-actions",
+        "composition-document",
+        "composition-form",
+        "composition-workspace",
+        "composition-multi-pane",
+        "floating-drawer-end",
+        "floating-drawer-start",
+        "floating-floating-link"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "button",
+        "a",
+        "input"
+      ],
+      "modifiers": {
+        "data-variant": [
+          "primary",
+          "secondary",
+          "quiet",
+          "accent",
+          "success",
+          "warning",
+          "danger"
+        ],
+        "data-size": [
+          "small",
+          "default",
+          "large"
+        ]
+      }
+    },
+    "bds-button-group": {
+      "variants": [
+        "actions-split-download",
+        "groups-actions-horizontal",
+        "groups-selection-horizontal",
+        "groups-segments-horizontal",
+        "groups-actions-vertical",
+        "groups-selection-vertical",
+        "groups-segments-vertical"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    "bds-callout": {
+      "variants": [
+        "surfaces-callout-info",
+        "surfaces-callout-success",
+        "surfaces-callout-warning",
+        "surfaces-callout-danger"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-tone": [
+          "info",
+          "success",
+          "warning",
+          "danger"
+        ]
+      }
+    },
+    "bds-card": {
+      "variants": [
+        "collections-card-plain",
+        "collections-card-footer",
+        "collections-card-media"
+      ],
+      "lifecycle": "experimental",
+      "children": {
+        "bds-card-body": [
+          1,
+          1
+        ],
+        "bds-card-footer": [
+          0,
+          1
+        ]
+      }
+    },
+    "bds-card-body": {
+      "variants": [
+        "collections-card-plain",
+        "collections-card-footer",
+        "collections-card-media"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-card-footer": {
+      "variants": [
+        "collections-card-footer",
+        "collections-card-media"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-choice": {
+      "variants": [
+        "forms-checkbox-default",
+        "forms-checkbox-checked",
+        "forms-checkbox-disabled",
+        "forms-radio-default",
+        "forms-radio-checked",
+        "forms-radio-disabled",
+        "forms-fieldset",
+        "forms-disabled-fieldset",
+        "forms-required-choice",
+        "forms-disabled-checked",
+        "forms-checkbox-checked-disabled",
+        "forms-radio-checked-disabled",
+        "forms-consent-required",
+        "composition-form"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "label"
+      ]
+    },
+    "bds-close": {
+      "variants": [
+        "actions-close",
+        "actions-split-download",
+        "overlays-dialog",
+        "overlays-popover",
+        "overlays-drawer-start-modal",
+        "overlays-drawer-start-nonmodal",
+        "overlays-drawer-end-modal",
+        "overlays-drawer-end-nonmodal",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-rail-sidebar",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-workspace",
+        "composition-multi-pane",
+        "floating-drawer-end",
+        "floating-drawer-start"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "button"
+      ]
+    },
+    "bds-cluster": {
+      "variants": [
+        "type-utility",
+        "navigation-masthead",
+        "navigation-footer",
+        "layouts-cluster-default",
+        "layouts-cluster-between",
+        "layouts-cluster-start",
+        "workspace-review",
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "workspace-drag-handle",
+        "composition-form"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-align": [
+          "between",
+          "start"
+        ]
+      }
+    },
+    "bds-collection": {
+      "variants": [
+        "collections-list-simple",
+        "collections-list-metadata",
+        "collections-list-actions",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "ul",
+        "ol"
+      ]
+    },
+    "bds-collection-row": {
+      "variants": [
+        "collections-list-simple",
+        "collections-list-metadata",
+        "collections-list-actions",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "li"
+      ]
+    },
+    "bds-columns": {
+      "variants": [
+        "layouts-columns-main-aside",
+        "layouts-columns-equal",
+        "layouts-compose-columns"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-ratio": [
+          "equal"
+        ]
+      }
+    },
+    "bds-contents": {
+      "variants": [
+        "layouts-document-default",
+        "layouts-document-reader",
+        "composition-document"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-copy": {
+      "variants": [
+        "type-type-comparison",
+        "type-paired-rule",
+        "prose-rule",
+        "media-native-media",
+        "actions-link-inline",
+        "actions-link-muted",
+        "actions-link-standalone",
+        "actions-link-button",
+        "actions-close",
+        "tabs-tabs-horizontal-underline",
+        "tabs-tabs-horizontal-buttons",
+        "tabs-tabs-horizontal-boxed",
+        "tabs-tabs-vertical-underline",
+        "tabs-tabs-vertical-buttons",
+        "tabs-tabs-vertical-boxed",
+        "surfaces-panel-default",
+        "surfaces-panel-inset",
+        "surfaces-panel-inverse",
+        "surfaces-callout-info",
+        "surfaces-callout-success",
+        "surfaces-callout-warning",
+        "surfaces-callout-danger",
+        "surfaces-elevation-flat",
+        "surfaces-elevation-edge",
+        "surfaces-elevation-lift",
+        "surfaces-elevation-floating",
+        "overlays-dialog",
+        "overlays-popover",
+        "overlays-drawer-start-modal",
+        "overlays-drawer-start-nonmodal",
+        "overlays-drawer-end-modal",
+        "overlays-drawer-end-nonmodal",
+        "navigation-site-navigation",
+        "navigation-masthead",
+        "navigation-skip",
+        "navigation-mixed-site-home",
+        "layouts-sidebar-layout",
+        "layouts-section",
+        "layouts-document-default",
+        "layouts-document-reader",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "workspace-lane-empty",
+        "workspace-drag-handle",
+        "data-timeline",
+        "layers-inset",
+        "layers-content",
+        "layers-raised",
+        "layers-sticky",
+        "layers-navigation",
+        "layers-scrim",
+        "layers-drawer",
+        "layers-overlay",
+        "layers-notice",
+        "layers-tooltip",
+        "layers-critical",
+        "layers-utilities",
+        "composition-document",
+        "composition-form",
+        "composition-workspace",
+        "composition-multi-pane",
+        "floating-drawer-end",
+        "floating-floating-link"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-copy-small": {
+      "variants": [
+        "type-copy-small",
+        "type-code-role",
+        "navigation-page-contents",
+        "navigation-sidebar-groups-independent",
+        "navigation-sidebar-groups-accordion",
+        "navigation-masthead",
+        "layouts-rule",
+        "layouts-section-space",
+        "layouts-compose-stack",
+        "layouts-compose-grid",
+        "layouts-compose-columns",
+        "layouts-compose-container",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "feedback-banner-info",
+        "feedback-banner-success",
+        "feedback-banner-warning",
+        "feedback-banner-danger",
+        "feedback-skeleton",
+        "feedback-recovery-empty",
+        "feedback-recovery-no-results",
+        "feedback-recovery-error",
+        "feedback-recovery-permission",
+        "collections-card-plain",
+        "collections-card-footer",
+        "collections-card-media",
+        "collections-list-simple",
+        "collections-list-metadata",
+        "collections-list-actions",
+        "collections-task-list",
+        "composition-form",
+        "composition-workspace",
+        "composition-multi-pane",
+        "floating-drawer-end",
+        "floating-drawer-start"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-dialog-title": {
+      "variants": [
+        "actions-split-download",
+        "floating-drawer-end",
+        "floating-drawer-start"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-disclosure": {
+      "variants": [
+        "disclosures-disclosure",
+        "disclosures-disclosure-inline-meta",
+        "disclosures-accordion-multiple",
+        "disclosures-accordion-exclusive",
+        "layouts-section-space"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "details"
+      ]
+    },
+    "bds-disclosure-body": {
+      "variants": [
+        "disclosures-disclosure",
+        "disclosures-disclosure-inline-meta",
+        "disclosures-accordion-multiple",
+        "disclosures-accordion-exclusive",
+        "layouts-section-space"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-doc-nav": {
+      "variants": [
+        "layouts-document-default"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-document": {
+      "variants": [
+        "layouts-document-default",
+        "layouts-document-reader",
+        "composition-document"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-layout": [
+          "reader"
+        ]
+      }
+    },
+    "bds-drag-ghost": {
+      "variants": [
+        "workspace-drag-handle"
+      ],
+      "lifecycle": "experimental",
+      "generatedBy": "bds-drag-handle"
+    },
+    "bds-drag-handle": {
+      "variants": [
+        "workspace-drag-handle"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "button"
+      ]
+    },
+    "bds-drawer": {
+      "variants": [
+        "overlays-drawer-start-modal",
+        "overlays-drawer-start-nonmodal",
+        "overlays-drawer-end-modal",
+        "overlays-drawer-end-nonmodal",
+        "floating-drawer-end",
+        "floating-drawer-start"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-side": [
+          "start",
+          "end"
+        ]
+      }
+    },
+    "bds-empty": {
+      "variants": [
+        "surfaces-empty",
+        "feedback-recovery-empty",
+        "feedback-recovery-no-results",
+        "feedback-recovery-error",
+        "feedback-recovery-permission"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-error-summary": {
+      "variants": [
+        "forms-error-summary"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-field": {
+      "variants": [
+        "forms-input-text",
+        "forms-input-email",
+        "forms-input-url",
+        "forms-input-tel",
+        "forms-input-search",
+        "forms-input-password",
+        "forms-input-number",
+        "forms-input-date",
+        "forms-input-time",
+        "forms-input-datetime-local",
+        "forms-input-month",
+        "forms-input-week",
+        "forms-input-color",
+        "forms-input-file",
+        "forms-input-range",
+        "forms-text-default",
+        "forms-text-required",
+        "forms-text-disabled",
+        "forms-text-readonly",
+        "forms-text-invalid",
+        "forms-text-hint",
+        "forms-textarea",
+        "forms-select-default",
+        "forms-select-disabled",
+        "forms-select-multiple",
+        "forms-select-listbox",
+        "forms-select-invalid",
+        "forms-select-required",
+        "forms-select-hint",
+        "forms-disabled-fieldset",
+        "forms-input-group-prefix",
+        "forms-input-group-suffix",
+        "forms-input-group-both",
+        "forms-datalist",
+        "forms-output",
+        "forms-error-summary",
+        "forms-input-group-disabled",
+        "forms-input-group-invalid",
+        "forms-field-message-hint",
+        "forms-field-message-success",
+        "forms-field-message-warning",
+        "forms-field-message-error",
+        "forms-textarea-required",
+        "forms-textarea-disabled",
+        "forms-textarea-readonly",
+        "forms-textarea-invalid",
+        "forms-file-multiple",
+        "forms-file-disabled",
+        "forms-file-required",
+        "layouts-toolbar",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "workspace-drag-handle",
+        "composition-form",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-field-error": {
+      "variants": [
+        "forms-text-invalid",
+        "forms-select-invalid",
+        "forms-error-summary"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-field-message": {
+      "variants": [
+        "forms-text-hint",
+        "forms-select-hint",
+        "forms-input-group-invalid",
+        "forms-field-message-hint",
+        "forms-field-message-success",
+        "forms-field-message-warning",
+        "forms-field-message-error",
+        "forms-textarea-invalid",
+        "forms-file-multiple",
+        "forms-file-disabled",
+        "forms-file-required",
+        "composition-form"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-tone": [
+          "hint",
+          "error",
+          "success",
+          "warning"
+        ]
+      }
+    },
+    "bds-floating-actions": {
+      "variants": [
+        "floating-drawer-end",
+        "floating-drawer-start",
+        "floating-floating-link"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-focusable": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-footer": {
+      "variants": [
+        "navigation-footer",
+        "composition-document"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-form-region": {
+      "variants": [
+        "composition-form"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-grid": {
+      "variants": [
+        "type-type-comparison",
+        "layouts-grid-default",
+        "layouts-grid-metrics",
+        "layouts-grid-cards",
+        "layouts-grid-pairs",
+        "layouts-compose-grid",
+        "layouts-compose-container",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-layout": [
+          "metrics",
+          "cards",
+          "pairs"
+        ]
+      }
+    },
+    "bds-icon-button": {
+      "variants": [
+        "actions-icon-control",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "workspace-drag-handle",
+        "composition-workspace",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "button",
+        "a"
+      ]
+    },
+    "bds-input-group": {
+      "variants": [
+        "forms-input-group-prefix",
+        "forms-input-group-suffix",
+        "forms-input-group-both",
+        "forms-input-group-disabled",
+        "forms-input-group-invalid"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-inset": {
+      "variants": [
+        "prose-inset",
+        "composition-document"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-label": {
+      "variants": [
+        "type-meta",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "workspace-rail-sidebar",
+        "workspace-review",
+        "data-metric",
+        "collections-card-plain",
+        "collections-card-footer",
+        "collections-card-media",
+        "composition-document",
+        "composition-form",
+        "composition-workspace",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-lane": {
+      "variants": [
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "workspace-lane-empty"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-drop-active": [
+          "true",
+          "false"
+        ]
+      },
+      "children": {
+        "bds-lane-header": [
+          1,
+          1
+        ],
+        "bds-lane-body": [
+          1,
+          1
+        ]
+      }
+    },
+    "bds-lane-body": {
+      "variants": [
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "workspace-lane-empty"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-lane-header": {
+      "variants": [
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "workspace-lane-empty"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-layer-group": {
+      "variants": [
+        "layers-inset",
+        "layers-content",
+        "layers-raised",
+        "layers-sticky",
+        "layers-navigation",
+        "layers-scrim",
+        "layers-drawer",
+        "layers-overlay",
+        "layers-notice",
+        "layers-tooltip",
+        "layers-critical"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-lead": {
+      "variants": [
+        "type-lead"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-link": {
+      "variants": [
+        "type-utility",
+        "prose-inline",
+        "prose-address",
+        "actions-link-inline",
+        "actions-link-muted",
+        "actions-link-standalone",
+        "actions-split-download",
+        "forms-error-summary",
+        "navigation-breadcrumbs",
+        "navigation-pagination",
+        "layouts-document-default",
+        "layouts-document-reader",
+        "app-shell-footer",
+        "workspace-review",
+        "data-summary-actions",
+        "feedback-banner-info",
+        "feedback-banner-success",
+        "feedback-banner-warning",
+        "feedback-banner-danger",
+        "collections-card-plain",
+        "collections-card-footer",
+        "collections-card-media",
+        "collections-list-simple",
+        "collections-list-metadata",
+        "collections-list-actions",
+        "collections-task-list",
+        "collections-steps-horizontal",
+        "collections-steps-vertical",
+        "floating-drawer-end",
+        "floating-drawer-start"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "a"
+      ],
+      "modifiers": {
+        "data-variant": [
+          "muted",
+          "standalone"
+        ]
+      }
+    },
+    "bds-loading": {
+      "variants": [
+        "feedback-loading"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-masthead": {
+      "variants": [
+        "navigation-masthead",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "workspace-review",
+        "composition-document",
+        "composition-form",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-media": {
+      "variants": [
+        "prose-float-start",
+        "prose-float-end",
+        "media-image-small-start-intrinsic",
+        "media-image-small-start-cover",
+        "media-image-small-start-contain",
+        "media-image-small-center-intrinsic",
+        "media-image-small-center-cover",
+        "media-image-small-center-contain",
+        "media-image-small-end-intrinsic",
+        "media-image-small-end-cover",
+        "media-image-small-end-contain",
+        "media-image-medium-start-intrinsic",
+        "media-image-medium-start-cover",
+        "media-image-medium-start-contain",
+        "media-image-medium-center-intrinsic",
+        "media-image-medium-center-cover",
+        "media-image-medium-center-contain",
+        "media-image-medium-end-intrinsic",
+        "media-image-medium-end-cover",
+        "media-image-medium-end-contain",
+        "media-image-large-start-intrinsic",
+        "media-image-large-start-cover",
+        "media-image-large-start-contain",
+        "media-image-large-center-intrinsic",
+        "media-image-large-center-cover",
+        "media-image-large-center-contain",
+        "media-image-large-end-intrinsic",
+        "media-image-large-end-cover",
+        "media-image-large-end-contain",
+        "media-image-full-start-intrinsic",
+        "media-image-full-start-cover",
+        "media-image-full-start-contain",
+        "media-image-full-center-intrinsic",
+        "media-image-full-center-cover",
+        "media-image-full-center-contain",
+        "media-image-full-end-intrinsic",
+        "media-image-full-end-cover",
+        "media-image-full-end-contain",
+        "media-portrait",
+        "media-responsive-image",
+        "media-square-center",
+        "media-square-top",
+        "media-square-bottom",
+        "collections-card-media"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-size": [
+          "small",
+          "medium",
+          "large",
+          "full"
+        ],
+        "data-align": [
+          "start",
+          "center",
+          "end"
+        ],
+        "data-fit": [
+          "cover",
+          "contain"
+        ],
+        "data-ratio": [
+          "portrait",
+          "square"
+        ],
+        "data-float": [
+          "start",
+          "end"
+        ]
+      }
+    },
+    "bds-meta": {
+      "variants": [
+        "type-meta",
+        "disclosures-disclosure-inline-meta",
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "workspace-drag-handle",
+        "data-metric",
+        "data-timeline",
+        "layers-inset",
+        "layers-content",
+        "layers-raised",
+        "layers-sticky",
+        "layers-navigation",
+        "layers-scrim",
+        "layers-drawer",
+        "layers-overlay",
+        "layers-notice",
+        "layers-tooltip",
+        "layers-critical",
+        "layers-utilities",
+        "collections-card-footer",
+        "collections-card-media",
+        "collections-steps-horizontal",
+        "collections-steps-vertical",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-metric": {
+      "variants": [
+        "data-metric"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-metric-value": {
+      "variants": [
+        "data-metric",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-muted": {
+      "variants": [
+        "type-meta",
+        "disclosures-disclosure-inline-meta",
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "layers-utilities"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-nav": {
+      "variants": [
+        "navigation-site-navigation",
+        "navigation-navigation",
+        "navigation-masthead",
+        "navigation-mixed-site-home",
+        "app-shell-shell-section",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "nav",
+        "ul"
+      ]
+    },
+    "bds-nav-group": {
+      "variants": [
+        "navigation-side-navigation",
+        "navigation-sidebar-groups-independent",
+        "navigation-sidebar-groups-accordion",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "details"
+      ]
+    },
+    "bds-nav-heading": {
+      "variants": [
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-nav-icon": {
+      "variants": [
+        "navigation-side-navigation",
+        "navigation-sidebar-groups-independent",
+        "navigation-sidebar-groups-accordion",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-nav-label": {
+      "variants": [
+        "navigation-side-navigation",
+        "navigation-sidebar-groups-independent",
+        "navigation-sidebar-groups-accordion",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-notice": {
+      "variants": [
+        "data-notice"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-nowrap": {
+      "variants": [
+        "layers-utilities"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-overlay-heading": {
+      "variants": [
+        "actions-close",
+        "actions-split-download",
+        "overlays-dialog",
+        "overlays-popover",
+        "overlays-drawer-start-modal",
+        "overlays-drawer-start-nonmodal",
+        "overlays-drawer-end-modal",
+        "overlays-drawer-end-nonmodal",
+        "floating-drawer-end",
+        "floating-drawer-start"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-page": {
+      "variants": [
+        "navigation-site-navigation",
+        "navigation-mixed-site-home",
+        "layouts-page",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-review",
+        "composition-document",
+        "composition-form",
+        "composition-workspace",
+        "floating-drawer-end",
+        "floating-drawer-start",
+        "floating-floating-link"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-page-contents": {
+      "variants": [
+        "navigation-page-contents"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "details"
+      ]
+    },
+    "bds-page-tabs": {
+      "variants": [
+        "tabs-page-tabs-horizontal",
+        "tabs-page-tabs-vertical"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "ul",
+        "ol",
+        "nav"
+      ],
+      "modifiers": {
+        "data-orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    "bds-pagination": {
+      "variants": [
+        "navigation-pagination"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-pane": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "aside",
+        "main"
+      ],
+      "modifiers": {
+        "data-side": [
+          "start",
+          "end"
+        ]
+      },
+      "children": {
+        "bds-pane-header": [
+          1,
+          1
+        ],
+        "bds-scroll-region": [
+          1,
+          1
+        ],
+        "bds-pane-footer": [
+          0,
+          1
+        ]
+      }
+    },
+    "bds-pane-dialog": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "dialog"
+      ],
+      "generatedBy": "bds-workspace"
+    },
+    "bds-pane-footer": {
+      "variants": [
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-pane-header": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-pane-launcher": {
+      "variants": [
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "button"
+      ]
+    },
+    "bds-pane-toggle": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-start-pane",
+        "workspace-sidebars",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "button"
+      ]
+    },
+    "bds-panel": {
+      "variants": [
+        "actions-inverse-primary",
+        "actions-inverse-secondary",
+        "actions-inverse-quiet",
+        "actions-inverse-accent",
+        "actions-inverse-success",
+        "actions-inverse-danger",
+        "actions-inverse-primary-small-enabled",
+        "actions-inverse-primary-small-disabled",
+        "actions-inverse-primary-default-enabled",
+        "actions-inverse-primary-default-disabled",
+        "actions-inverse-primary-large-enabled",
+        "actions-inverse-primary-large-disabled",
+        "actions-inverse-secondary-small-enabled",
+        "actions-inverse-secondary-small-disabled",
+        "actions-inverse-secondary-default-enabled",
+        "actions-inverse-secondary-default-disabled",
+        "actions-inverse-secondary-large-enabled",
+        "actions-inverse-secondary-large-disabled",
+        "actions-inverse-quiet-small-enabled",
+        "actions-inverse-quiet-small-disabled",
+        "actions-inverse-quiet-default-enabled",
+        "actions-inverse-quiet-default-disabled",
+        "actions-inverse-quiet-large-enabled",
+        "actions-inverse-quiet-large-disabled",
+        "actions-inverse-accent-small-enabled",
+        "actions-inverse-accent-small-disabled",
+        "actions-inverse-accent-default-enabled",
+        "actions-inverse-accent-default-disabled",
+        "actions-inverse-accent-large-enabled",
+        "actions-inverse-accent-large-disabled",
+        "actions-inverse-success-small-enabled",
+        "actions-inverse-success-small-disabled",
+        "actions-inverse-success-default-enabled",
+        "actions-inverse-success-default-disabled",
+        "actions-inverse-success-large-enabled",
+        "actions-inverse-success-large-disabled",
+        "actions-inverse-danger-small-enabled",
+        "actions-inverse-danger-small-disabled",
+        "actions-inverse-danger-default-enabled",
+        "actions-inverse-danger-default-disabled",
+        "actions-inverse-danger-large-enabled",
+        "actions-inverse-danger-large-disabled",
+        "actions-inverse-warning-small-enabled",
+        "actions-inverse-warning-small-disabled",
+        "actions-inverse-warning-default-enabled",
+        "actions-inverse-warning-default-disabled",
+        "actions-inverse-warning-large-enabled",
+        "actions-inverse-warning-large-disabled",
+        "surfaces-panel-default",
+        "surfaces-panel-inset",
+        "surfaces-panel-inverse",
+        "surfaces-elevation-flat",
+        "surfaces-elevation-edge",
+        "surfaces-elevation-lift",
+        "surfaces-elevation-floating",
+        "layouts-stack-xs",
+        "layouts-stack-sm",
+        "layouts-stack-default",
+        "layouts-stack-lg",
+        "layouts-stack-section",
+        "layouts-grid-default",
+        "layouts-grid-metrics",
+        "layouts-grid-cards",
+        "layouts-grid-pairs",
+        "layouts-columns-main-aside",
+        "layouts-columns-equal",
+        "layouts-page",
+        "layouts-compose-stack",
+        "layouts-compose-grid",
+        "layouts-compose-columns",
+        "layouts-compose-container",
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "layers-inset",
+        "layers-content",
+        "layers-raised",
+        "layers-sticky",
+        "layers-navigation",
+        "layers-scrim",
+        "layers-drawer",
+        "layers-overlay",
+        "layers-notice",
+        "layers-tooltip",
+        "layers-critical",
+        "composition-form",
+        "composition-workspace",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-tone": [
+          "inverse",
+          "inset"
+        ]
+      }
+    },
+    "bds-popover": {
+      "variants": [
+        "overlays-popover"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-prose": {
+      "variants": [
+        "type-reading",
+        "prose-inline",
+        "prose-lists",
+        "prose-definitions",
+        "prose-quotation",
+        "prose-inset",
+        "prose-float-start",
+        "prose-float-end",
+        "layouts-sidebar-layout",
+        "layouts-document-default",
+        "layouts-document-reader",
+        "workspace-review",
+        "composition-document"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-rail": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "nav"
+      ]
+    },
+    "bds-rule": {
+      "variants": [
+        "layouts-rule"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-scroll-region": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-section": {
+      "variants": [
+        "layouts-section",
+        "layouts-section-space"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-boundary": [
+          "space"
+        ]
+      }
+    },
+    "bds-segment": {
+      "variants": [
+        "groups-segments-horizontal",
+        "groups-segments-vertical"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "label"
+      ]
+    },
+    "bds-side-nav": {
+      "variants": [
+        "navigation-page-contents",
+        "navigation-side-navigation",
+        "navigation-sidebar-groups-independent",
+        "navigation-sidebar-groups-accordion",
+        "layouts-sidebar-layout",
+        "layouts-document-default",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-rail-sidebar",
+        "workspace-start-pane",
+        "workspace-sidebars",
+        "composition-document",
+        "composition-workspace",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "ul"
+      ]
+    },
+    "bds-sidebar": {
+      "variants": [
+        "layouts-sidebar-layout"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-sidebar-dialog": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "dialog"
+      ],
+      "generatedBy": "bds-app-shell"
+    },
+    "bds-sidebar-footer": {
+      "variants": [
+        "app-shell-footer"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-sidebar-heading": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-sidebar-title": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-sidebar-tools": {
+      "variants": [
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-site-header": {
+      "variants": [
+        "navigation-site-navigation",
+        "navigation-mixed-site-home",
+        "app-shell-shell-section",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-skeleton": {
+      "variants": [
+        "feedback-skeleton"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-skip": {
+      "variants": [
+        "navigation-skip",
+        "navigation-mixed-site-home",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-document",
+        "composition-form",
+        "composition-workspace",
+        "composition-multi-pane",
+        "floating-drawer-end"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-spinner": {
+      "variants": [
+        "actions-busy",
+        "feedback-loading"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-sr-only": {
+      "variants": [
+        "data-summary-actions",
+        "layers-utilities"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-stack": {
+      "variants": [
+        "type-utility",
+        "type-code-role",
+        "type-meta",
+        "type-paired-rule",
+        "prose-rule",
+        "media-native-media",
+        "actions-close",
+        "actions-inverse-primary",
+        "actions-inverse-secondary",
+        "actions-inverse-quiet",
+        "actions-inverse-accent",
+        "actions-inverse-success",
+        "actions-inverse-danger",
+        "actions-inverse-primary-small-enabled",
+        "actions-inverse-primary-small-disabled",
+        "actions-inverse-primary-default-enabled",
+        "actions-inverse-primary-default-disabled",
+        "actions-inverse-primary-large-enabled",
+        "actions-inverse-primary-large-disabled",
+        "actions-inverse-secondary-small-enabled",
+        "actions-inverse-secondary-small-disabled",
+        "actions-inverse-secondary-default-enabled",
+        "actions-inverse-secondary-default-disabled",
+        "actions-inverse-secondary-large-enabled",
+        "actions-inverse-secondary-large-disabled",
+        "actions-inverse-quiet-small-enabled",
+        "actions-inverse-quiet-small-disabled",
+        "actions-inverse-quiet-default-enabled",
+        "actions-inverse-quiet-default-disabled",
+        "actions-inverse-quiet-large-enabled",
+        "actions-inverse-quiet-large-disabled",
+        "actions-inverse-accent-small-enabled",
+        "actions-inverse-accent-small-disabled",
+        "actions-inverse-accent-default-enabled",
+        "actions-inverse-accent-default-disabled",
+        "actions-inverse-accent-large-enabled",
+        "actions-inverse-accent-large-disabled",
+        "actions-inverse-success-small-enabled",
+        "actions-inverse-success-small-disabled",
+        "actions-inverse-success-default-enabled",
+        "actions-inverse-success-default-disabled",
+        "actions-inverse-success-large-enabled",
+        "actions-inverse-success-large-disabled",
+        "actions-inverse-danger-small-enabled",
+        "actions-inverse-danger-small-disabled",
+        "actions-inverse-danger-default-enabled",
+        "actions-inverse-danger-default-disabled",
+        "actions-inverse-danger-large-enabled",
+        "actions-inverse-danger-large-disabled",
+        "actions-split-download",
+        "forms-error-summary",
+        "surfaces-panel-default",
+        "surfaces-panel-inset",
+        "surfaces-panel-inverse",
+        "surfaces-callout-info",
+        "surfaces-callout-success",
+        "surfaces-callout-warning",
+        "surfaces-callout-danger",
+        "surfaces-empty",
+        "overlays-dialog",
+        "overlays-popover",
+        "overlays-drawer-start-modal",
+        "overlays-drawer-start-nonmodal",
+        "overlays-drawer-end-modal",
+        "overlays-drawer-end-nonmodal",
+        "navigation-site-navigation",
+        "navigation-page-contents",
+        "navigation-side-navigation",
+        "navigation-sidebar-groups-independent",
+        "navigation-sidebar-groups-accordion",
+        "navigation-mixed-site-home",
+        "layouts-rule",
+        "layouts-stack-xs",
+        "layouts-stack-sm",
+        "layouts-stack-default",
+        "layouts-stack-lg",
+        "layouts-stack-section",
+        "layouts-stack-align-start",
+        "layouts-stack-align-center",
+        "layouts-stack-align-end",
+        "layouts-section",
+        "layouts-section-space",
+        "layouts-page",
+        "layouts-compose-stack",
+        "layouts-compose-columns",
+        "app-shell-footer",
+        "app-shell-shell-basic",
+        "app-shell-shell-section",
+        "app-shell-shell-expanded",
+        "app-shell-shell-collapsed",
+        "app-shell-shell-hidden",
+        "app-shell-shell-independent",
+        "app-shell-shell-accordion",
+        "app-shell-shell-subpages",
+        "app-shell-mixed-site-library",
+        "app-shell-mixed-site-preparing",
+        "app-shell-mixed-site-reviewing",
+        "workspace-rail-sidebar",
+        "workspace-review",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "data-metric",
+        "extensions-chart-extension",
+        "layers-utilities",
+        "feedback-banner-info",
+        "feedback-banner-success",
+        "feedback-banner-warning",
+        "feedback-banner-danger",
+        "feedback-recovery-empty",
+        "feedback-recovery-no-results",
+        "feedback-recovery-error",
+        "feedback-recovery-permission",
+        "collections-card-plain",
+        "collections-card-footer",
+        "collections-card-media",
+        "composition-document",
+        "composition-form",
+        "composition-workspace",
+        "composition-multi-pane",
+        "floating-drawer-end",
+        "floating-drawer-start",
+        "floating-floating-link"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-space": [
+          "xs",
+          "sm",
+          "lg",
+          "section"
+        ],
+        "data-align": [
+          "start",
+          "center",
+          "end"
+        ]
+      }
+    },
+    "bds-steps": {
+      "variants": [
+        "collections-steps-horizontal",
+        "collections-steps-vertical"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "ol"
+      ],
+      "modifiers": {
+        "data-orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    "bds-summary-list": {
+      "variants": [
+        "data-summary-list",
+        "data-summary-actions",
+        "extensions-chart-extension"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "dl"
+      ],
+      "modifiers": {
+        "data-actions": [
+          ""
+        ]
+      }
+    },
+    "bds-summary-row": {
+      "variants": [
+        "data-summary-list",
+        "data-summary-actions",
+        "extensions-chart-extension"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "div"
+      ]
+    },
+    "bds-switch": {
+      "variants": [
+        "forms-switch-off-enabled",
+        "forms-switch-off-disabled",
+        "forms-switch-on-enabled",
+        "forms-switch-on-disabled",
+        "composition-form"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "label"
+      ],
+      "children": {
+        "bds-switch-track": [
+          1,
+          1
+        ]
+      }
+    },
+    "bds-switch-track": {
+      "variants": [
+        "forms-switch-off-enabled",
+        "forms-switch-off-disabled",
+        "forms-switch-on-enabled",
+        "forms-switch-on-disabled",
+        "composition-form"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-tab-list": {
+      "variants": [
+        "tabs-tabs-horizontal-underline",
+        "tabs-tabs-horizontal-buttons",
+        "tabs-tabs-horizontal-boxed",
+        "tabs-tabs-vertical-underline",
+        "tabs-tabs-vertical-buttons",
+        "tabs-tabs-vertical-boxed"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "nav",
+        "div"
+      ]
+    },
+    "bds-table": {
+      "variants": [
+        "data-table"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "table"
+      ]
+    },
+    "bds-table-region": {
+      "variants": [
+        "data-table"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-tabs": {
+      "variants": [
+        "tabs-tabs-horizontal-underline",
+        "tabs-tabs-horizontal-buttons",
+        "tabs-tabs-horizontal-boxed",
+        "tabs-tabs-vertical-underline",
+        "tabs-tabs-vertical-buttons",
+        "tabs-tabs-vertical-boxed"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "data-style": [
+          "underline",
+          "buttons",
+          "boxed"
+        ]
+      },
+      "children": {
+        "bds-tab-list": [
+          1,
+          1
+        ]
+      }
+    },
+    "bds-tag": {
+      "variants": [
+        "layouts-stack-align-start",
+        "layouts-stack-align-center",
+        "layouts-stack-align-end",
+        "layouts-cluster-default",
+        "layouts-cluster-between",
+        "layouts-cluster-start",
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "workspace-lane-empty",
+        "data-table",
+        "data-tag-default",
+        "data-tag-info",
+        "data-tag-success",
+        "data-tag-warning",
+        "data-tag-danger",
+        "collections-list-metadata",
+        "collections-list-actions",
+        "collections-task-list",
+        "composition-workspace"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-tone": [
+          "info",
+          "success",
+          "warning",
+          "danger"
+        ]
+      }
+    },
+    "bds-task-list": {
+      "variants": [
+        "collections-task-list"
+      ],
+      "lifecycle": "experimental",
+      "elements": [
+        "ol"
+      ]
+    },
+    "bds-timeline": {
+      "variants": [
+        "data-timeline"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-title-display": {
+      "variants": [
+        "type-display"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-title-rule": {
+      "variants": [
+        "type-paired-rule"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-toolbar": {
+      "variants": [
+        "layouts-toolbar"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-ui": {
+      "variants": [
+        "type-control-copy",
+        "layouts-grid-default",
+        "layouts-grid-metrics",
+        "layouts-grid-cards",
+        "layouts-grid-pairs"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-utility": {
+      "variants": [
+        "type-utility",
+        "type-code-role",
+        "app-shell-footer",
+        "workspace-review"
+      ],
+      "lifecycle": "experimental"
+    },
+    "bds-work-card": {
+      "variants": [
+        "workspace-lane-default",
+        "workspace-lane-active",
+        "workspace-drag-handle"
+      ],
+      "lifecycle": "experimental",
+      "modifiers": {
+        "data-drag-source": [
+          "true",
+          "false"
+        ]
+      }
+    },
+    "bds-workspace": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "children": {
+        "bds-rail": [
+          0,
+          1
+        ],
+        "bds-pane": [
+          1,
+          3
+        ]
+      }
+    },
+    "bds-workspace-unit": {
+      "variants": [
+        "workspace-rail-sidebar",
+        "workspace-rail",
+        "workspace-start-pane",
+        "workspace-end-pane",
+        "workspace-sidebars",
+        "workspace-rail-tool",
+        "composition-multi-pane"
+      ],
+      "lifecycle": "experimental",
+      "generatedBy": "bds-workspace"
+    }
+  },
+  "variants": {
+    "type-display": {
+      "classes": [
+        "bds-title-display"
+      ],
+      "reference": "./reference/type.html#type-display",
+      "requires": [],
+      "group": "type"
+    },
+    "type-reading": {
+      "classes": [
+        "bds-prose"
+      ],
+      "reference": "./reference/type.html#type-reading",
+      "requires": [],
+      "group": "type"
+    },
+    "type-copy-small": {
+      "classes": [
+        "bds-copy-small"
+      ],
+      "reference": "./reference/type.html#type-copy-small",
+      "requires": [],
+      "group": "type"
+    },
+    "type-utility": {
+      "classes": [
+        "bds-cluster",
+        "bds-link",
+        "bds-stack",
+        "bds-utility"
+      ],
+      "reference": "./reference/type.html#type-utility",
+      "requires": [],
+      "group": "type"
+    },
+    "type-code-role": {
+      "classes": [
+        "bds-copy-small",
+        "bds-stack",
+        "bds-utility"
+      ],
+      "reference": "./reference/type.html#type-code-role",
+      "requires": [],
+      "group": "type"
+    },
+    "type-control-copy": {
+      "classes": [
+        "bds-ui"
+      ],
+      "reference": "./reference/type.html#type-control-copy",
+      "requires": [],
+      "group": "type"
+    },
+    "type-type-comparison": {
+      "classes": [
+        "bds-copy",
+        "bds-grid"
+      ],
+      "reference": "./reference/type.html#type-type-comparison",
+      "requires": [],
+      "group": "type"
+    },
+    "type-lead": {
+      "classes": [
+        "bds-lead"
+      ],
+      "reference": "./reference/type.html#type-lead",
+      "requires": [],
+      "group": "type"
+    },
+    "type-meta": {
+      "classes": [
+        "bds-label",
+        "bds-meta",
+        "bds-muted",
+        "bds-stack"
+      ],
+      "reference": "./reference/type.html#type-meta",
+      "requires": [],
+      "group": "type"
+    },
+    "type-heading-1": {
+      "classes": [],
+      "reference": "./reference/type.html#type-heading-1",
+      "requires": [],
+      "group": "type"
+    },
+    "type-heading-2": {
+      "classes": [],
+      "reference": "./reference/type.html#type-heading-2",
+      "requires": [],
+      "group": "type"
+    },
+    "type-heading-3": {
+      "classes": [],
+      "reference": "./reference/type.html#type-heading-3",
+      "requires": [],
+      "group": "type"
+    },
+    "type-heading-4": {
+      "classes": [],
+      "reference": "./reference/type.html#type-heading-4",
+      "requires": [],
+      "group": "type"
+    },
+    "type-heading-5": {
+      "classes": [],
+      "reference": "./reference/type.html#type-heading-5",
+      "requires": [],
+      "group": "type"
+    },
+    "type-heading-6": {
+      "classes": [],
+      "reference": "./reference/type.html#type-heading-6",
+      "requires": [],
+      "group": "type"
+    },
+    "type-paired-rule": {
+      "classes": [
+        "bds-copy",
+        "bds-stack",
+        "bds-title-rule"
+      ],
+      "reference": "./reference/type.html#type-paired-rule",
+      "requires": [],
+      "group": "type"
+    },
+    "prose-inline": {
+      "classes": [
+        "bds-link",
+        "bds-prose"
+      ],
+      "reference": "./reference/prose.html#prose-inline",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-lists": {
+      "classes": [
+        "bds-prose"
+      ],
+      "reference": "./reference/prose.html#prose-lists",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-definitions": {
+      "classes": [
+        "bds-prose"
+      ],
+      "reference": "./reference/prose.html#prose-definitions",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-quotation": {
+      "classes": [
+        "bds-prose"
+      ],
+      "reference": "./reference/prose.html#prose-quotation",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-code": {
+      "classes": [],
+      "reference": "./reference/prose.html#prose-code",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-address": {
+      "classes": [
+        "bds-link"
+      ],
+      "reference": "./reference/prose.html#prose-address",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-rule": {
+      "classes": [
+        "bds-copy",
+        "bds-stack"
+      ],
+      "reference": "./reference/prose.html#prose-rule",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-inset": {
+      "classes": [
+        "bds-inset",
+        "bds-prose"
+      ],
+      "reference": "./reference/prose.html#prose-inset",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-float-start": {
+      "classes": [
+        "bds-media",
+        "bds-prose"
+      ],
+      "reference": "./reference/prose.html#prose-float-start",
+      "requires": [],
+      "group": "prose"
+    },
+    "prose-float-end": {
+      "classes": [
+        "bds-media",
+        "bds-prose"
+      ],
+      "reference": "./reference/prose.html#prose-float-end",
+      "requires": [],
+      "group": "prose"
+    },
+    "media-image-small-start-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-start-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-start-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-start-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-start-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-start-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-center-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-center-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-center-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-center-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-center-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-center-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-end-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-end-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-end-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-end-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-small-end-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-small-end-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-start-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-start-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-start-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-start-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-start-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-start-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-center-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-center-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-center-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-center-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-center-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-center-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-end-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-end-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-end-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-end-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-medium-end-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-medium-end-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-start-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-start-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-start-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-start-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-start-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-start-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-center-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-center-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-center-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-center-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-center-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-center-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-end-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-end-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-end-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-end-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-large-end-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-large-end-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-start-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-start-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-start-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-start-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-start-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-start-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-center-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-center-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-center-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-center-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-center-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-center-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-end-intrinsic": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-end-intrinsic",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-end-cover": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-end-cover",
+      "requires": [],
+      "group": "media"
+    },
+    "media-image-full-end-contain": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-image-full-end-contain",
+      "requires": [],
+      "group": "media"
+    },
+    "media-portrait": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-portrait",
+      "requires": [],
+      "group": "media"
+    },
+    "media-responsive-image": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-responsive-image",
+      "requires": [],
+      "group": "media"
+    },
+    "media-native-media": {
+      "classes": [
+        "bds-copy",
+        "bds-stack"
+      ],
+      "reference": "./reference/media.html#media-native-media",
+      "requires": [],
+      "group": "media"
+    },
+    "media-square-center": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-square-center",
+      "requires": [],
+      "group": "media"
+    },
+    "media-square-top": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-square-top",
+      "requires": [],
+      "group": "media"
+    },
+    "media-square-bottom": {
+      "classes": [
+        "bds-media"
+      ],
+      "reference": "./reference/media.html#media-square-bottom",
+      "requires": [],
+      "group": "media"
+    },
+    "actions-button-primary-small-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-primary-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-primary-small-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-primary-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-primary-default-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-primary-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-primary-default-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-primary-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-primary-large-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-primary-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-primary-large-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-primary-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-secondary-small-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-secondary-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-secondary-small-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-secondary-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-secondary-default-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-secondary-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-secondary-default-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-secondary-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-secondary-large-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-secondary-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-secondary-large-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-secondary-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-quiet-small-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-quiet-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-quiet-small-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-quiet-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-quiet-default-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-quiet-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-quiet-default-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-quiet-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-quiet-large-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-quiet-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-quiet-large-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-quiet-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-accent-small-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-accent-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-accent-small-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-accent-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-accent-default-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-accent-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-accent-default-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-accent-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-accent-large-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-accent-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-accent-large-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-accent-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-success-small-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-success-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-success-small-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-success-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-success-default-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-success-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-success-default-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-success-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-success-large-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-success-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-success-large-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-success-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-danger-small-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-danger-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-danger-small-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-danger-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-danger-default-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-danger-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-danger-default-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-danger-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-danger-large-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-danger-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-danger-large-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-danger-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-link-inline": {
+      "classes": [
+        "bds-copy",
+        "bds-link"
+      ],
+      "reference": "./reference/actions.html#actions-link-inline",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-link-muted": {
+      "classes": [
+        "bds-copy",
+        "bds-link"
+      ],
+      "reference": "./reference/actions.html#actions-link-muted",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-link-standalone": {
+      "classes": [
+        "bds-copy",
+        "bds-link"
+      ],
+      "reference": "./reference/actions.html#actions-link-standalone",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-link-button": {
+      "classes": [
+        "bds-button",
+        "bds-copy"
+      ],
+      "reference": "./reference/actions.html#actions-link-button",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-close": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-overlay-heading",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-close",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-icon-control": {
+      "classes": [
+        "bds-icon-button"
+      ],
+      "reference": "./reference/actions.html#actions-icon-control",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-primary": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-primary",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-secondary": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-secondary",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-quiet": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-quiet",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-accent": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-accent",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-success": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-success",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-danger": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-danger",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-primary-small-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-primary-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-primary-small-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-primary-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-primary-default-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-primary-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-primary-default-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-primary-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-primary-large-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-primary-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-primary-large-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-primary-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-secondary-small-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-secondary-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-secondary-small-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-secondary-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-secondary-default-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-secondary-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-secondary-default-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-secondary-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-secondary-large-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-secondary-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-secondary-large-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-secondary-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-quiet-small-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-quiet-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-quiet-small-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-quiet-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-quiet-default-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-quiet-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-quiet-default-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-quiet-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-quiet-large-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-quiet-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-quiet-large-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-quiet-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-accent-small-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-accent-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-accent-small-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-accent-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-accent-default-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-accent-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-accent-default-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-accent-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-accent-large-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-accent-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-accent-large-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-accent-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-success-small-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-success-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-success-small-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-success-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-success-default-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-success-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-success-default-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-success-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-success-large-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-success-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-success-large-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-success-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-danger-small-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-danger-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-danger-small-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-danger-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-danger-default-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-danger-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-danger-default-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-danger-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-danger-large-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-danger-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-danger-large-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-danger-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-warning-small-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-warning-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-warning-small-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-warning-small-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-warning-small-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-warning-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-warning-small-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-warning-small-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-warning-default-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-warning-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-warning-default-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-warning-default-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-warning-default-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-warning-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-warning-default-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-warning-default-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-warning-large-enabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-warning-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-warning-large-enabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-warning-large-enabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-button-warning-large-disabled": {
+      "classes": [
+        "bds-button"
+      ],
+      "reference": "./reference/actions.html#actions-button-warning-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-inverse-warning-large-disabled": {
+      "classes": [
+        "bds-button",
+        "bds-panel"
+      ],
+      "reference": "./reference/actions.html#actions-inverse-warning-large-disabled",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-busy": {
+      "classes": [
+        "bds-button",
+        "bds-spinner"
+      ],
+      "reference": "./reference/actions.html#actions-busy",
+      "requires": [],
+      "group": "actions"
+    },
+    "actions-split-download": {
+      "classes": [
+        "bds-action-list",
+        "bds-action-popover",
+        "bds-button",
+        "bds-button-group",
+        "bds-close",
+        "bds-dialog-title",
+        "bds-link",
+        "bds-overlay-heading",
+        "bds-stack"
+      ],
+      "reference": "./reference/actions.html#actions-split-download",
+      "requires": [],
+      "group": "actions"
+    },
+    "forms-input-text": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-text",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-email": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-email",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-url": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-url",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-tel": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-tel",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-search": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-search",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-password": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-password",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-number": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-number",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-date": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-date",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-time": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-time",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-datetime-local": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-datetime-local",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-month": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-month",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-week": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-week",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-color": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-color",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-file": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-file",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-range": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-input-range",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-text-default": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-text-default",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-text-required": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-text-required",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-text-disabled": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-text-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-text-readonly": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-text-readonly",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-text-invalid": {
+      "classes": [
+        "bds-field",
+        "bds-field-error"
+      ],
+      "reference": "./reference/forms.html#forms-text-invalid",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-text-hint": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-text-hint",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-textarea": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-textarea",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-select-default": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-select-default",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-select-disabled": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-select-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-select-multiple": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-select-multiple",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-select-listbox": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-select-listbox",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-select-invalid": {
+      "classes": [
+        "bds-field",
+        "bds-field-error"
+      ],
+      "reference": "./reference/forms.html#forms-select-invalid",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-select-required": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-select-required",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-select-hint": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-select-hint",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-checkbox-default": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-checkbox-default",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-checkbox-checked": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-checkbox-checked",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-checkbox-disabled": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-checkbox-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-radio-default": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-radio-default",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-radio-checked": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-radio-checked",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-radio-disabled": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-radio-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-fieldset": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-fieldset",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-disabled-fieldset": {
+      "classes": [
+        "bds-choice",
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-disabled-fieldset",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-prefix": {
+      "classes": [
+        "bds-field",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-prefix",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-suffix": {
+      "classes": [
+        "bds-field",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-suffix",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-both": {
+      "classes": [
+        "bds-field",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-both",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-datalist": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-datalist",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-output": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-output",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-error-summary": {
+      "classes": [
+        "bds-error-summary",
+        "bds-field",
+        "bds-field-error",
+        "bds-link",
+        "bds-stack"
+      ],
+      "reference": "./reference/forms.html#forms-error-summary",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-button": {
+      "classes": [],
+      "reference": "./reference/forms.html#forms-input-button",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-submit": {
+      "classes": [],
+      "reference": "./reference/forms.html#forms-input-submit",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-reset": {
+      "classes": [],
+      "reference": "./reference/forms.html#forms-input-reset",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-required-choice": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-required-choice",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-disabled-checked": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-disabled-checked",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-disabled": {
+      "classes": [
+        "bds-field",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-input-group-invalid": {
+      "classes": [
+        "bds-field",
+        "bds-field-message",
+        "bds-input-group"
+      ],
+      "reference": "./reference/forms.html#forms-input-group-invalid",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-switch-off-enabled": {
+      "classes": [
+        "bds-switch",
+        "bds-switch-track"
+      ],
+      "reference": "./reference/forms.html#forms-switch-off-enabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-switch-off-disabled": {
+      "classes": [
+        "bds-switch",
+        "bds-switch-track"
+      ],
+      "reference": "./reference/forms.html#forms-switch-off-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-switch-on-enabled": {
+      "classes": [
+        "bds-switch",
+        "bds-switch-track"
+      ],
+      "reference": "./reference/forms.html#forms-switch-on-enabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-switch-on-disabled": {
+      "classes": [
+        "bds-switch",
+        "bds-switch-track"
+      ],
+      "reference": "./reference/forms.html#forms-switch-on-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-field-message-hint": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-field-message-hint",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-field-message-success": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-field-message-success",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-field-message-warning": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-field-message-warning",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-field-message-error": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-field-message-error",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-textarea-required": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-textarea-required",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-textarea-disabled": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-textarea-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-textarea-readonly": {
+      "classes": [
+        "bds-field"
+      ],
+      "reference": "./reference/forms.html#forms-textarea-readonly",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-textarea-invalid": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-textarea-invalid",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-file-multiple": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-file-multiple",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-file-disabled": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-file-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-file-required": {
+      "classes": [
+        "bds-field",
+        "bds-field-message"
+      ],
+      "reference": "./reference/forms.html#forms-file-required",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-checkbox-checked-disabled": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-checkbox-checked-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-radio-checked-disabled": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-radio-checked-disabled",
+      "requires": [],
+      "group": "forms"
+    },
+    "forms-consent-required": {
+      "classes": [
+        "bds-choice"
+      ],
+      "reference": "./reference/forms.html#forms-consent-required",
+      "requires": [],
+      "group": "forms"
+    },
+    "groups-actions-horizontal": {
+      "classes": [
+        "bds-button",
+        "bds-button-group"
+      ],
+      "reference": "./reference/groups.html#groups-actions-horizontal",
+      "requires": [],
+      "group": "groups"
+    },
+    "groups-selection-horizontal": {
+      "classes": [
+        "bds-button",
+        "bds-button-group"
+      ],
+      "reference": "./reference/groups.html#groups-selection-horizontal",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "groups"
+    },
+    "groups-segments-horizontal": {
+      "classes": [
+        "bds-button-group",
+        "bds-segment"
+      ],
+      "reference": "./reference/groups.html#groups-segments-horizontal",
+      "requires": [],
+      "group": "groups"
+    },
+    "groups-actions-vertical": {
+      "classes": [
+        "bds-button",
+        "bds-button-group"
+      ],
+      "reference": "./reference/groups.html#groups-actions-vertical",
+      "requires": [],
+      "group": "groups"
+    },
+    "groups-selection-vertical": {
+      "classes": [
+        "bds-button",
+        "bds-button-group"
+      ],
+      "reference": "./reference/groups.html#groups-selection-vertical",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "groups"
+    },
+    "groups-segments-vertical": {
+      "classes": [
+        "bds-button-group",
+        "bds-segment"
+      ],
+      "reference": "./reference/groups.html#groups-segments-vertical",
+      "requires": [],
+      "group": "groups"
+    },
+    "tabs-tabs-horizontal-underline": {
+      "classes": [
+        "bds-copy",
+        "bds-tab-list",
+        "bds-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-tabs-horizontal-underline",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "tabs"
+    },
+    "tabs-tabs-horizontal-buttons": {
+      "classes": [
+        "bds-copy",
+        "bds-tab-list",
+        "bds-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-tabs-horizontal-buttons",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "tabs"
+    },
+    "tabs-tabs-horizontal-boxed": {
+      "classes": [
+        "bds-copy",
+        "bds-tab-list",
+        "bds-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-tabs-horizontal-boxed",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "tabs"
+    },
+    "tabs-tabs-vertical-underline": {
+      "classes": [
+        "bds-copy",
+        "bds-tab-list",
+        "bds-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-tabs-vertical-underline",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "tabs"
+    },
+    "tabs-tabs-vertical-buttons": {
+      "classes": [
+        "bds-copy",
+        "bds-tab-list",
+        "bds-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-tabs-vertical-buttons",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "tabs"
+    },
+    "tabs-tabs-vertical-boxed": {
+      "classes": [
+        "bds-copy",
+        "bds-tab-list",
+        "bds-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-tabs-vertical-boxed",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "tabs"
+    },
+    "tabs-page-tabs-horizontal": {
+      "classes": [
+        "bds-page-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-page-tabs-horizontal",
+      "requires": [],
+      "group": "tabs"
+    },
+    "tabs-page-tabs-vertical": {
+      "classes": [
+        "bds-page-tabs"
+      ],
+      "reference": "./reference/tabs.html#tabs-page-tabs-vertical",
+      "requires": [],
+      "group": "tabs"
+    },
+    "disclosures-disclosure": {
+      "classes": [
+        "bds-disclosure",
+        "bds-disclosure-body"
+      ],
+      "reference": "./reference/disclosures.html#disclosures-disclosure",
+      "requires": [],
+      "group": "disclosures"
+    },
+    "disclosures-disclosure-inline-meta": {
+      "classes": [
+        "bds-disclosure",
+        "bds-disclosure-body",
+        "bds-meta",
+        "bds-muted"
+      ],
+      "reference": "./reference/disclosures.html#disclosures-disclosure-inline-meta",
+      "requires": [],
+      "group": "disclosures"
+    },
+    "disclosures-accordion-multiple": {
+      "classes": [
+        "bds-accordion",
+        "bds-disclosure",
+        "bds-disclosure-body"
+      ],
+      "reference": "./reference/disclosures.html#disclosures-accordion-multiple",
+      "requires": [],
+      "group": "disclosures"
+    },
+    "disclosures-accordion-exclusive": {
+      "classes": [
+        "bds-accordion",
+        "bds-disclosure",
+        "bds-disclosure-body"
+      ],
+      "reference": "./reference/disclosures.html#disclosures-accordion-exclusive",
+      "requires": [],
+      "group": "disclosures"
+    },
+    "surfaces-panel-default": {
+      "classes": [
+        "bds-button",
+        "bds-copy",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-panel-default",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-panel-inset": {
+      "classes": [
+        "bds-button",
+        "bds-copy",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-panel-inset",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-panel-inverse": {
+      "classes": [
+        "bds-button",
+        "bds-copy",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-panel-inverse",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-callout-info": {
+      "classes": [
+        "bds-callout",
+        "bds-copy",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-callout-info",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-callout-success": {
+      "classes": [
+        "bds-callout",
+        "bds-copy",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-callout-success",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-callout-warning": {
+      "classes": [
+        "bds-callout",
+        "bds-copy",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-callout-warning",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-callout-danger": {
+      "classes": [
+        "bds-callout",
+        "bds-copy",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-callout-danger",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-elevation-flat": {
+      "classes": [
+        "bds-copy",
+        "bds-panel"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-elevation-flat",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-elevation-edge": {
+      "classes": [
+        "bds-copy",
+        "bds-panel"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-elevation-edge",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-elevation-lift": {
+      "classes": [
+        "bds-copy",
+        "bds-panel"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-elevation-lift",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-elevation-floating": {
+      "classes": [
+        "bds-copy",
+        "bds-panel"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-elevation-floating",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "surfaces-empty": {
+      "classes": [
+        "bds-empty",
+        "bds-stack"
+      ],
+      "reference": "./reference/surfaces.html#surfaces-empty",
+      "requires": [],
+      "group": "surfaces"
+    },
+    "overlays-dialog": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-overlay-heading",
+        "bds-stack"
+      ],
+      "reference": "./reference/overlays.html#overlays-dialog",
+      "requires": [],
+      "group": "overlays"
+    },
+    "overlays-popover": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-overlay-heading",
+        "bds-popover",
+        "bds-stack"
+      ],
+      "reference": "./reference/overlays.html#overlays-popover",
+      "requires": [],
+      "group": "overlays"
+    },
+    "overlays-drawer-start-modal": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-drawer",
+        "bds-overlay-heading",
+        "bds-stack"
+      ],
+      "reference": "./reference/overlays.html#overlays-drawer-start-modal",
+      "requires": [],
+      "group": "overlays"
+    },
+    "overlays-drawer-start-nonmodal": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-drawer",
+        "bds-overlay-heading",
+        "bds-stack"
+      ],
+      "reference": "./reference/overlays.html#overlays-drawer-start-nonmodal",
+      "requires": [],
+      "group": "overlays"
+    },
+    "overlays-drawer-end-modal": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-drawer",
+        "bds-overlay-heading",
+        "bds-stack"
+      ],
+      "reference": "./reference/overlays.html#overlays-drawer-end-modal",
+      "requires": [],
+      "group": "overlays"
+    },
+    "overlays-drawer-end-nonmodal": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-drawer",
+        "bds-overlay-heading",
+        "bds-stack"
+      ],
+      "reference": "./reference/overlays.html#overlays-drawer-end-nonmodal",
+      "requires": [],
+      "group": "overlays"
+    },
+    "navigation-site-navigation": {
+      "classes": [
+        "bds-accent",
+        "bds-brand",
+        "bds-copy",
+        "bds-nav",
+        "bds-page",
+        "bds-site-header",
+        "bds-stack"
+      ],
+      "reference": "./reference/navigation.html#navigation-site-navigation",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-page-contents": {
+      "classes": [
+        "bds-copy-small",
+        "bds-page-contents",
+        "bds-side-nav",
+        "bds-stack"
+      ],
+      "reference": "./reference/navigation.html#navigation-page-contents",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-navigation": {
+      "classes": [
+        "bds-nav"
+      ],
+      "reference": "./reference/navigation.html#navigation-navigation",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-side-navigation": {
+      "classes": [
+        "bds-nav-group",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-side-nav",
+        "bds-stack"
+      ],
+      "reference": "./reference/navigation.html#navigation-side-navigation",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-sidebar-groups-independent": {
+      "classes": [
+        "bds-copy-small",
+        "bds-nav-group",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-side-nav",
+        "bds-stack"
+      ],
+      "reference": "./reference/navigation.html#navigation-sidebar-groups-independent",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-sidebar-groups-accordion": {
+      "classes": [
+        "bds-copy-small",
+        "bds-nav-group",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-side-nav",
+        "bds-stack"
+      ],
+      "reference": "./reference/navigation.html#navigation-sidebar-groups-accordion",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-breadcrumbs": {
+      "classes": [
+        "bds-breadcrumbs",
+        "bds-link"
+      ],
+      "reference": "./reference/navigation.html#navigation-breadcrumbs",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-pagination": {
+      "classes": [
+        "bds-link",
+        "bds-pagination"
+      ],
+      "reference": "./reference/navigation.html#navigation-pagination",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-masthead": {
+      "classes": [
+        "bds-accent",
+        "bds-brand",
+        "bds-cluster",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-masthead",
+        "bds-nav"
+      ],
+      "reference": "./reference/navigation.html#navigation-masthead",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-footer": {
+      "classes": [
+        "bds-cluster",
+        "bds-footer"
+      ],
+      "reference": "./reference/navigation.html#navigation-footer",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-skip": {
+      "classes": [
+        "bds-button",
+        "bds-copy",
+        "bds-skip"
+      ],
+      "reference": "./reference/navigation.html#navigation-skip",
+      "requires": [],
+      "group": "navigation"
+    },
+    "navigation-mixed-site-home": {
+      "classes": [
+        "bds-accent",
+        "bds-brand",
+        "bds-button",
+        "bds-copy",
+        "bds-nav",
+        "bds-page",
+        "bds-site-header",
+        "bds-skip",
+        "bds-stack"
+      ],
+      "reference": "./reference/navigation.html#navigation-mixed-site-home",
+      "requires": [],
+      "group": "navigation"
+    },
+    "layouts-rule": {
+      "classes": [
+        "bds-copy-small",
+        "bds-rule",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-rule",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-xs": {
+      "classes": [
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-xs",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-sm": {
+      "classes": [
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-sm",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-default": {
+      "classes": [
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-default",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-lg": {
+      "classes": [
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-lg",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-section": {
+      "classes": [
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-section",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-align-start": {
+      "classes": [
+        "bds-button",
+        "bds-stack",
+        "bds-tag"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-align-start",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-align-center": {
+      "classes": [
+        "bds-button",
+        "bds-stack",
+        "bds-tag"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-align-center",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-stack-align-end": {
+      "classes": [
+        "bds-button",
+        "bds-stack",
+        "bds-tag"
+      ],
+      "reference": "./reference/layouts.html#layouts-stack-align-end",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-grid-default": {
+      "classes": [
+        "bds-grid",
+        "bds-panel",
+        "bds-ui"
+      ],
+      "reference": "./reference/layouts.html#layouts-grid-default",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-grid-metrics": {
+      "classes": [
+        "bds-grid",
+        "bds-panel",
+        "bds-ui"
+      ],
+      "reference": "./reference/layouts.html#layouts-grid-metrics",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-grid-cards": {
+      "classes": [
+        "bds-grid",
+        "bds-panel",
+        "bds-ui"
+      ],
+      "reference": "./reference/layouts.html#layouts-grid-cards",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-grid-pairs": {
+      "classes": [
+        "bds-grid",
+        "bds-panel",
+        "bds-ui"
+      ],
+      "reference": "./reference/layouts.html#layouts-grid-pairs",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-cluster-default": {
+      "classes": [
+        "bds-button",
+        "bds-cluster",
+        "bds-tag"
+      ],
+      "reference": "./reference/layouts.html#layouts-cluster-default",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-cluster-between": {
+      "classes": [
+        "bds-button",
+        "bds-cluster",
+        "bds-tag"
+      ],
+      "reference": "./reference/layouts.html#layouts-cluster-between",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-cluster-start": {
+      "classes": [
+        "bds-button",
+        "bds-cluster",
+        "bds-tag"
+      ],
+      "reference": "./reference/layouts.html#layouts-cluster-start",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-columns-main-aside": {
+      "classes": [
+        "bds-columns",
+        "bds-panel"
+      ],
+      "reference": "./reference/layouts.html#layouts-columns-main-aside",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-columns-equal": {
+      "classes": [
+        "bds-columns",
+        "bds-panel"
+      ],
+      "reference": "./reference/layouts.html#layouts-columns-equal",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-sidebar-layout": {
+      "classes": [
+        "bds-copy",
+        "bds-prose",
+        "bds-side-nav",
+        "bds-sidebar"
+      ],
+      "reference": "./reference/layouts.html#layouts-sidebar-layout",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-section": {
+      "classes": [
+        "bds-copy",
+        "bds-section",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-section",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-section-space": {
+      "classes": [
+        "bds-copy-small",
+        "bds-disclosure",
+        "bds-disclosure-body",
+        "bds-section",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-section-space",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-page": {
+      "classes": [
+        "bds-page",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-page",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-document-default": {
+      "classes": [
+        "bds-contents",
+        "bds-copy",
+        "bds-doc-nav",
+        "bds-document",
+        "bds-link",
+        "bds-prose",
+        "bds-side-nav"
+      ],
+      "reference": "./reference/layouts.html#layouts-document-default",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-document-reader": {
+      "classes": [
+        "bds-contents",
+        "bds-copy",
+        "bds-document",
+        "bds-link",
+        "bds-prose"
+      ],
+      "reference": "./reference/layouts.html#layouts-document-reader",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-toolbar": {
+      "classes": [
+        "bds-button",
+        "bds-field",
+        "bds-toolbar"
+      ],
+      "reference": "./reference/layouts.html#layouts-toolbar",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-compose-stack": {
+      "classes": [
+        "bds-copy-small",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-compose-stack",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-compose-grid": {
+      "classes": [
+        "bds-copy-small",
+        "bds-grid",
+        "bds-panel"
+      ],
+      "reference": "./reference/layouts.html#layouts-compose-grid",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-compose-columns": {
+      "classes": [
+        "bds-columns",
+        "bds-copy-small",
+        "bds-panel",
+        "bds-stack"
+      ],
+      "reference": "./reference/layouts.html#layouts-compose-columns",
+      "requires": [],
+      "group": "layouts"
+    },
+    "layouts-compose-container": {
+      "classes": [
+        "bds-copy-small",
+        "bds-grid",
+        "bds-panel"
+      ],
+      "reference": "./reference/layouts.html#layouts-compose-container",
+      "requires": [],
+      "group": "layouts"
+    },
+    "app-shell-footer": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-close",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-link",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-footer",
+        "bds-sidebar-heading",
+        "bds-sidebar-title",
+        "bds-sidebar-tools",
+        "bds-stack",
+        "bds-utility"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-footer",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-basic": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-close",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-masthead",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-title",
+        "bds-sidebar-tools",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-basic",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-section": {
+      "classes": [
+        "bds-accent",
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-close",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-masthead",
+        "bds-nav",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-title",
+        "bds-sidebar-tools",
+        "bds-site-header",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-section",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-expanded": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-label",
+        "bds-nav-heading",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-tools",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-expanded",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-collapsed": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-label",
+        "bds-nav-heading",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-tools",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-collapsed",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-hidden": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-label",
+        "bds-nav-heading",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-tools",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-hidden",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-independent": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-close",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-label",
+        "bds-masthead",
+        "bds-nav-group",
+        "bds-nav-heading",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-tools",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-independent",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-accordion": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-close",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-label",
+        "bds-masthead",
+        "bds-nav-group",
+        "bds-nav-heading",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-tools",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-accordion",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-shell-subpages": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-close",
+        "bds-copy-small",
+        "bds-icon-button",
+        "bds-label",
+        "bds-masthead",
+        "bds-nav-heading",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-tools",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-shell-subpages",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-mixed-site-library": {
+      "classes": [
+        "bds-accent",
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-icon-button",
+        "bds-nav",
+        "bds-nav-group",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-title",
+        "bds-sidebar-tools",
+        "bds-site-header",
+        "bds-skip",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-mixed-site-library",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-mixed-site-preparing": {
+      "classes": [
+        "bds-accent",
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-icon-button",
+        "bds-nav",
+        "bds-nav-group",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-title",
+        "bds-sidebar-tools",
+        "bds-site-header",
+        "bds-skip",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-mixed-site-preparing",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "app-shell-mixed-site-reviewing": {
+      "classes": [
+        "bds-accent",
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-icon-button",
+        "bds-nav",
+        "bds-nav-group",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-title",
+        "bds-sidebar-tools",
+        "bds-site-header",
+        "bds-skip",
+        "bds-stack"
+      ],
+      "reference": "./reference/app-shell.html#app-shell-mixed-site-reviewing",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "app-shell"
+    },
+    "workspace-rail-sidebar": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-focusable",
+        "bds-icon-button",
+        "bds-label",
+        "bds-pane",
+        "bds-pane-header",
+        "bds-pane-toggle",
+        "bds-panel",
+        "bds-rail",
+        "bds-scroll-region",
+        "bds-side-nav",
+        "bds-skip",
+        "bds-stack",
+        "bds-workspace"
+      ],
+      "reference": "./reference/workspace.html#workspace-rail-sidebar",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "workspace"
+    },
+    "workspace-review": {
+      "classes": [
+        "bds-cluster",
+        "bds-label",
+        "bds-link",
+        "bds-masthead",
+        "bds-page",
+        "bds-prose",
+        "bds-stack",
+        "bds-utility"
+      ],
+      "reference": "./reference/workspace.html#workspace-review",
+      "requires": [],
+      "group": "workspace"
+    },
+    "workspace-rail": {
+      "classes": [
+        "bds-button",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-focusable",
+        "bds-icon-button",
+        "bds-pane",
+        "bds-pane-header",
+        "bds-panel",
+        "bds-rail",
+        "bds-scroll-region",
+        "bds-skip",
+        "bds-stack",
+        "bds-workspace"
+      ],
+      "reference": "./reference/workspace.html#workspace-rail",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "workspace"
+    },
+    "workspace-start-pane": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-focusable",
+        "bds-icon-button",
+        "bds-pane",
+        "bds-pane-header",
+        "bds-pane-toggle",
+        "bds-panel",
+        "bds-scroll-region",
+        "bds-side-nav",
+        "bds-skip",
+        "bds-stack",
+        "bds-workspace"
+      ],
+      "reference": "./reference/workspace.html#workspace-start-pane",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "workspace"
+    },
+    "workspace-end-pane": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-field",
+        "bds-focusable",
+        "bds-pane",
+        "bds-pane-footer",
+        "bds-pane-header",
+        "bds-pane-launcher",
+        "bds-panel",
+        "bds-scroll-region",
+        "bds-skip",
+        "bds-stack",
+        "bds-workspace"
+      ],
+      "reference": "./reference/workspace.html#workspace-end-pane",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "workspace"
+    },
+    "workspace-sidebars": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-field",
+        "bds-focusable",
+        "bds-icon-button",
+        "bds-pane",
+        "bds-pane-footer",
+        "bds-pane-header",
+        "bds-pane-launcher",
+        "bds-pane-toggle",
+        "bds-panel",
+        "bds-scroll-region",
+        "bds-side-nav",
+        "bds-skip",
+        "bds-stack",
+        "bds-workspace"
+      ],
+      "reference": "./reference/workspace.html#workspace-sidebars",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "workspace"
+    },
+    "workspace-rail-tool": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-field",
+        "bds-focusable",
+        "bds-icon-button",
+        "bds-pane",
+        "bds-pane-footer",
+        "bds-pane-header",
+        "bds-pane-launcher",
+        "bds-panel",
+        "bds-rail",
+        "bds-scroll-region",
+        "bds-skip",
+        "bds-stack",
+        "bds-workspace"
+      ],
+      "reference": "./reference/workspace.html#workspace-rail-tool",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "workspace"
+    },
+    "workspace-lane-default": {
+      "classes": [
+        "bds-cluster",
+        "bds-lane",
+        "bds-lane-body",
+        "bds-lane-header",
+        "bds-meta",
+        "bds-muted",
+        "bds-tag",
+        "bds-work-card"
+      ],
+      "reference": "./reference/workspace.html#workspace-lane-default",
+      "requires": [],
+      "group": "workspace"
+    },
+    "workspace-lane-active": {
+      "classes": [
+        "bds-cluster",
+        "bds-lane",
+        "bds-lane-body",
+        "bds-lane-header",
+        "bds-meta",
+        "bds-muted",
+        "bds-tag",
+        "bds-work-card"
+      ],
+      "reference": "./reference/workspace.html#workspace-lane-active",
+      "requires": [],
+      "group": "workspace"
+    },
+    "workspace-lane-empty": {
+      "classes": [
+        "bds-copy",
+        "bds-lane",
+        "bds-lane-body",
+        "bds-lane-header",
+        "bds-tag"
+      ],
+      "reference": "./reference/workspace.html#workspace-lane-empty",
+      "requires": [],
+      "group": "workspace"
+    },
+    "workspace-drag-handle": {
+      "classes": [
+        "bds-cluster",
+        "bds-copy",
+        "bds-drag-handle",
+        "bds-field",
+        "bds-icon-button",
+        "bds-meta",
+        "bds-work-card"
+      ],
+      "reference": "./reference/workspace.html#workspace-drag-handle",
+      "requires": [],
+      "group": "workspace"
+    },
+    "data-table": {
+      "classes": [
+        "bds-table",
+        "bds-table-region",
+        "bds-tag"
+      ],
+      "reference": "./reference/data.html#data-table",
+      "requires": [],
+      "group": "data"
+    },
+    "data-summary-list": {
+      "classes": [
+        "bds-summary-list",
+        "bds-summary-row"
+      ],
+      "reference": "./reference/data.html#data-summary-list",
+      "requires": [],
+      "group": "data"
+    },
+    "data-tag-default": {
+      "classes": [
+        "bds-tag"
+      ],
+      "reference": "./reference/data.html#data-tag-default",
+      "requires": [],
+      "group": "data"
+    },
+    "data-tag-info": {
+      "classes": [
+        "bds-tag"
+      ],
+      "reference": "./reference/data.html#data-tag-info",
+      "requires": [],
+      "group": "data"
+    },
+    "data-tag-success": {
+      "classes": [
+        "bds-tag"
+      ],
+      "reference": "./reference/data.html#data-tag-success",
+      "requires": [],
+      "group": "data"
+    },
+    "data-tag-warning": {
+      "classes": [
+        "bds-tag"
+      ],
+      "reference": "./reference/data.html#data-tag-warning",
+      "requires": [],
+      "group": "data"
+    },
+    "data-tag-danger": {
+      "classes": [
+        "bds-tag"
+      ],
+      "reference": "./reference/data.html#data-tag-danger",
+      "requires": [],
+      "group": "data"
+    },
+    "data-metric": {
+      "classes": [
+        "bds-accent",
+        "bds-label",
+        "bds-meta",
+        "bds-metric",
+        "bds-metric-value",
+        "bds-stack"
+      ],
+      "reference": "./reference/data.html#data-metric",
+      "requires": [],
+      "group": "data"
+    },
+    "data-progress": {
+      "classes": [],
+      "reference": "./reference/data.html#data-progress",
+      "requires": [],
+      "group": "data"
+    },
+    "data-indeterminate": {
+      "classes": [],
+      "reference": "./reference/data.html#data-indeterminate",
+      "requires": [],
+      "group": "data"
+    },
+    "data-meter": {
+      "classes": [],
+      "reference": "./reference/data.html#data-meter",
+      "requires": [],
+      "group": "data"
+    },
+    "data-timeline": {
+      "classes": [
+        "bds-copy",
+        "bds-meta",
+        "bds-timeline"
+      ],
+      "reference": "./reference/data.html#data-timeline",
+      "requires": [],
+      "group": "data"
+    },
+    "data-avatar-small": {
+      "classes": [
+        "bds-avatar"
+      ],
+      "reference": "./reference/data.html#data-avatar-small",
+      "requires": [],
+      "group": "data"
+    },
+    "data-avatar-medium": {
+      "classes": [
+        "bds-avatar"
+      ],
+      "reference": "./reference/data.html#data-avatar-medium",
+      "requires": [],
+      "group": "data"
+    },
+    "data-avatar-large": {
+      "classes": [
+        "bds-avatar"
+      ],
+      "reference": "./reference/data.html#data-avatar-large",
+      "requires": [],
+      "group": "data"
+    },
+    "data-notice": {
+      "classes": [
+        "bds-notice"
+      ],
+      "reference": "./reference/data.html#data-notice",
+      "requires": [],
+      "group": "data"
+    },
+    "data-summary-actions": {
+      "classes": [
+        "bds-link",
+        "bds-sr-only",
+        "bds-summary-list",
+        "bds-summary-row"
+      ],
+      "reference": "./reference/data.html#data-summary-actions",
+      "requires": [],
+      "group": "data"
+    },
+    "extensions-chart-extension": {
+      "classes": [
+        "bds-stack",
+        "bds-summary-list",
+        "bds-summary-row"
+      ],
+      "reference": "./reference/extensions.html#extensions-chart-extension",
+      "requires": [],
+      "group": "extensions"
+    },
+    "layers-inset": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-inset",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-content": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-content",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-raised": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-raised",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-sticky": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-sticky",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-navigation": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-navigation",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-scrim": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-scrim",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-drawer": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-drawer",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-overlay": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-overlay",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-notice": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-notice",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-tooltip": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-tooltip",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-critical": {
+      "classes": [
+        "bds-copy",
+        "bds-layer-group",
+        "bds-meta",
+        "bds-panel"
+      ],
+      "reference": "./reference/layers.html#layers-critical",
+      "requires": [],
+      "group": "layers"
+    },
+    "layers-utilities": {
+      "classes": [
+        "bds-accent",
+        "bds-copy",
+        "bds-meta",
+        "bds-muted",
+        "bds-nowrap",
+        "bds-sr-only",
+        "bds-stack"
+      ],
+      "reference": "./reference/layers.html#layers-utilities",
+      "requires": [],
+      "group": "layers"
+    },
+    "feedback-banner-info": {
+      "classes": [
+        "bds-banner",
+        "bds-copy-small",
+        "bds-link",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-banner-info",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-banner-success": {
+      "classes": [
+        "bds-banner",
+        "bds-copy-small",
+        "bds-link",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-banner-success",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-banner-warning": {
+      "classes": [
+        "bds-banner",
+        "bds-copy-small",
+        "bds-link",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-banner-warning",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-banner-danger": {
+      "classes": [
+        "bds-banner",
+        "bds-copy-small",
+        "bds-link",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-banner-danger",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-loading": {
+      "classes": [
+        "bds-loading",
+        "bds-spinner"
+      ],
+      "reference": "./reference/feedback.html#feedback-loading",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-skeleton": {
+      "classes": [
+        "bds-copy-small",
+        "bds-skeleton"
+      ],
+      "reference": "./reference/feedback.html#feedback-skeleton",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-recovery-empty": {
+      "classes": [
+        "bds-button",
+        "bds-copy-small",
+        "bds-empty",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-recovery-empty",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-recovery-no-results": {
+      "classes": [
+        "bds-button",
+        "bds-copy-small",
+        "bds-empty",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-recovery-no-results",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-recovery-error": {
+      "classes": [
+        "bds-button",
+        "bds-copy-small",
+        "bds-empty",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-recovery-error",
+      "requires": [],
+      "group": "feedback"
+    },
+    "feedback-recovery-permission": {
+      "classes": [
+        "bds-button",
+        "bds-copy-small",
+        "bds-empty",
+        "bds-stack"
+      ],
+      "reference": "./reference/feedback.html#feedback-recovery-permission",
+      "requires": [],
+      "group": "feedback"
+    },
+    "collections-card-plain": {
+      "classes": [
+        "bds-card",
+        "bds-card-body",
+        "bds-copy-small",
+        "bds-label",
+        "bds-link",
+        "bds-stack"
+      ],
+      "reference": "./reference/collections.html#collections-card-plain",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-card-footer": {
+      "classes": [
+        "bds-button",
+        "bds-card",
+        "bds-card-body",
+        "bds-card-footer",
+        "bds-copy-small",
+        "bds-label",
+        "bds-link",
+        "bds-meta",
+        "bds-stack"
+      ],
+      "reference": "./reference/collections.html#collections-card-footer",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-card-media": {
+      "classes": [
+        "bds-button",
+        "bds-card",
+        "bds-card-body",
+        "bds-card-footer",
+        "bds-copy-small",
+        "bds-label",
+        "bds-link",
+        "bds-media",
+        "bds-meta",
+        "bds-stack"
+      ],
+      "reference": "./reference/collections.html#collections-card-media",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-list-simple": {
+      "classes": [
+        "bds-collection",
+        "bds-collection-row",
+        "bds-copy-small",
+        "bds-link"
+      ],
+      "reference": "./reference/collections.html#collections-list-simple",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-list-metadata": {
+      "classes": [
+        "bds-collection",
+        "bds-collection-row",
+        "bds-copy-small",
+        "bds-link",
+        "bds-tag"
+      ],
+      "reference": "./reference/collections.html#collections-list-metadata",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-list-actions": {
+      "classes": [
+        "bds-button",
+        "bds-collection",
+        "bds-collection-row",
+        "bds-copy-small",
+        "bds-link",
+        "bds-tag"
+      ],
+      "reference": "./reference/collections.html#collections-list-actions",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-task-list": {
+      "classes": [
+        "bds-copy-small",
+        "bds-link",
+        "bds-tag",
+        "bds-task-list"
+      ],
+      "reference": "./reference/collections.html#collections-task-list",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-steps-horizontal": {
+      "classes": [
+        "bds-link",
+        "bds-meta",
+        "bds-steps"
+      ],
+      "reference": "./reference/collections.html#collections-steps-horizontal",
+      "requires": [],
+      "group": "collections"
+    },
+    "collections-steps-vertical": {
+      "classes": [
+        "bds-link",
+        "bds-meta",
+        "bds-steps"
+      ],
+      "reference": "./reference/collections.html#collections-steps-vertical",
+      "requires": [],
+      "group": "collections"
+    },
+    "composition-document": {
+      "classes": [
+        "bds-accent",
+        "bds-brand",
+        "bds-button",
+        "bds-contents",
+        "bds-copy",
+        "bds-document",
+        "bds-footer",
+        "bds-inset",
+        "bds-label",
+        "bds-masthead",
+        "bds-page",
+        "bds-prose",
+        "bds-side-nav",
+        "bds-skip",
+        "bds-stack"
+      ],
+      "reference": "./reference/composition.html#composition-document",
+      "requires": [],
+      "group": "composition"
+    },
+    "composition-form": {
+      "classes": [
+        "bds-button",
+        "bds-choice",
+        "bds-cluster",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-field",
+        "bds-field-message",
+        "bds-form-region",
+        "bds-label",
+        "bds-masthead",
+        "bds-page",
+        "bds-panel",
+        "bds-skip",
+        "bds-stack",
+        "bds-switch",
+        "bds-switch-track"
+      ],
+      "reference": "./reference/composition.html#composition-form",
+      "requires": [],
+      "group": "composition"
+    },
+    "composition-workspace": {
+      "classes": [
+        "bds-app-bar",
+        "bds-app-bar-start",
+        "bds-app-context",
+        "bds-app-main",
+        "bds-app-shell",
+        "bds-app-sidebar",
+        "bds-brand",
+        "bds-button",
+        "bds-close",
+        "bds-collection",
+        "bds-collection-row",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-grid",
+        "bds-icon-button",
+        "bds-label",
+        "bds-masthead",
+        "bds-meta",
+        "bds-metric-value",
+        "bds-nav-heading",
+        "bds-nav-icon",
+        "bds-nav-label",
+        "bds-page",
+        "bds-panel",
+        "bds-side-nav",
+        "bds-sidebar-heading",
+        "bds-sidebar-tools",
+        "bds-skip",
+        "bds-stack",
+        "bds-tag"
+      ],
+      "reference": "./reference/composition.html#composition-workspace",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "composition"
+    },
+    "composition-multi-pane": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-field",
+        "bds-focusable",
+        "bds-icon-button",
+        "bds-label",
+        "bds-pane",
+        "bds-pane-footer",
+        "bds-pane-header",
+        "bds-pane-launcher",
+        "bds-pane-toggle",
+        "bds-panel",
+        "bds-rail",
+        "bds-scroll-region",
+        "bds-side-nav",
+        "bds-skip",
+        "bds-stack",
+        "bds-workspace"
+      ],
+      "reference": "./reference/composition.html#composition-multi-pane",
+      "requires": [
+        "bds.js"
+      ],
+      "group": "composition"
+    },
+    "floating-drawer-end": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy",
+        "bds-copy-small",
+        "bds-dialog-title",
+        "bds-drawer",
+        "bds-floating-actions",
+        "bds-link",
+        "bds-overlay-heading",
+        "bds-page",
+        "bds-skip",
+        "bds-stack"
+      ],
+      "reference": "./reference/floating.html#floating-drawer-end",
+      "requires": [],
+      "group": "floating"
+    },
+    "floating-drawer-start": {
+      "classes": [
+        "bds-button",
+        "bds-close",
+        "bds-copy-small",
+        "bds-dialog-title",
+        "bds-drawer",
+        "bds-floating-actions",
+        "bds-link",
+        "bds-overlay-heading",
+        "bds-page",
+        "bds-stack"
+      ],
+      "reference": "./reference/floating.html#floating-drawer-start",
+      "requires": [],
+      "group": "floating"
+    },
+    "floating-floating-link": {
+      "classes": [
+        "bds-button",
+        "bds-copy",
+        "bds-floating-actions",
+        "bds-page",
+        "bds-stack"
+      ],
+      "reference": "./reference/floating.html#floating-floating-link",
+      "requires": [],
+      "group": "floating"
+    }
+  },
+  "hooks": {
+    "data-bds-shell": {
+      "owners": [
+        "bds-app-shell"
+      ],
+      "controller": {
+        "baseline": "in-flow-navigation",
+        "live": "docked-or-modal",
+        "transitions": [
+          "toggle",
+          "escape",
+          "history"
+        ]
+      }
+    },
+    "data-bds-workspace": {
+      "owners": [
+        "bds-workspace"
+      ],
+      "controller": {
+        "baseline": "in-flow-lists",
+        "live": "same-node-panes",
+        "transitions": [
+          "select-category",
+          "toggle",
+          "escape",
+          "resize"
+        ]
+      }
+    },
+    "data-bds-tabs": {
+      "owners": [
+        "bds-tabs"
+      ],
+      "controller": {
+        "baseline": "fragment-links",
+        "live": "tablist",
+        "transitions": [
+          "arrow-select",
+          "home-end"
+        ]
+      }
+    },
+    "data-bds-selection": {
+      "owners": [
+        "bds-button-group"
+      ],
+      "controller": {
+        "baseline": "pressed-buttons",
+        "live": "single-selection",
+        "transitions": [
+          "arrow-select"
+        ]
+      }
+    },
+    "data-bds-shell-close": {
+      "owners": [
+        "bds-close"
+      ]
+    },
+    "data-bds-shell-open": {
+      "owners": [
+        "bds-icon-button"
+      ]
+    },
+    "data-bds-shell-toggle": {
+      "owners": [
+        "bds-icon-button"
+      ]
+    },
+    "data-bds-shell-maximize": {
+      "owners": [
+        "bds-icon-button"
+      ]
+    },
+    "data-bds-pane-close": {
+      "owners": [
+        "bds-close"
+      ]
+    },
+    "data-bds-pane-toggle": {
+      "owners": [
+        "bds-pane-toggle",
+        "bds-pane-launcher"
+      ]
+    }
+  },
+  "globalModifiers": {
+    "data-layer": [
+      "inset",
+      "content",
+      "raised",
+      "sticky",
+      "navigation",
+      "scrim",
+      "drawer",
+      "overlay",
+      "notice",
+      "tooltip",
+      "critical"
+    ],
+    "data-elevation": [
+      "flat",
+      "edge",
+      "lift",
+      "floating"
+    ]
+  },
+  "relationships": {
+    "bds-workspace": [
+      "bds/pane-order",
+      "bds/pane-controls",
+      "bds/rail-target",
+      "bds/rail-state"
+    ],
+    "bds-app-shell": [
+      "bds/shell-controls",
+      "bds/shell-nesting"
+    ],
+    "bds-tabs": [
+      "bds/tab-target",
+      "bds/tab-state"
+    ],
+    "bds-button-group": [
+      "bds/selection"
+    ],
+    "bds-close": [
+      "bds/close"
+    ],
+    "bds-switch": [
+      "bds/switch"
+    ],
+    "bds-accordion": [
+      "bds/accordion"
+    ]
+  },
+  "tokens": [
+    "--bds-ref-paper",
+    "--bds-ref-ink",
+    "--bds-ref-white",
+    "--bds-ref-neutral-50",
+    "--bds-ref-neutral-100",
+    "--bds-ref-neutral-200",
+    "--bds-ref-neutral-300",
+    "--bds-ref-neutral-400",
+    "--bds-ref-neutral-500",
+    "--bds-ref-neutral-600",
+    "--bds-ref-neutral-700",
+    "--bds-ref-neutral-800",
+    "--bds-ref-neutral-900",
+    "--bds-ref-blue-50",
+    "--bds-ref-blue-100",
+    "--bds-ref-blue-300",
+    "--bds-ref-blue-500",
+    "--bds-ref-blue-700",
+    "--bds-ref-blue-900",
+    "--bds-ref-green-50",
+    "--bds-ref-green-700",
+    "--bds-ref-amber-50",
+    "--bds-ref-amber-700",
+    "--bds-ref-red-50",
+    "--bds-ref-red-700",
+    "--bds-ref-purple-50",
+    "--bds-ref-purple-700",
+    "--bds-color-canvas",
+    "--bds-color-surface",
+    "--bds-color-surface-subtle",
+    "--bds-color-surface-inset",
+    "--bds-color-surface-raised",
+    "--bds-color-surface-inverse",
+    "--bds-color-surface-selected",
+    "--bds-color-text",
+    "--bds-color-text-muted",
+    "--bds-color-text-inverse",
+    "--bds-color-text-placeholder",
+    "--bds-color-border",
+    "--bds-color-border-subtle",
+    "--bds-color-border-strong",
+    "--bds-color-link",
+    "--bds-color-link-hover",
+    "--bds-color-link-visited",
+    "--bds-color-accent",
+    "--bds-color-on-accent",
+    "--bds-color-action",
+    "--bds-color-action-hover",
+    "--bds-color-accent-hover",
+    "--bds-color-on-action",
+    "--bds-color-disabled",
+    "--bds-color-on-disabled",
+    "--bds-color-focus",
+    "--bds-color-selection",
+    "--bds-color-success",
+    "--bds-color-on-success",
+    "--bds-color-success-hover",
+    "--bds-color-success-surface",
+    "--bds-color-warning",
+    "--bds-color-on-warning",
+    "--bds-color-warning-hover",
+    "--bds-color-warning-surface",
+    "--bds-color-danger",
+    "--bds-color-danger-hover",
+    "--bds-color-on-danger",
+    "--bds-color-danger-surface",
+    "--bds-color-info",
+    "--bds-color-info-surface",
+    "--bds-color-backdrop",
+    "--bds-color-chart-1",
+    "--bds-color-chart-2",
+    "--bds-color-chart-3",
+    "--bds-color-chart-4",
+    "--bds-font-prose",
+    "--bds-font-ui",
+    "--bds-font-mono",
+    "--bds-text-2xs",
+    "--bds-text-xs",
+    "--bds-text-sm",
+    "--bds-text-md",
+    "--bds-text-lg",
+    "--bds-text-xl",
+    "--bds-text-2xl",
+    "--bds-text-3xl",
+    "--bds-text-4xl",
+    "--bds-text-5xl",
+    "--bds-text-6xl",
+    "--bds-text-7xl",
+    "--bds-text-8xl",
+    "--bds-text-9xl",
+    "--bds-font-weight-regular",
+    "--bds-font-weight-medium",
+    "--bds-font-weight-semibold",
+    "--bds-font-weight-bold",
+    "--bds-leading-solid",
+    "--bds-leading-tight",
+    "--bds-leading-heading",
+    "--bds-leading-ui",
+    "--bds-leading-prose",
+    "--bds-leading-relaxed",
+    "--bds-tracking-tight",
+    "--bds-tracking-normal",
+    "--bds-tracking-label",
+    "--bds-type-body",
+    "--bds-type-ui",
+    "--bds-type-utility",
+    "--bds-type-code",
+    "--bds-type-label",
+    "--bds-type-meta",
+    "--bds-type-lead",
+    "--bds-type-title",
+    "--bds-type-display",
+    "--bds-type-section",
+    "--bds-type-metric",
+    "--bds-space-0",
+    "--bds-space-0-5",
+    "--bds-space-1",
+    "--bds-space-1-5",
+    "--bds-space-2",
+    "--bds-space-2-5",
+    "--bds-space-3",
+    "--bds-space-4",
+    "--bds-space-5",
+    "--bds-space-6",
+    "--bds-space-7",
+    "--bds-space-8",
+    "--bds-space-9",
+    "--bds-space-10",
+    "--bds-space-12",
+    "--bds-space-14",
+    "--bds-space-16",
+    "--bds-space-20",
+    "--bds-space-24",
+    "--bds-space-28",
+    "--bds-space-32",
+    "--bds-space-40",
+    "--bds-space-48",
+    "--bds-space-56",
+    "--bds-space-64",
+    "--bds-page-max",
+    "--bds-page-gutter",
+    "--bds-page-space",
+    "--bds-section-gap",
+    "--bds-layout-gap",
+    "--bds-panel-padding",
+    "--bds-panel-gap",
+    "--bds-stack-gap",
+    "--bds-cluster-gap",
+    "--bds-grid-min",
+    "--bds-sidebar-width",
+    "--bds-sidebar-content-min",
+    "--bds-measure-reading",
+    "--bds-measure-short",
+    "--bds-measure-wide",
+    "--bds-measure-form",
+    "--bds-measure-dialog",
+    "--bds-query-sm",
+    "--bds-query-md",
+    "--bds-query-lg",
+    "--bds-query-xl",
+    "--bds-border-hairline",
+    "--bds-border-medium",
+    "--bds-border-heavy",
+    "--bds-border-display",
+    "--bds-radius-square",
+    "--bds-radius-round",
+    "--bds-focus-width",
+    "--bds-focus-offset",
+    "--bds-control-min",
+    "--bds-target-min",
+    "--bds-control-padding-block",
+    "--bds-control-padding-inline",
+    "--bds-control-gap",
+    "--bds-icon-xs",
+    "--bds-icon-sm",
+    "--bds-icon-md",
+    "--bds-icon-lg",
+    "--bds-avatar-sm",
+    "--bds-avatar-md",
+    "--bds-avatar-lg",
+    "--bds-opacity-disabled",
+    "--bds-opacity-subtle",
+    "--bds-duration-instant",
+    "--bds-duration-fast",
+    "--bds-duration-normal",
+    "--bds-duration-slow",
+    "--bds-ease-standard",
+    "--bds-ease-enter",
+    "--bds-ease-exit",
+    "--bds-shadow-flat",
+    "--bds-shadow-edge",
+    "--bds-shadow-lift",
+    "--bds-shadow-floating",
+    "--bds-layer-inset",
+    "--bds-layer-content",
+    "--bds-layer-raised",
+    "--bds-layer-sticky",
+    "--bds-layer-navigation",
+    "--bds-layer-scrim",
+    "--bds-layer-drawer",
+    "--bds-layer-overlay",
+    "--bds-layer-notice",
+    "--bds-layer-tooltip",
+    "--bds-layer-critical",
+    "--bds-button-background",
+    "--bds-button-color",
+    "--bds-input-background",
+    "--bds-input-border",
+    "--bds-card-background",
+    "--bds-dialog-background",
+    "--bds-nav-selected-border",
+    "--bds-table-padding-block",
+    "--bds-table-padding-inline",
+    "--bds-table-min",
+    "--bds-chart-height",
+    "--bds-board-card-gap",
+    "--bds-board-lane-min",
+    "--bds-rule-thin",
+    "--bds-rule-gap",
+    "--bds-rule-thick",
+    "--bds-font-copy",
+    "--bds-font-control",
+    "--bds-font-navigation",
+    "--bds-type-copy-small",
+    "--bds-surface-floating",
+    "--bds-surface-boundary",
+    "--bds-select-indicator-inset",
+    "--bds-select-indicator-size",
+    "--bds-select-padding-end",
+    "--bds-accordion-padding",
+    "--bds-lane-background",
+    "--bds-lane-border",
+    "--bds-lane-padding",
+    "--bds-lane-min-height",
+    "--bds-app-sidebar-width",
+    "--bds-rail-width",
+    "--bds-pane-start-width",
+    "--bds-pane-end-width",
+    "--bds-pane-main-min",
+    "--bds-pane-inset",
+    "--bds-app-sidebar-collapsed",
+    "--bds-app-sidebar-max",
+    "--bds-app-bar-height",
+    "--bds-app-bar-padding",
+    "--bds-scroll-offset",
+    "--bds-safe-top",
+    "--bds-safe-right",
+    "--bds-safe-bottom",
+    "--bds-safe-left",
+    "--bds-drawer-width",
+    "--bds-tabs-gap",
+    "--bds-tabs-padding",
+    "--bds-tabs-rail-max",
+    "--bds-media-small",
+    "--bds-media-medium",
+    "--bds-media-large",
+    "--bds-media-ratio",
+    "--bds-media-position",
+    "--bds-card-gap",
+    "--bds-collection-padding",
+    "--bds-banner-padding",
+    "--bds-step-min",
+    "--bds-switch-width",
+    "--bds-switch-height",
+    "--bds-spinner-size",
+    "--bds-spinner-duration",
+    "--bds-floating-offset",
+    "--bds-floating-clearance"
+  ],
+  "styling": {
+    "uiMotionMaxMs": 100,
+    "roles": {
+      "--bds-color-": "colour",
+      "--bds-type-": "typography",
+      "--bds-space-": "spacing",
+      "--bds-ref-": "reference"
+    },
+    "extensionLayer": "app",
+    "scopedOverrides": [
+      "--bds-grid-min",
+      "--bds-media-position",
+      "--bds-drawer-width",
+      "--bds-panel-padding",
+      "--bds-type-metric",
+      "--bds-floating-offset",
+      "--bds-floating-clearance",
+      "--bds-scroll-offset"
+    ]
+  },
+  "migrations": "./upgrades/0.10.0.html",
+  "digests": {
+    "tokens.json": "62691713ec90892f41fcd8726e2b9801c4131a18dacbb05a9d9a04ae74d90c0f",
+    "components.json": "8492a65c956bf0dc47ba72c0aba381a7046ef3b8f6dbf01ea4479dbd1d576f82",
+    "bds.css": "befc6c0ae28d1bc65586af44decfaa044420f2338f949ef4ded17e5758f90958",
+    "bds.js": "3a7ae53864aaecaefff0c6a4fe2e6bcc510d74f7c94320953c0449afaedc719d"
+  }
+}

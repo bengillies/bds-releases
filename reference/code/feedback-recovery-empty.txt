@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>empty state — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><div class="bds-stack">
+  <section class="bds-empty">
+    <div class="bds-stack" data-align="center">
+      <h2>A clean slate.</h2>
+      <p class="bds-copy-small">Start with a brief, then turn it into useful work.</p>
+      <a class="bds-button" href="#overview">Read the starter brief</a>
+    </div>
+  </section>
+  <p id="overview" class="bds-copy-small">A real recovery destination.</p>
+</div></div></main></div></body></html>

@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Plan an expedition to impossible places with the Bureau of Impossible Journeys."
+    />
+    <title>Elsewhere — Bureau of Impossible Journeys</title>
+    <link rel="stylesheet" href="../../assets/bds.css" />
+    <link rel="stylesheet" href="../demo.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="bds-skip bds-button" href="#main">Skip to expedition planner</a>
+    <div class="bds-page">
+      <div class="bds-stack" data-space="section">
+        <header class="bds-masthead">
+          <div class="bds-stack" data-space="sm">
+            <div class="bds-cluster" data-align="between">
+              <a class="bds-brand" href="./">
+                elsewhere
+                <span class="bds-accent">*</span>
+              </a>
+              <p class="bds-label">Bureau of Impossible Journeys</p>
+            </div>
+            <nav class="bds-cluster" data-align="between" data-demo-navigation aria-label="Elsewhere expeditions"><ul class="bds-nav"><li><a href="#destinations" aria-current="location">Destinations</a></li><li><a href="#plan">Plan a journey</a></li><li><a href="#mission-section">Expedition journal</a></li></ul><a class="bds-link bds-utility" href="../../demos/">Back to demos</a></nav>
+          </div>
+        </header>
+        <main id="main">
+          <div class="bds-stack" data-space="section">
+            <div class="demo-heading">
+              <div class="bds-stack" data-space="sm">
+                <p class="bds-label">Dispatch 042 / Department of useful impossibilities</p>
+                <h1 class="bds-title-display">
+                  Somewhere
+                  <br />
+                  less ordinary.
+                </h1>
+                <p class="bds-lead">
+                  The world is not quite finished.
+                  <br />
+                  We go and have a look.
+                </p>
+              </div>
+              <p class="bds-meta bds-muted">
+                Vessel: The Small Hours
+                <br />
+                Port: The edge of the page
+                <br />
+                Weather: Open to interpretation
+              </p>
+            </div>
+            <div class="bds-columns">
+              <section id="destinations">
+                <div class="bds-stack">
+                  <div class="bds-cluster" data-align="between">
+                    <h2>The known unknowns.</h2>
+                    <span class="bds-label">Select a destination</span>
+                  </div>
+                  <div class="demo-orbit" role="group" aria-label="Expedition destinations">
+                    <div class="demo-origin" aria-hidden="true">
+                      <strong>✳</strong>
+                      YOU ARE HERE
+                    </div>
+                    <button class="demo-destination" type="button" data-destination="quiet" aria-pressed="true" style="--x:8%;--y:17%">01 / 28 leagues<strong>The Sea of Quiet</strong></button><button class="demo-destination" type="button" data-destination="tuesday" aria-pressed="false" style="--x:57%;--y:13%">02 / 42 leagues<strong>Tuesday, Again</strong></button><button class="demo-destination" type="button" data-destination="orchard" aria-pressed="false" style="--x:4%;--y:57%">03 / 19 leagues<strong>The Glass Orchard</strong></button><button class="demo-destination" type="button" data-destination="coast" aria-pressed="false" style="--x:58%;--y:59%">04 / 55 leagues<strong>The Unwritten Coast</strong></button><button class="demo-destination" type="button" data-destination="fold" aria-pressed="false" style="--x:32%;--y:80%">05 / 34 leagues<strong>The Fold</strong></button>
+                    <span class="demo-orbit-key bds-label">
+                      Not to scale.
+                      <br />
+                      Not entirely real.
+                    </span>
+                  </div>
+                  <p class="bds-utility bds-muted">
+                    Choose a labelled destination above or use the itinerary below. All routes
+                    depart from the edge of the page.
+                  </p>
+                </div>
+              </section>
+              <article class="bds-card demo-dossier">
+                <div class="bds-card-body">
+                  <div class="bds-cluster" data-align="between">
+                    <p class="bds-label">Destination dossier</p>
+                    <span class="demo-big-ordinal" aria-hidden="true">01</span>
+                  </div>
+                  <div class="bds-stack" data-space="sm">
+                    <h2 id="destination-name">The Sea of Quiet</h2>
+                    <p class="bds-meta bds-accent" id="destination-coordinate">04° N / 17° E</p>
+                  </div>
+                  <p class="bds-copy-small" id="destination-description">
+                    A sea that has never made a sound. Collect a sample of its silence before the
+                    tide remembers how to speak.
+                  </p>
+                  <hr />
+                  <div>
+                    <p class="bds-label">Expected conditions</p>
+                    <p class="bds-copy-small" id="destination-atmosphere">
+                      Still, with a chance of echoes.
+                    </p>
+                  </div>
+                  <div>
+                    <p class="bds-label">Bring back</p>
+                    <p class="bds-copy-small" id="destination-specimen">Bottled silence</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <section class="bds-rule" id="plan">
+              <div class="bds-stack" data-space="lg">
+                <div class="bds-stack" data-space="sm">
+                  <p class="bds-label">Before you go</p>
+                  <h2>Make a little plan.</h2>
+                </div>
+                <div class="bds-columns">
+                  <form id="mission-form">
+                    <fieldset id="mission-fields">
+                      <legend class="bds-sr-only">Expedition configuration</legend>
+                      <div class="bds-stack">
+                        <div class="bds-field">
+                          <label for="destination">Destination / itinerary</label>
+                          <select name="destination" id="destination">
+                            <option value="quiet">The Sea of Quiet</option><option value="tuesday">Tuesday, Again</option><option value="orchard">The Glass Orchard</option><option value="coast">The Unwritten Coast</option><option value="fold">The Fold</option>
+                          </select>
+                        </div>
+                        <div class="bds-grid">
+                          <div class="bds-field">
+                            <label for="crew">Crew members</label>
+                            <input
+                              id="crew"
+                              name="crew"
+                              type="number"
+                              min="1"
+                              max="8"
+                              value="4"
+                              required
+                              aria-describedby="crew-hint"
+                            />
+                            <p id="crew-hint" class="bds-field-message">1–8 curious people</p>
+                          </div>
+                          <div class="bds-field">
+                            <label for="days">Expedition length</label>
+                            <input
+                              id="days"
+                              name="days"
+                              type="number"
+                              min="2"
+                              max="18"
+                              value="8"
+                              required
+                              aria-describedby="days-hint"
+                            />
+                            <p id="days-hint" class="bds-field-message">2–18 days away</p>
+                          </div>
+                        </div>
+                      </div>
+                    </fieldset>
+                  </form>
+                  <div class="bds-panel" data-tone="inset">
+                    <div class="bds-stack">
+                      <div class="demo-budget">
+                        <div>
+                          <p class="bds-label">Expedition budget</p>
+                          <p class="bds-metric-value" id="mission-cost">£6,080</p>
+                        </div>
+                        <div>
+                          <p class="bds-label">Uncertainty index</p>
+                          <p class="bds-metric-value" id="mission-risk">21%</p>
+                        </div>
+                      </div>
+                      <div class="bds-stack" data-space="xs">
+                        <label class="bds-label" for="food-meter">
+                          Provisions required / 640 portions available
+                        </label>
+                        <meter id="food-meter" min="0" max="640" value="192">192 of 640</meter>
+                        <p id="food-estimate" class="bds-meta">192 portions / 30% of stores</p>
+                      </div>
+                      <div class="bds-stack" data-space="xs">
+                        <label class="bds-label" for="energy-meter">
+                          Energy required / 600 units available
+                        </label>
+                        <meter id="energy-meter" min="0" max="600" value="240">240 of 600</meter>
+                        <p id="energy-estimate" class="bds-meta">240 units / 40% of reserves</p>
+                      </div>
+                      <div class="bds-banner" data-tone="success" id="launch-feedback">
+                        <h3>Preflight check</h3>
+                        <p class="bds-copy-small" id="launch-check" role="status">
+                          Supplies checked. You are cleared for a little adventure.
+                        </p>
+                      </div>
+                      <button
+                        class="bds-button"
+                        id="review-launch"
+                        type="button"
+                        commandfor="launch-dialog"
+                        command="show-modal"
+                      >
+                        Review & launch expedition
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section id="mission-section" class="bds-rule">
+              <div class="bds-stack">
+                <div class="bds-cluster" data-align="between">
+                  <div class="bds-stack" data-space="xs">
+                    <p class="bds-label">The Small Hours / Expedition journal</p>
+                    <h2 id="mission-state">Awaiting the unexpected.</h2>
+                  </div>
+                  <span class="bds-tag" id="mission-badge">Planning</span>
+                </div>
+                <nav aria-label="Expedition stages">
+                  <ol class="bds-steps" id="mission-steps">
+                    <li aria-current="step">
+                      <span>1. Plan</span>
+                      <span class="bds-meta">Current step</span>
+                    </li>
+                    <li>
+                      <span>2. Explore</span>
+                      <span class="bds-meta">Upcoming</span>
+                    </li>
+                    <li>
+                      <span>3. Return</span>
+                      <span class="bds-meta">Upcoming</span>
+                    </li>
+                  </ol>
+                </nav>
+                <div class="bds-columns">
+                  <div class="bds-panel" data-tone="inverse">
+                    <div class="bds-stack">
+                      <p class="bds-label" id="mission-day">Day 0 / Not yet departed</p>
+                      <progress
+                        id="mission-progress"
+                        value="0"
+                        max="8"
+                        aria-label="Expedition progress"
+                      >
+                        0 of 8 days
+                      </progress>
+                      <p class="bds-copy-small" id="remaining-supplies">
+                        Vessel provisioned. No supplies consumed.
+                      </p>
+                      <div class="bds-cluster">
+                        <button
+                          class="bds-button"
+                          data-variant="accent"
+                          id="advance"
+                          type="button"
+                          disabled
+                        >
+                          Advance one day
+                        </button>
+                        <button class="bds-button" id="pause" type="button" disabled>Pause</button>
+                      </div>
+                    </div>
+                  </div>
+                  <ol
+                    class="bds-timeline demo-log"
+                    id="journal"
+                    aria-label="Expedition events"
+                    aria-live="polite"
+                  >
+                    <li>
+                      <span class="bds-label bds-muted">Port authority / 09:00</span>
+                      <p>The vessel is ready. The destination is up to you.</p>
+                    </li>
+                  </ol>
+                </div>
+                <div class="bds-cluster" data-align="between">
+                  <p class="bds-utility bds-muted">
+                    Advance at your own pace. No clocks, no hurry.
+                  </p>
+                  <button class="bds-button" data-variant="secondary" id="reset" type="button">
+                    Reset expedition
+                  </button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </main>
+        <footer class="bds-footer">
+          <div class="bds-cluster" data-align="between">
+            <span>* Elsewhere / Please bring back a good story.</span>
+            <span>Fictional simulation. Reload returns you to port.</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <dialog id="launch-dialog" aria-labelledby="launch-title">
+      <div class="bds-stack">
+        <p class="bds-label">Departure authorization / 042</p>
+        <div class="bds-overlay-heading">
+          <h2 id="launch-title" class="bds-dialog-title">Shall we?</h2>
+          <button
+            class="bds-close"
+            type="button"
+            commandfor="launch-dialog"
+            command="close"
+            aria-label="Close launch review"
+          ></button>
+        </div>
+        <p class="bds-copy-small" id="launch-summary">
+          Four people. Eight days. An entirely different perspective.
+        </p>
+        <div class="bds-callout">
+          <p class="bds-copy-small">
+            Configuration is locked while you travel. Advance the expedition one day at a time to
+            collect field notes.
+          </p>
+        </div>
+        <div class="bds-cluster">
+          <button class="bds-button" data-variant="success" id="confirm-launch" type="button">
+            Launch expedition
+          </button>
+          <button
+            class="bds-button"
+            data-variant="secondary"
+            type="button"
+            commandfor="launch-dialog"
+            command="close"
+          >
+            Stay a little longer
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <noscript>
+      <p class="bds-callout bds-copy-small">
+        The default expedition plan is shown. Enable JavaScript to select a destination, calculate
+        supplies, and launch the simulation.
+      </p>
+    </noscript>
+  </body>
+</html>

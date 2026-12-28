@@ -1,0 +1,104 @@
+/* Common's report and register. BDS owns the workspace layout. */
+@layer app {
+  .studio-feedback {
+    margin-block-end: var(--bds-stack-gap);
+  }
+  #invoice-rows .bds-cluster {
+    gap: var(--bds-space-2);
+  }
+  #project-cards .bds-card-body {
+    display: flex;
+    flex-direction: column;
+  }
+  #project-cards [data-studio-action] {
+    margin-block-start: auto;
+    gap: var(--bds-space-2);
+  }
+  #invoice-rows .bds-summary-row:target,
+  #project-cards article:target {
+    background: var(--bds-color-surface-selected);
+  }
+  .studio-mark {
+    display: grid;
+    place-items: center;
+    min-block-size: var(--bds-control-min);
+    font: bold var(--bds-text-2xl)/1 var(--bds-font-ui);
+    letter-spacing: var(--bds-tracking-tight);
+  }
+  .studio-metrics {
+    gap: var(--bds-space-4);
+    --bds-grid-min: 11rem;
+    --bds-panel-padding: var(--bds-space-4);
+    --bds-type-metric: clamp(2rem, 5cqi, 3rem);
+  }
+  .studio-metrics dd {
+    margin-block-start: auto;
+  }
+  .studio-chart {
+    container-type: inline-size;
+  }
+  .studio-bars {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    align-items: end;
+    gap: 4%;
+    height: var(--bds-chart-height);
+    margin-block-end: var(--bds-space-8);
+    background: repeating-linear-gradient(
+      to top,
+      var(--bds-color-border) 0 1px,
+      transparent 1px 25%
+    );
+    border-block-end: 1px solid var(--bds-color-text);
+  }
+  .studio-bar {
+    position: relative;
+    height: var(--bar);
+    --bar-colour: var(--bds-color-chart-2);
+    background: var(--bar-colour);
+  }
+  .studio-bar[data-peak] {
+    --bar-colour: var(--bds-color-chart-1);
+  }
+  .studio-bar span {
+    position: absolute;
+    inset-block-start: calc(100% + var(--bds-space-2));
+    inline-size: 100%;
+    text-align: center;
+  }
+  @container (width < 32rem) {
+    .studio-bars {
+      grid-template-columns: minmax(0, 1fr);
+      height: auto;
+      gap: var(--bds-space-3);
+      margin-block-end: 0;
+      background: none;
+      border: none;
+    }
+    .studio-bar {
+      display: grid;
+      gap: var(--bds-space-1);
+      background: none;
+      height: auto;
+    }
+    .studio-bar span {
+      position: static;
+      text-align: start;
+    }
+    .studio-bar::after {
+      content: '';
+      inline-size: var(--bar);
+      height: var(--bds-space-3);
+      background: var(--bar-colour);
+    }
+  }
+  .studio-note {
+    margin-block-start: var(--bds-space-6);
+  }
+  @media (forced-colors: active) {
+    .studio-bar,
+    .studio-bar::after {
+      forced-color-adjust: none;
+    }
+  }
+}

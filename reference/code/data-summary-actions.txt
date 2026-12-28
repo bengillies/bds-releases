@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Summary list with actions — BDS</title><link rel="stylesheet" href="/assets/bds.css"></head><body><div class="bds-page"><main><div><dl class="bds-summary-list" data-actions>
+  <div class="bds-summary-row">
+    <dt>Project name</dt>
+    <dd>A thoughtful project</dd>
+    <dd>
+      <a class="bds-link" href="#edit-name">Change<span class="bds-sr-only"> project name</span></a>
+    </dd>
+  </div>
+  <div class="bds-summary-row">
+    <dt>Owner</dt>
+    <dd>Maya Chen</dd>
+    <dd>
+      <a class="bds-link" href="#edit-owner">Change<span class="bds-sr-only"> owner</span></a>
+    </dd>
+  </div>
+</dl>
+<div id="edit-name"></div>
+<div id="edit-owner"></div></div></main></div></body></html>
