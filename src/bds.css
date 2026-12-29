@@ -208,6 +208,12 @@
     background: var(--bds-input-background);
     font: var(--bds-type-ui)/var(--bds-leading-ui) var(--bds-font-ui);
   }
+  /* Bound the native date editor even when WebKit supplies an intrinsic minimum. */
+  input[type='date'] {
+    min-width: 0;
+    max-inline-size: 100%;
+    box-sizing: border-box;
+  }
   input::placeholder,
   textarea::placeholder {
     color: var(--bds-color-text-placeholder);
@@ -301,6 +307,12 @@
   }
   .bds-cluster[data-align='start'] {
     align-items: flex-start;
+  }
+  .bds-cluster[data-align='end'] {
+    align-items: flex-end;
+  }
+  .bds-cluster > .bds-field {
+    max-inline-size: 100%;
   }
   .bds-grid {
     display: grid;
@@ -508,7 +520,7 @@
     border-radius: 0;
     background: var(--bds-button-background);
     color: var(--bds-button-color);
-    font: var(--bds-font-weight-medium) var(--bds-type-ui)/1.2 var(--bds-font-ui);
+    font: var(--bds-font-weight-medium) var(--bds-type-ui)/var(--bds-leading-ui) var(--bds-font-ui);
     text-decoration: none;
     text-align: center;
     vertical-align: middle;

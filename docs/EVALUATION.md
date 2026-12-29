@@ -1,6 +1,10 @@
 # BDS evaluation
 
-This file distinguishes automated evidence from subjective visual approval. The visual design is experimental until Ben reviews the apps and reference. Current review build: 0.10.1, 28 December 2026. Historical checkpoints below retain their original counts; the latest verification section is authoritative for the current build.
+This file distinguishes automated evidence from subjective visual approval. The visual design is experimental until Ben reviews the apps and reference. Current review build: 0.10.2, 29 December 2026. Historical checkpoints below retain their original counts; the latest verification section is authoritative for the current build.
+
+## 0.10.2 — Compact form rows
+
+29 December 2026 — Static checks passed for 455 pages and 395 variants, including hosted and extracted examples. The offline guide links to the extracted cluster example. All eight markup tests passed, including acceptance of end alignment and rejection of an unknown value. The browser regressions cover wrapping, native date bounds and focus clearance in disclosures. In Playwright Chromium, Firefox and WebKit at 320px, a consumer with a self-only image policy lost the previous data URL indicator. Screenshots with the candidate stylesheet showed the select chevron in each engine. A full-width Week date input fit its field in all three engines with both the previous stylesheet at normal size and the candidate at a 32px root. Chromium and WebKit used touch and mobile emulation. The reported date clipping did not reproduce. The compact row, disclosure and native visual contract tests passed three times in each engine (27 cases). The keyboard check waits for the disclosure reveal before Tab. The first alignment test checked bottom edges only. At a 16px root, default buttons measured 44px, text inputs 46px and WebKit dates 50px (rounded). After adjusting shared padding and button leading, the three engines passed exact height and same-line top and bottom comparisons across labelled text, select and date controls and two buttons at 320, 390, 960 and 1440px, including RTL and enlarged text. Physical iOS testing remains outstanding.
 
 ## 0.10.1 — Focus destinations and controls
 

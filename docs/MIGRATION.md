@@ -2,6 +2,10 @@
 
 For consumer-facing, per-version actions and verification, use the hosted `../upgrades/` section or the kit's `UPGRADING.md` and offline `upgrades/index.html`. This file retains the repository migration history; generated guides distinguish historical/superseded patterns from current recommendations.
 
+## 0.10.2 — Compact form rows
+
+No required markup changes. Single selects now draw the inset arrow with CSS gradients, so a self-only image policy can stay in place. Add `data-align="end"` to a cluster of individually labelled fields and default-size buttons to align their controls on each line. Other clusters retain their alignment. Check native date inputs on narrow screens and keyboard focus in open disclosures.
+
 ## 0.10.1: interactive focus only
 
 No markup migration for native controls or standard panes. The 0.10.1 policy supersedes the earlier scroll-region exception: neither scrolling nor `.bds-focusable[tabindex]` alone grants a focus ring. Keep skip targets and named keyboard scroll regions focusable. Prefer a real button or link for actions; audit custom widgets for the right role and complete keyboard handling. Retest with BDS Check 0.1.1.

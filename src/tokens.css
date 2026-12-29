@@ -178,7 +178,8 @@
     --bds-focus-offset: 3px;
     --bds-control-min: 2.75rem;
     --bds-target-min: 44px;
-    --bds-control-padding-block: 0.65em;
+    /* Leave room for native date segments inside the shared control minimum. */
+    --bds-control-padding-block: 0.375em;
     --bds-control-padding-inline: 1.1em;
     --bds-control-gap: 0.5em;
     --bds-icon-xs: 0.75em;

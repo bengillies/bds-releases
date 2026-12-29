@@ -1,6 +1,6 @@
 # BDS consumer upgrade handbook
 
-Current release: 0.10.1. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
+Current release: 0.10.2. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
 
 ## Upgrade procedure
 1. Identify the exact BDS version your app currently loads, including copied source files and any local overrides. Do not infer it from the live documentation site.
@@ -772,4 +772,62 @@ After:
 
 ```html
 <button type="button" class="bds-button">Open notes</button>
+```
+
+## 0.10.2 from 0.10.1
+
+Compact rows align labelled text inputs, dates, single selects and default buttons at a common height. Date fields have an explicit width limit and animated disclosures allow room for focus rings.
+
+Impact: Optional alignment and form sizing fixes.
+
+Applies to: Review buttons and fields wherever they appear, especially compact rows, date editors and disclosures. No markup migration is required for the sizing fixes. Pages without these controls and the optional module are unaffected.
+
+### Migration steps
+
+- Pin the verified 0.10.2 kit and replace the matched assets. No classes, tokens or controller hooks were renamed.
+- For one or more labelled controls beside actions, add `data-align="end"` to `.bds-cluster`. Wrap each input or single select in its own `.bds-field` with a visible label above it. Match each label’s for attribute to a unique control ID. Place fields and default-size `.bds-button` actions directly in the cluster in reading order. Remove spacer labels, local heights and alignment margins. Keep `.bds-toolbar` for expanding fields and `.bds-input-group` for joined controls.
+- If using BDS Check, verify and install 0.1.3 separately and pin the new kit manifest digest and versions together.
+
+### Names and semantics
+
+- The shared `--bds-control-padding-block` changes from 0.65em to 0.375em. Buttons use `--bds-leading-ui` instead of 1.2. The larger of `--bds-control-min` and `--bds-target-min` sets the minimum. Wrapped buttons can grow. Small and large buttons, textareas and listboxes have their own sizing. The default cluster stays centred. End alignment affects the bottom edge of each wrapped line and preserves reading and tab order. Keep labels and explicit button types. Native date picking and disclosure behaviour remain browser-owned.
+
+### Checks before release
+
+- Check both top and bottom edges of single-line controls on each line, including with a long label wrapping above one field. With your normal image policy, check the inset arrow on single selects in both directions. CSS gradients replace the data URL. Keep native arrows in forced colours. At 320px and desktop widths, check date editing and the picker, action wrapping, RTL and enlarged labels. Open a disclosure with the keyboard and Tab to full-width fields. Check both sides of each ring.
+
+### Watch out for
+
+- A trailing hint or error aligns the button with the message. Put it before the input with aria-describedby or outside the row. Check local overflow rules.
+- For rollback restore the 0.10.1 assets, markup and overrides with the prior checker pins. No data migration is needed.
+
+### Reference examples
+
+- [Labelled controls and actions](../reference/layouts.html#layouts-cluster-end)
+- [Expanding fields](../reference/layouts.html#layouts-toolbar)
+- [Joined input and action](../reference/forms.html#forms-input-group-action)
+
+### Before / after (migration illustration)
+
+Before:
+
+```html
+<div class="bds-cluster"><div class="bds-field"><label for="item">Item</label><input id="item"></div><button class="bds-button" type="button">Add</button></div>
+```
+
+After:
+
+```html
+<div class="bds-cluster" data-align="end">
+  <div class="bds-field">
+    <label for="item">Item</label>
+    <input id="item">
+  </div>
+  <div class="bds-field">
+    <label for="list">List</label>
+    <select id="list"><option>Today</option><option>Later</option></select>
+  </div>
+  <button class="bds-button" type="button">Add</button>
+  <button class="bds-button" type="button">Copy list</button>
+</div>
 ```

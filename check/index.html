@@ -4,13 +4,13 @@
   </header>
  <main class="bds-page" id="main"><div class="bds-stack" data-space="section">
  <header class="bds-masthead"><div class="bds-stack">
- <p class="bds-label">BDS 0.10.1 / Developer tools</p><h1>BDS Check.</h1>
+ <p class="bds-label">BDS 0.10.2 / Developer tools</p><h1>BDS Check.</h1>
  <p class="bds-lead">Check the markup you ship, from one button to a complete application.</p>
  </div></header>
  <section class="bds-stack"><h2>Check a sample.</h2>
- <p class="bds-copy-small">Paste a fragment or choose an HTML document up to 1 MiB. This page checks HTML, components and composition against BDS 0.10.1. It never uploads or runs the input.</p>
+ <p class="bds-copy-small">Paste a fragment or choose an HTML document up to 1 MiB. This page checks HTML, components and composition against BDS 0.10.2. It never uploads or runs the input.</p>
  <p class="bds-utility" id="loading">The local checker needs JavaScript. You can also use the command line below.</p>
- <div class="bds-panel bds-stack" id="local-check" data-version="0.10.1" hidden>
+ <div class="bds-panel bds-stack" id="local-check" data-version="0.10.2" hidden>
  <div class="bds-grid" data-layout="pairs">
  <div class="bds-field"><label for="scope">Input type</label><select id="scope"><option value="fragment">HTML fragment</option><option value="document">Complete document</option></select></div>
  <div class="bds-field"><label for="source-file">Local HTML file</label><input id="source-file" type="file" accept=".html,.htm,text/html"></div></div>
@@ -20,15 +20,15 @@
  </div>
  <p class="bds-utility">Use the CLI for styles, links, multiple files and browser checks. A markup pass cannot confirm layout or keyboard behaviour.</p></section>
  <section class="bds-section bds-stack" id="install"><h2>Use the command line.</h2>
- <p class="bds-copy-small">BDS Check 0.1.2 is an independent development tool for Node 24 or later. Keep it outside your deployed site. Formatting is off by default.</p>
- <p class="bds-utility"><a href="https://github.com/bengillies/bds-releases/releases/download/bds-check-v0.1.2/bds-check-0.1.2.tgz">Download BDS Check 0.1.2</a> · <a href="https://github.com/bengillies/bds-releases/releases/download/bds-check-v0.1.2/index.json">Release index</a></p>
- <p class="bds-copy-small">Before extraction, <a href="./README.md#verify-releases-before-use">verify both files with GitHub CLI</a> against <code>bds-check-v0.1.2</code>. Use the separate <code>bds-v0.10.1</code> tag to verify the kit.</p>
+ <p class="bds-copy-small">BDS Check 0.1.3 is an independent development tool for Node 24 or later. Keep it outside your deployed site. Formatting is off by default.</p>
+ <p class="bds-utility"><a href="https://github.com/bengillies/bds-releases/releases/download/bds-check-v0.1.3/bds-check-0.1.3.tgz">Download BDS Check 0.1.3</a> · <a href="https://github.com/bengillies/bds-releases/releases/download/bds-check-v0.1.3/index.json">Release index</a></p>
+ <p class="bds-copy-small">Before extraction, <a href="./README.md#verify-releases-before-use">verify both files with GitHub CLI</a> against <code>bds-check-v0.1.3</code>. Use the separate <code>bds-v0.10.2</code> tag to verify the kit.</p>
  <p class="bds-copy-small">From your project, inspect a file or a running app. Browser checks need a matching Playwright browser installation.</p>
  <pre tabindex="0"><code>node /path/to/bds-check/cli.mjs run html --path index.html
 node /path/to/bds-check/cli.mjs run layout --url http://localhost:8000/</code></pre>
  <p class="bds-copy-small">For dynamic pages add <code>--ready 'main[data-ready]'</code> or <code>--wait-hidden '.spinner'</code>, or both. Use <code>ready.byRoute</code> for different views. In Playwright, wait for your own application state before checking. See the <a href="../check/BROWSER.md">browser guide</a>.</p>
  <p class="bds-copy-small">BDS Check requires BDS 0.10.0 or a supported later patch. For older projects, follow the <a href="../upgrades/">upgrade guides</a> before checking or formatting. Verify the <a href="../getting-started/">versioned kit</a> and pin this release’s kit-manifest.json SHA-256 in your configuration:</p>
- <pre tabindex="0"><code>2362fe505d187e7eef9e9d90e8071c2a033861404a18fe7c2d7ce66acc009740</code></pre>
+ <pre tabindex="0"><code>d10e672a827ea0198cef53ccad1cfd0a2bc08c945710030e75e32cfdb0b941d6</code></pre>
  <nav class="bds-cluster bds-utility" aria-label="Checker documentation"><a href="./README.md">Setup and profiles</a><a href="./BROWSER.md">Browser tests</a><a href="./CHANGELOG.md">Release notes</a><a href="./schema.json">Config schema</a><a href="./rules.json">Rule inventory</a><a href="./skills/bds-check/SKILL.md">Optional agent skill</a></nav></section>
  <section class="bds-section bds-stack" id="checks"><h2>Choose your checks.</h2>
  <p class="bds-copy-small">Run one check, combine names after <code>run</code>, or configure a profile. Missing inputs fail the run. Use <code>--plan</code> to see the scope first.</p>

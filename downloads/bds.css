@@ -179,7 +179,8 @@
     --bds-focus-offset: 3px;
     --bds-control-min: 2.75rem;
     --bds-target-min: 44px;
-    --bds-control-padding-block: 0.65em;
+    /* Leave room for native date segments inside the shared control minimum. */
+    --bds-control-padding-block: 0.375em;
     --bds-control-padding-inline: 1.1em;
     --bds-control-gap: 0.5em;
     --bds-icon-xs: 0.75em;
@@ -1045,13 +1046,20 @@
   select:not([multiple]):where(:not([size]), [size='1']) {
     appearance: none;
     padding-inline-end: var(--bds-select-padding-end);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' viewBox='0 0 16 12'%3E%3Cpath fill='none' stroke='%23333322' stroke-width='1.5' d='m3 4 5 5 5-5'/%3E%3C/svg%3E");
+    /* Draw both strokes locally so a self-only image policy keeps the cue. */
+    background-image:
+      linear-gradient(45deg, transparent 39%, currentColor 40% 60%, transparent 61%),
+      linear-gradient(-45deg, transparent 39%, currentColor 40% 60%, transparent 61%);
     background-repeat: no-repeat;
-    background-size: var(--bds-select-indicator-size);
-    background-position: right var(--bds-select-indicator-inset) center;
+    background-size: calc(var(--bds-select-indicator-size) / 2) calc(var(--bds-select-indicator-size) / 2);
+    background-position:
+      right calc(var(--bds-select-indicator-inset) + var(--bds-select-indicator-size) / 2 - 1px) center,
+      right var(--bds-select-indicator-inset) center;
   }
-  :dir(rtl) select:not([multiple]):where(:not([size]), [size='1']) {
-    background-position: left var(--bds-select-indicator-inset) center;
+  select:dir(rtl):not([multiple]):where(:not([size]), [size='1']) {
+    background-position:
+      left var(--bds-select-indicator-inset) center,
+      left calc(var(--bds-select-indicator-inset) + var(--bds-select-indicator-size) / 2 - 1px) center;
   }
   :where(input, textarea, select)[aria-invalid='true'] {
     border-color: var(--bds-color-danger);
@@ -1286,6 +1294,10 @@
     .bds-disclosure[open]::details-content {
       block-size: auto;
       opacity: 1;
+    }
+    /* Keep clipping the reveal until focus moves from the summary into the content. */
+    .bds-disclosure[open]:has(> :not(summary):focus-within)::details-content {
+      overflow: visible;
     }
   }
   /* Rich workspace regions: stable borders, a header, padded content, and drop state. */
@@ -2539,6 +2551,12 @@
     background: var(--bds-input-background);
     font: var(--bds-type-ui)/var(--bds-leading-ui) var(--bds-font-ui);
   }
+  /* Bound the native date editor even when WebKit supplies an intrinsic minimum. */
+  input[type='date'] {
+    min-width: 0;
+    max-inline-size: 100%;
+    box-sizing: border-box;
+  }
   input::placeholder,
   textarea::placeholder {
     color: var(--bds-color-text-placeholder);
@@ -2632,6 +2650,12 @@
   }
   .bds-cluster[data-align='start'] {
     align-items: flex-start;
+  }
+  .bds-cluster[data-align='end'] {
+    align-items: flex-end;
+  }
+  .bds-cluster > .bds-field {
+    max-inline-size: 100%;
   }
   .bds-grid {
     display: grid;
@@ -2839,7 +2863,7 @@
     border-radius: 0;
     background: var(--bds-button-background);
     color: var(--bds-button-color);
-    font: var(--bds-font-weight-medium) var(--bds-type-ui)/1.2 var(--bds-font-ui);
+    font: var(--bds-font-weight-medium) var(--bds-type-ui)/var(--bds-leading-ui) var(--bds-font-ui);
     text-decoration: none;
     text-align: center;
     vertical-align: middle;

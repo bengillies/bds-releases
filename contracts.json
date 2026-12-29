@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "bdsVersion": "0.10.1",
+  "bdsVersion": "0.10.2",
   "minimumChecker": "0.1.0",
   "capabilities": [
     "components",
@@ -356,6 +356,7 @@
         "layouts-cluster-default",
         "layouts-cluster-between",
         "layouts-cluster-start",
+        "layouts-cluster-end",
         "layouts-toolbar",
         "app-shell-mixed-site-library",
         "app-shell-mixed-site-preparing",
@@ -540,6 +541,7 @@
         "layouts-cluster-default",
         "layouts-cluster-between",
         "layouts-cluster-start",
+        "layouts-cluster-end",
         "workspace-review",
         "workspace-lane-default",
         "workspace-lane-active",
@@ -550,7 +552,8 @@
       "modifiers": {
         "data-align": [
           "between",
-          "start"
+          "start",
+          "end"
         ]
       }
     },
@@ -885,6 +888,7 @@
         "forms-file-multiple",
         "forms-file-disabled",
         "forms-file-required",
+        "layouts-cluster-end",
         "layouts-toolbar",
         "workspace-end-pane",
         "workspace-sidebars",
@@ -5049,6 +5053,16 @@
       "requires": [],
       "group": "layouts"
     },
+    "layouts-cluster-end": {
+      "classes": [
+        "bds-button",
+        "bds-cluster",
+        "bds-field"
+      ],
+      "reference": "./reference/layouts.html#layouts-cluster-end",
+      "requires": [],
+      "group": "layouts"
+    },
     "layouts-columns-main-aside": {
       "classes": [
         "bds-columns",
@@ -6864,11 +6878,11 @@
       "--bds-scroll-offset"
     ]
   },
-  "migrations": "./upgrades/0.10.1.html",
+  "migrations": "./upgrades/0.10.2.html",
   "digests": {
-    "tokens.json": "5b3ed749ab36f66e3944935ab24c4ab9207c23f5a468a283c72ac09563b58309",
-    "components.json": "9caee8c92f69f3a826188e8eca02522b21d0c44db3e204d68868c7b6a5fdb671",
-    "bds.css": "850677b45eb36554866f45d96e3bfe955d09ca1968b6d262d5242e3c1a2b71ff",
+    "tokens.json": "9abfd5e1067a0bf0e585a6218736d3bd9ba454db1cbb7627ae9f433e7c26393c",
+    "components.json": "7daac9ff1408b6491c0c73c5ec76634a696a31ebfca49b52d746387b87f9d716",
+    "bds.css": "6d15f7f349165f9c3112600ad042c05427f30716509cc7d5e3f52a167413e962",
     "bds.js": "3a7ae53864aaecaefff0c6a4fe2e6bcc510d74f7c94320953c0449afaedc719d"
   }
 }

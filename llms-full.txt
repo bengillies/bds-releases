@@ -1,6 +1,6 @@
 # BDS — design and implementation contract
 
-Status: working 0.10.1 prototype. The four demos, system page, visible composition guide and complete component reference are the proving ground. Review their appearance with Ben before declaring visual decisions final. `docs/AUDIT.md` tracks consistency findings and the deliberately deferred backlog. See `docs/MIGRATION.md` for the native-class migration and generic feature boundary.
+Status: working 0.10.2 prototype. The four demos, system page, visible composition guide and complete component reference are the proving ground. Review their appearance with Ben before declaring visual decisions final. `docs/AUDIT.md` tracks consistency findings and the deliberately deferred backlog. See `docs/MIGRATION.md` for the native-class migration and generic feature boundary.
 
 ## Intent and visual direction
 
@@ -167,7 +167,7 @@ This is an intrinsic grid system with a few named editorial compositions. It avo
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
 | `.bds-page`        | Centred 104rem max, fluid gutters and vertical page space; establishes named page container                                           | Gutters bottom out at 1.25rem                                   |
 | `.bds-stack`       | Vertical flex with default 1.5rem gap; `data-space=xs/sm/lg/section`; `data-align=start/center/end` opts out of cross-axis stretching | Always wraps content naturally                                  |
-| `.bds-cluster`     | Horizontal wrap, 0.75rem gap; `data-align=between/start`                                                                              | Wraps while preserving DOM order                                |
+| `.bds-cluster`     | Horizontal wrap, 0.75rem gap; `data-align=between/start/end`                                                                              | Wraps while preserving DOM order                                |
 | `.bds-grid`        | auto-fit/minmax, default 18rem item minimum; `metrics` 12rem, `cards` 20rem; `pairs` limits the composition to two columns            | Minimum is capped at 100%; pairs becomes one column below 48rem |
 | `.bds-columns`     | Main/aside 2:1; `data-ratio=equal` for 1:1                                                                                            | One column below 55rem of local width                           |
 | `.bds-sidebar`     | 15rem navigation + flexible 34rem minimum content                                                                                     | Flex-wrap moves content below navigation                        |
@@ -383,6 +383,7 @@ The base experience uses immediate details open/close. Optional size interpolati
 - Search and filter result counts use polite announcements. Important task outcomes have status regions.
 - Charts have data text. Spatial controls have equivalent form options.
 - Expose a skip link. Label multiple navigation landmarks distinctly.
+- Single selects use CSS gradients for an inset indicator without image requests. Forced colours use native arrows. Keep multiple and listbox controls native.
 - Buttons and text/select/file controls have a minimum 44 CSS px block size. Native checkbox/radio marks remain smaller inside labelled `.bds-choice` or `.bds-switch` targets with a 44px minimum; do not claim the mark itself is 44px. Inline prose links remain ordinary links.
 - Native details use a real summary. Sharing `name` creates exclusivity; names must be unique per independent accordion instance. Do not hide mandatory content in a disclosure. The summary accepts bare text and inline phrasing content, including metadata; the indicator stays at the logical end and does not become a separate grid item. Do not add interactive controls inside a summary.
 - Canonical close controls are empty `.bds-close` buttons with contextual `aria-label`, explicit type and native close wiring. The cross is centred CSS geometry; do not insert an × glyph or invent local icon padding. Shell collapse/maximise controls also use shared geometry and accessible names. All retain visible focus and at least 44px targets.
@@ -397,6 +398,8 @@ Implemented variants and their exact markup are in `./reference/` and `component
 `.bds-button` defaults to primary dark ink/light text. `data-variant=secondary/quiet/accent/success/warning/danger` adds outline, quiet, blue, confirmation, caution or destructive emphasis. `data-size=small/default/large` changes padding/type while preserving the target floor. Each tone/size has enabled/disabled reference examples on both canvas and inverse panels. The inverse foreground and disabled rules are shared; do not apply a separate app colour filter. Disabled controls do not gain an enabled hover colour. Labels explain the action; success/danger colour alone does not communicate the consequence.
 
 Busy submission uses native `disabled`, `aria-busy=true`, retained text such as “Saving draft…” and optional decorative `.bds-spinner`. The application owns the pending state and eventual success/error. Do not ship a permanently spinning pretend interaction. A `.bds-button-group` is a labelled group of independent actions; native segments and enhanced exclusive groups are different recipes. Joined input prefixes/suffixes use `.bds-input-group`; its single-stroke boundaries and focused child stacking are shared, not local border offsets. Below 14rem of group width the pieces stack in DOM order to leave the input usable. Prefix/suffix text does not replace a complete input label.
+
+Use `.bds-cluster[data-align="end"]` for one or more labelled inputs or single selects alongside separate actions. Give each control its own `.bds-field` with a label above it. Place fields and default-size `.bds-button` elements as direct siblings in reading order. Single-line controls share the token minimum height. Wrapped button text can grow. Each wrapped line aligns bottom edges. Keep hints above the control or outside the row, since a trailing message becomes the alignment edge. Use `.bds-toolbar` for growing fields and `.bds-input-group` for connected controls.
 
 For actions on **one field**, put the label and hint outside `.bds-input-group` inside `.bds-field`. Choose one arrangement (direct children, in reading order):
 
@@ -508,6 +511,8 @@ The contract also has a browser-tested no-JS starter, an exact pattern-selection
 ## Choose the scrolling model first
 
 Keep named scroll areas keyboard-accessible. Never outline a page, pane, frame or container merely because it takes focus or scrolls. Use native controls for actions and keep their focus rings. A custom interactive widget needs semantics and keyboard behaviour, not just `.bds-focusable` or `tabindex`.
+
+Use `.bds-cluster[data-align="end"]` for one or more labelled inputs or single selects alongside separate actions. Give each control its own `.bds-field` with a label above it. Place fields and default-size `.bds-button` elements as direct siblings in reading order. Single-line controls share the token minimum height. Wrapped button text can grow. Each wrapped line aligns bottom edges. Keep hints above the control or outside the row, since a trailing message becomes the alignment edge. Use `.bds-toolbar` for growing fields and `.bds-input-group` for connected controls.
 
 Use `.bds-input-group` for connected field actions: flank an input with buttons, follow a textarea with one action or precede it with a `.bds-toolbar` containing named `.bds-button-group` actions. Keep labels outside the group; the app implements the actions. See the Forms examples in the kit.
 
@@ -659,7 +664,7 @@ The 0.4 follow-up adds a visible composition guide and complete reading/form/wor
 
 # BDS consumer upgrade handbook
 
-Current release: 0.10.1. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
+Current release: 0.10.2. Generated from reference/upgrades.mjs. Hosted index: /upgrades/.
 
 ## Upgrade procedure
 1. Identify the exact BDS version your app currently loads, including copied source files and any local overrides. Do not infer it from the live documentation site.
@@ -1431,4 +1436,62 @@ After:
 
 ```html
 <button type="button" class="bds-button">Open notes</button>
+```
+
+## 0.10.2 from 0.10.1
+
+Compact rows align labelled text inputs, dates, single selects and default buttons at a common height. Date fields have an explicit width limit and animated disclosures allow room for focus rings.
+
+Impact: Optional alignment and form sizing fixes.
+
+Applies to: Review buttons and fields wherever they appear, especially compact rows, date editors and disclosures. No markup migration is required for the sizing fixes. Pages without these controls and the optional module are unaffected.
+
+### Migration steps
+
+- Pin the verified 0.10.2 kit and replace the matched assets. No classes, tokens or controller hooks were renamed.
+- For one or more labelled controls beside actions, add `data-align="end"` to `.bds-cluster`. Wrap each input or single select in its own `.bds-field` with a visible label above it. Match each label’s for attribute to a unique control ID. Place fields and default-size `.bds-button` actions directly in the cluster in reading order. Remove spacer labels, local heights and alignment margins. Keep `.bds-toolbar` for expanding fields and `.bds-input-group` for joined controls.
+- If using BDS Check, verify and install 0.1.3 separately and pin the new kit manifest digest and versions together.
+
+### Names and semantics
+
+- The shared `--bds-control-padding-block` changes from 0.65em to 0.375em. Buttons use `--bds-leading-ui` instead of 1.2. The larger of `--bds-control-min` and `--bds-target-min` sets the minimum. Wrapped buttons can grow. Small and large buttons, textareas and listboxes have their own sizing. The default cluster stays centred. End alignment affects the bottom edge of each wrapped line and preserves reading and tab order. Keep labels and explicit button types. Native date picking and disclosure behaviour remain browser-owned.
+
+### Checks before release
+
+- Check both top and bottom edges of single-line controls on each line, including with a long label wrapping above one field. With your normal image policy, check the inset arrow on single selects in both directions. CSS gradients replace the data URL. Keep native arrows in forced colours. At 320px and desktop widths, check date editing and the picker, action wrapping, RTL and enlarged labels. Open a disclosure with the keyboard and Tab to full-width fields. Check both sides of each ring.
+
+### Watch out for
+
+- A trailing hint or error aligns the button with the message. Put it before the input with aria-describedby or outside the row. Check local overflow rules.
+- For rollback restore the 0.10.1 assets, markup and overrides with the prior checker pins. No data migration is needed.
+
+### Reference examples
+
+- [Labelled controls and actions](../reference/layouts.html#layouts-cluster-end)
+- [Expanding fields](../reference/layouts.html#layouts-toolbar)
+- [Joined input and action](../reference/forms.html#forms-input-group-action)
+
+### Before / after (migration illustration)
+
+Before:
+
+```html
+<div class="bds-cluster"><div class="bds-field"><label for="item">Item</label><input id="item"></div><button class="bds-button" type="button">Add</button></div>
+```
+
+After:
+
+```html
+<div class="bds-cluster" data-align="end">
+  <div class="bds-field">
+    <label for="item">Item</label>
+    <input id="item">
+  </div>
+  <div class="bds-field">
+    <label for="list">List</label>
+    <select id="list"><option>Today</option><option>Later</option></select>
+  </div>
+  <button class="bds-button" type="button">Add</button>
+  <button class="bds-button" type="button">Copy list</button>
+</div>
 ```

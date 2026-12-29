@@ -1,5 +1,5 @@
 {
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Canonical rendered variants. html is the exact component markup; code points to a complete runnable HTML document.",
   "components": [
     {
@@ -3945,6 +3945,19 @@
       "preview": "./reference/previews/layouts-cluster-start.html",
       "code": "./reference/code/layouts-cluster-start.txt",
       "kitExample": "examples/layouts-cluster-start.html"
+    },
+    {
+      "id": "layouts-cluster-end",
+      "title": "Cluster / labelled controls and actions",
+      "use": "Give each control its own field and label. Place default-size buttons alongside the fields. Single-line controls align on each wrapped line. Keep hints above the control or outside the row.",
+      "html": "<div class=\"bds-cluster\" data-align=\"end\">\n  <div class=\"bds-field\"><label for=\"review-term\">Search</label><input id=\"review-term\" /></div>\n  <div class=\"bds-field\">\n    <label for=\"review-kind\">Status</label\n    ><select id=\"review-kind\">\n      <option>All</option>\n      <option>Pending</option>\n    </select>\n  </div>\n  <div class=\"bds-field\">\n    <label for=\"review-day\">Review date</label\n    ><input type=\"date\" id=\"review-day\" value=\"2026-12-29\" />\n  </div>\n  <button type=\"button\" class=\"bds-button\">Apply</button\n  ><button type=\"button\" class=\"bds-button\" data-variant=\"secondary\">Clear</button>\n</div>",
+      "requires": [],
+      "height": 540,
+      "group": "layouts",
+      "url": "./reference/layouts.html#layouts-cluster-end",
+      "preview": "./reference/previews/layouts-cluster-end.html",
+      "code": "./reference/code/layouts-cluster-end.txt",
+      "kitExample": "examples/layouts-cluster-end.html"
     },
     {
       "id": "layouts-columns-main-aside",

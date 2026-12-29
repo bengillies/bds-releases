@@ -1,5 +1,9 @@
 # BDS Check release notes
 
+## 0.1.3 — BDS 0.10.2 kit compatibility
+
+The release index pairs this checker with the new kit digest and its cluster alignment modifier. No engine, rule or dependency changes. For projects adopting 0.10.2, verify the new index and archive, install 0.1.3, update the project pins and rerun checks. Existing 0.10.1 projects can stay on 0.1.2. Restore that verified pair and its pins together for rollback if still supported.
+
 ## 0.1.2 — licence metadata
 
 BDS Check's package and lockfile now identify the BSD 3-Clause licence already included in the archive. The earlier MIT label was incorrect. The BDS kit and checker licence texts are unchanged. Third-party dependencies retain their own licences.

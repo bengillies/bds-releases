@@ -25,6 +25,8 @@ The contract also has a browser-tested no-JS starter, an exact pattern-selection
 
 Keep named scroll areas keyboard-accessible. Never outline a page, pane, frame or container merely because it takes focus or scrolls. Use native controls for actions and keep their focus rings. A custom interactive widget needs semantics and keyboard behaviour, not just `.bds-focusable` or `tabindex`.
 
+Use `.bds-cluster[data-align="end"]` for one or more labelled inputs or single selects alongside separate actions. Give each control its own `.bds-field` with a label above it. Place fields and default-size `.bds-button` elements as direct siblings in reading order. Single-line controls share the token minimum height. Wrapped button text can grow. Each wrapped line aligns bottom edges. Keep hints above the control or outside the row, since a trailing message becomes the alignment edge. Use `.bds-toolbar` for growing fields and `.bds-input-group` for connected controls.
+
 Use `.bds-input-group` for connected field actions: flank an input with buttons, follow a textarea with one action or precede it with a `.bds-toolbar` containing named `.bds-button-group` actions. Keep labels outside the group; the app implements the actions. See the Forms examples in the kit.
 
 - For a reading page or form, let the document scroll. An occasional tool can use a native drawer with no BDS JS.
