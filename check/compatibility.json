@@ -2,7 +2,7 @@
   "bds": "0.10.1",
   "minimumBds": "0.10.0",
   "contractSchema": 1,
-  "checker": "0.1.1",
+  "checker": "0.1.2",
   "kitManifestSHA256": "2362fe505d187e7eef9e9d90e8071c2a033861404a18fe7c2d7ce66acc009740",
   "node": ">=24"
 }

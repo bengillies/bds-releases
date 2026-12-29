@@ -1,5 +1,11 @@
 # BDS Check release notes
 
+## 0.1.2 — licence metadata
+
+BDS Check's package and lockfile now identify the BSD 3-Clause licence already included in the archive. The earlier MIT label was incorrect. The BDS kit and checker licence texts are unchanged. Third-party dependencies retain their own licences.
+
+Verify the 0.1.2 index and archive, install the checker and update the checker pin to 0.1.2. Keep your existing BDS 0.10.1 kit and manifest digest. No application, rule, CLI or dependency changes are required. Check the installed version and rerun your project checks. If necessary, restore the verified 0.1.1 checker and previous pin if not withdrawn; its package metadata still has the incorrect label.
+
 ## 0.1.1 — interactive focus
 
 Use this patch with BDS 0.10.1. The keyboard probe no longer demands a ring or shadow on a reading or scrolling destination. It reports a perimeter outline there as `keyboard/landmark`, even with `.bds-focusable`. Native controls, editors and focusable ARIA widgets still need a visible indicator (`keyboard/focus`); obscured focus is checked independently. Earlier BDS 0.10.0 markup can now surface scroll outlines: upgrade the assets rather than suppressing the finding.

@@ -1,7 +1,7 @@
 {
   "name": "BDS",
   "version": "0.10.1",
-  "license": "MIT",
+  "license": "BSD-3-Clause",
   "entry": "./getting-started/",
   "contract": "./DESIGN.md",
   "guide": "./guide/",
@@ -19,7 +19,8 @@
   "components": "./components.json",
   "contracts": "./contracts.json",
   "checker": {
-    "version": "0.1.1",
+    "version": "0.1.2",
+    "license": "BSD-3-Clause",
     "guide": "./check/",
     "manifest": "./check/manifest.json",
     "schema": "./check/schema.json",
@@ -71,12 +72,12 @@
     {
       "path": "./check/index.html",
       "bytes": 8026,
-      "sha256": "89596c696bafa1d1ad82f11e2adb538226ef5a063babde429a02563ff3d7f85f"
+      "sha256": "6262538bf730ccad27185b9cbbc39e7e4bc42e8e866f682a6a082a65ed27dc03"
     },
     {
       "path": "./check/manifest.json",
-      "bytes": 1001,
-      "sha256": "ce7adc48cd67875efdcd0acf777a21b55638c8589408a60e5013d4a5c170ed2f"
+      "bytes": 1030,
+      "sha256": "d831fb4198cbf1c07d40172e4a5325a70a186dacaece5ce5b139fe308e1cac55"
     },
     {
       "path": "./check/schema.json",
@@ -91,7 +92,7 @@
     {
       "path": "./check/compatibility.json",
       "bytes": 201,
-      "sha256": "719043be68522f7d21eadb5329a8863ca7f810f62d8292f97d9a0350599398fc"
+      "sha256": "43aa3f92b7987c7ca8d7a77193e7d2f3107adc796ff55125a2c1c2d2d36eda7b"
     },
     {
       "path": "./check/skills/bds-check/SKILL.md",
